@@ -1,6 +1,7 @@
 import { BlogSection } from "@/components/blog-section"
 import { ContactSection } from "@/components/contact-section"
 import { DeviceIntro } from "@/components/device-intro"
+import { plainIntroScript } from "@/lib/fast-graphics"
 import { FaqSection } from "@/components/faq-section"
 import { HeaderPreview } from "@/components/header"
 import { Hero } from "@/components/hero"
@@ -22,6 +23,7 @@ export function HomePage({ locale }: { readonly locale: Locale }) {
         <HeaderPreview links={headerProps(locale).links} />
         <Hero locale={locale} />
       </DeviceIntro>
+      <script dangerouslySetInnerHTML={{ __html: plainIntroScript }} />
       <SelectedProjects locale={locale} />
       <ServicesSection locale={locale} />
       <JourneySection locale={locale} />

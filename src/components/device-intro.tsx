@@ -185,7 +185,7 @@ export function DeviceIntro({ text, children }: Readonly<{ text: IntroText; chil
   }, [])
 
   return (
-    <section ref={trackRef} data-phase="dark" aria-label={text.introLabel} className="mac-intro">
+    <section ref={trackRef} data-phase="dark" suppressHydrationWarning aria-label={text.introLabel} className="mac-intro">
       <div ref={stageRef} className="mac-stage">
         <canvas ref={canvasRef} aria-hidden="true" className="mac-canvas" />
         <div className="mac-open absolute inset-x-0 z-10 flex-col items-center gap-2 text-[#c4c4c6]">
