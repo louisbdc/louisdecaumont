@@ -46,7 +46,7 @@ export function ContactPage({ text, hero }: { readonly text: Ui["contactPage"]; 
     },
   ]
   const info = [
-    { icon: MapPin, label: text.location, value: "Lyon, France" },
+    { icon: MapPin, label: text.location, value: text.place },
     { icon: Clock, label: text.availability, value: text.delay },
   ]
   const formRef = useRef<HTMLFormElement>(null)

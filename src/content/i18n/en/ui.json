@@ -179,6 +179,7 @@
     "failure": "Something went wrong. Please try again.",
     "unavailable": "The form is not configured.",
     "phone": "Phone",
+    "place": "Lyon, France",
     "location": "Location",
     "availability": "Reply time",
     "delay": "Within 48 h",

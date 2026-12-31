@@ -1,0 +1,62 @@
+---
+slug: "api-integration"
+title: "API integration: connecting two business tools"
+heading: "API integration"
+description: "API integration between two software tools: check it is possible, choose which way data flows, handle outages and duplicates, or use a ready-made connector."
+intro: "API integration copies information from one tool to another, so nobody types it twice and ends up with two versions. First, decide which tool is right."
+image: "projets"
+related: ["services/automatisation-ia-entreprise", "services/logiciel-metier-sur-mesure", "services/creation-site-e-commerce", "services/maintenance-site-internet"]
+contactTitle: "Which tools need connecting?"
+contactText: "Tell me their names, what needs passing across and how often. I reply within 48 hours."
+faq:
+  - question: "How much does an API integration cost?"
+    answer: "It depends on the scope: quality of the documentation, volume, direction of the exchange, transformation rules and existing data. We check both tools before the quote, which is free."
+  - question: "What is an API?"
+    answer: "A door a piece of software provides so that other programs can read or write its data, with rules and access rights."
+  - question: "What if my software has no API?"
+    answer: "There may still be a file export that can be imported at regular intervals. It is less immediate but often enough. Ask the publisher first."
+  - question: "Does the connection need upkeep?"
+    answer: "Yes. Publishers change their APIs and access keys expire. Someone needs to be alerted when it fails and to know who repairs it."
+---
+
+## Check before pricing
+
+1. **Is the API included** in your subscription? Some publishers keep it for a more expensive plan.
+2. **What does it allow?** Reading, writing, being notified of a change.
+3. **How many calls** are allowed?
+4. **Is there a test account,** so you do not experiment on real data?
+
+## The decisions that matter
+
+<Columns>
+<Column title="Which one is right?">
+One tool is the reference for each piece of information: stock here, customer details there.
+</Column>
+<Column title="Which way?">
+A one-way flow is far safer than syncing in both directions.
+</Column>
+<Column title="How fast?">
+Instantly, or every night. Real time costs more and is rarely needed.
+</Column>
+<Column title="How do you spot a duplicate?">
+With a shared identifier, not a name.
+</Column>
+</Columns>
+
+## Common mistakes
+
+- A failure nobody notices for weeks.
+- A request sent twice that creates two orders.
+- A secret key left in code that is sent to the browser.
+
+## When to use a ready-made connector
+
+First see whether one of the two tools already offers the link, then look at services such as Zapier, Make or n8n. For a simple, occasional flow, that is the right answer. Building your own is justified by high volume, precise rules or software that no connector supports.
+
+## Connections in use
+
+Noctherm links its page to Shopify, which handles price, basket and payment, and the access key stays on the server. OYA’s dashboard brings together sales, visits and adverts while avoiding duplicates.
+
+<Projects names="noctherm, oya" />
+
+If the job involves reading or sorting text, see [AI automation](/services/automatisation-ia-entreprise).

@@ -1,0 +1,62 @@
+---
+slug: "api-koppeling-laten-maken"
+title: "API koppeling laten maken: wat je moet weten"
+heading: "API koppeling laten maken"
+description: "API koppeling laten maken tussen twee programma's: eerst controleren of het kan, de richting kiezen, storingen en dubbele records goed opvangen."
+intro: "Wil je een API koppeling laten maken omdat je alles twee keer invoert? De koppeling kopieert het voor je, als je eerst bepaalt welk programma gelijk heeft."
+image: "projets"
+related: ["services/automatisation-ia-entreprise", "services/logiciel-metier-sur-mesure", "services/creation-site-e-commerce", "services/maintenance-site-internet"]
+contactTitle: "Welke programma's wil je koppelen?"
+contactText: "De namen, welke informatie over moet en hoe vaak. Ik antwoord binnen 48 uur."
+faq:
+  - question: "Wat kost een API-koppeling?"
+    answer: "Dat hangt af van de omvang: kwaliteit van de documentatie, hoeveelheid gegevens, richting van de uitwisseling, omzetregels en bestaande gegevens die mee moeten. We controleren beide programma's vóór de offerte, die gratis is."
+  - question: "Wat is een API?"
+    answer: "Een ingang die een programma biedt zodat andere programma's gegevens kunnen lezen of schrijven, met regels en toegangsrechten."
+  - question: "En als mijn software geen API heeft?"
+    answer: "Soms kun je wel bestanden exporteren en die op vaste momenten importeren. Dat is minder direct, maar vaak genoeg. Vraag het eerst aan de leverancier."
+  - question: "Heeft een koppeling onderhoud nodig?"
+    answer: "Ja. Leveranciers passen hun API aan en toegangssleutels verlopen. Je moet een melding krijgen bij een storing en weten wie die oplost."
+---
+
+## Eerst controleren, dan offreren
+
+1. **Zit de API in je abonnement?** Sommige leveranciers bieden haar alleen in een duurder pakket.
+2. **Wat kan ze?** Lezen, schrijven, een seintje geven bij een wijziging.
+3. **Hoeveel aanroepen** zijn toegestaan?
+4. **Is er een testaccount,** zodat je niet op echte gegevens test?
+
+## De keuzes die ertoe doen
+
+<Columns>
+<Column title="Wie heeft gelijk?">
+Voor elk gegeven is één programma de bron: de voorraad hier, de klant daar.
+</Column>
+<Column title="Welke richting?">
+Eenrichtingsverkeer is veel veiliger dan synchroniseren in twee richtingen.
+</Column>
+<Column title="Hoe snel?">
+Direct, of elke nacht. Direct kost meer en is zelden nodig.
+</Column>
+<Column title="Hoe herken je een dubbele?">
+Aan een gemeenschappelijk kenmerk, en niet aan een naam.
+</Column>
+</Columns>
+
+## Veelgemaakte fouten
+
+- Een storing die wekenlang niemand opvalt.
+- Een bericht dat opnieuw wordt verstuurd en twee bestellingen aanmaakt.
+- Een geheime sleutel in de code die naar de browser gaat.
+
+## Wanneer een kant-en-klare connector genoeg is
+
+Kijk eerst of een van de twee programma's de koppeling al aanbiedt, en daarna naar diensten als Zapier, Make of n8n. Voor een eenvoudige stroom die niet vaak loopt, is dat het goede antwoord. Zelf laten bouwen loont bij grote hoeveelheden, precieze regels of software die geen connector kent.
+
+## Koppelingen die draaien
+
+Noctherm heeft zijn pagina gekoppeld aan Shopify, dat prijs, winkelmand en betaling regelt, en de toegangssleutel blijft op de server. Het dashboard van OYA legt verkopen, bezoek en advertenties naast elkaar en voorkomt dubbeltellingen.
+
+<Projects names="noctherm, oya" />
+
+Moet er bij de taak ook tekst gelezen of gesorteerd worden, kijk dan bij [AI-automatisering voor je bedrijf](/services/automatisation-ia-entreprise).

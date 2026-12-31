@@ -1,0 +1,62 @@
+---
+slug: "integracion-api"
+title: "Integración API: cómo conectar dos programas"
+heading: "Integración API entre programas"
+description: "Integración API entre dos programas: comprobar que es posible, decidir en qué sentido van los datos, evitar fallos y duplicados o usar un conector."
+intro: "Un dato que se teclea dos veces acaba siendo distinto en cada sitio. Una integración API lo copia por ti, siempre que decidas qué programa manda."
+image: "projets"
+related: ["services/automatisation-ia-entreprise", "services/logiciel-metier-sur-mesure", "services/creation-site-e-commerce", "services/maintenance-site-internet"]
+contactTitle: "¿Qué programas quieres conectar?"
+contactText: "Dime sus nombres, qué información debe pasar de uno a otro y con qué frecuencia. Respondo en 48 horas."
+faq:
+  - question: "¿Cuánto cuesta una integración por API?"
+    answer: "Depende del alcance: calidad de la documentación, volumen de datos, sentido de los intercambios, reglas de conversión y datos antiguos que recuperar. Revisamos los dos programas antes del presupuesto, que es gratis."
+  - question: "¿Qué es una API?"
+    answer: "Una puerta que un programa ofrece para que otros lean o escriban sus datos, con sus reglas y sus permisos."
+  - question: "¿Y si mi programa no tiene API?"
+    answer: "A veces queda una exportación de archivos que se importa cada cierto tiempo. No es inmediato, pero a menudo basta. Pregunta primero al fabricante."
+  - question: "¿La integración necesita mantenimiento?"
+    answer: "Sí. Los fabricantes cambian sus API y las claves de acceso caducan. Alguien tiene que enterarse cuando falla y hay que saber quién la arregla."
+---
+
+## Comprobar antes de presupuestar
+
+1. **¿Tu suscripción incluye la API?** Algunos fabricantes la reservan para un plan más caro.
+2. **¿Qué permite?** Leer, escribir o avisar de un cambio.
+3. **¿Cuántas llamadas** admite?
+4. **¿Hay una cuenta de pruebas,** para no experimentar con tus datos reales?
+
+## Las decisiones que importan
+
+<Columns>
+<Column title="¿Quién manda?">
+Para cada dato hay un solo programa de referencia: el stock en uno, el cliente en otro.
+</Column>
+<Column title="¿En qué sentido?">
+Enviar en un solo sentido es mucho más seguro que sincronizar en los dos.
+</Column>
+<Column title="¿A qué velocidad?">
+Al instante o cada noche. Lo inmediato cuesta más y pocas veces hace falta.
+</Column>
+<Column title="¿Cómo se detecta un duplicado?">
+Con un identificador común, no con el nombre.
+</Column>
+</Columns>
+
+## Errores frecuentes
+
+- Un fallo que nadie nota durante semanas.
+- Un envío repetido que crea dos pedidos.
+- Una clave secreta metida en el código que llega al navegador.
+
+## Cuándo usar un conector que ya existe
+
+Mira primero si alguno de los dos programas ya ofrece la conexión y después servicios como Zapier, Make o n8n. Para un proceso sencillo y poco frecuente, es la buena respuesta. Desarrollar compensa con mucho volumen, reglas precisas o un programa que ningún conector admite.
+
+## Conexiones en uso
+
+Noctherm conecta su página con Shopify, que gestiona el precio, la cesta y el pago, y la clave de acceso se queda en el servidor. El panel de OYA cruza ventas, visitas y anuncios sin contar nada dos veces.
+
+<Projects names="noctherm, oya" />
+
+Si la tarea exige leer o clasificar texto, mira la [automatización con IA](/services/automatisation-ia-entreprise).

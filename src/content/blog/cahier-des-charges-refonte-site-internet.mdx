@@ -1,0 +1,197 @@
+---
+title: "Cahier des charges de refonte de site internet : exemple à copier"
+seoTitle: "Cahier des charges refonte de site internet : exemple"
+description: "Exemple de cahier des charges de refonte : inventaire de l'existant, adresses à garder, redirections, accès à récupérer, mesures et modèle à copier."
+date: "2026-12-31"
+updated: "2026-12-31"
+keywords: ["cahier des charges refonte", "exemple cahier des charges refonte site internet", "cahier des charges refonte site internet", "modèle cahier des charges refonte site web"]
+cover: "/photos/blog-refonte-site.jpg"
+coverAlt: "Charpente métallique vue du dessous, pour illustrer la structure à reprendre lors d'une refonte"
+coverCredit:
+  photographer: "Caterina Beleffi"
+  photographerUrl: "https://unsplash.com/@caterinabeleffi?utm_source=louisdecaumont.fr&utm_medium=referral"
+  photoUrl: "https://unsplash.com/photos/PcMKpP0snfY?utm_source=louisdecaumont.fr&utm_medium=referral"
+  source: "Unsplash"
+faq:
+  - question: "Que doit contenir un cahier des charges de refonte de site ?"
+    answer: "Les raisons de la refonte, l'inventaire des pages actuelles, la décision prise pour chacune, le plan de redirections, les accès à récupérer, les mesures de départ, puis le budget et la date."
+  - question: "Qui fait l'inventaire de l'ancien site ?"
+    answer: "Vous pouvez le commencer avec la liste de vos pages et vos statistiques. Le prestataire le complète avec une exploration du site. Écrivez dans le document qui fait quoi."
+  - question: "Faut-il garder les mêmes adresses de pages ?"
+    answer: "Oui, quand rien n'oblige à les changer. Chaque adresse modifiée ou supprimée doit avoir une redirection permanente vers la page la plus proche."
+  - question: "Combien de temps garder les redirections ?"
+    answer: "Google conseille de les conserver aussi longtemps que possible, en général au moins un an."
+related: ["refonte-site-web", "cahier-des-charges-site-web", "cahier-des-charges-seo"]
+---
+
+Un cahier des charges de refonte décrit le site actuel, ce que vous gardez, ce que vous jetez et ce que le nouveau site doit faire. Sa pièce centrale est un tableau : une ligne par ancienne adresse, avec la décision et la nouvelle adresse.
+
+Le reste (cibles, design, planning) se remplit comme pour un site neuf. Le [modèle général de cahier des charges](/blog/cahier-des-charges-site-web) le détaille. Cet article traite seulement ce qu'une refonte ajoute. Le modèle à copier est en fin de page.
+
+## Commencez par dire ce qui ne va pas
+
+« Le site est vieux » ne permet pas de chiffrer. Écrivez des problèmes que l'on peut vérifier :
+
+- « Je ne peux pas modifier un prix sans passer par un prestataire. »
+- « Le menu est inutilisable sur téléphone. »
+- « Le site présente une activité que nous avons arrêtée. »
+
+Chaque problème devient un critère de recette : à la livraison, on vérifie qu'il a disparu. Si la liste tient en une ligne, une correction suffit peut-être. L'article sur la [refonte de site web](/blog/refonte-site-web) aide à trancher.
+
+## Faites l'inventaire de l'existant
+
+Sans inventaire, le prestataire chiffre à l'aveugle. Et une page oubliée disparaît à la mise en ligne.
+
+Rassemblez les adresses depuis plusieurs sources : le plan de site (sitemap), Google Search Console, votre outil de statistiques et les liens reçus. Google conseille aussi de regarder les [journaux du serveur](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr) pour retrouver les adresses visitées récemment.
+
+N'oubliez pas ce qui n'est pas une page : les PDF, les images, les formulaires, les adresses imprimées sur vos documents ou vos QR codes.
+
+## Décidez page par page : garder, réécrire, fusionner, supprimer
+
+| Page actuelle | Constat | Décision | Nouvelle adresse |
+|---|---|---|---|
+| /prestations.html | Reçoit des visites depuis Google | Garder le texte | /prestations |
+| /actu-2019.html | Périmée, aucune visite | Supprimer | Aucune équivalente |
+| /devis et /contact | Même formulaire | Fusionner | /contact |
+
+Les lignes ci-dessus sont des exemples. La règle utile : ne supprimez pas une page avant d'avoir regardé ses visites et ses liens. Un texte qui amène des demandes se conserve, même s'il vous paraît daté.
+
+Faites le même tri pour les fonctions. Un formulaire, un espace client, une lettre d'information, un agenda : pour chacun, écrivez « repris à l'identique », « modifié » ou « abandonné ».
+
+## Écrivez la règle des redirections
+
+Une redirection envoie l'ancienne adresse vers la nouvelle. Le cahier des charges doit dire qui dresse la liste, qui la met en place et qui la teste.
+
+Exigez ceci :
+
+- Des redirections permanentes côté serveur (301 ou 308), comme Google le [recommande](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr).
+- Une destination proche pour chaque page. Tout envoyer vers l'accueil n'aide ni le visiteur ni Google.
+- Un test de toute la liste avant et après la mise en ligne.
+- Leur conservation pendant au moins un an.
+
+Prévoyez aussi l'envoi du nouveau sitemap dans Search Console. Google précise que la prise en compte des nouvelles adresses peut prendre quelques semaines, ou davantage.
+
+## Relevez les mesures avant de toucher au site
+
+Après la bascule, vous ne pourrez plus mesurer l'ancien site. Notez avant :
+
+| Mesure | Où la lire |
+|---|---|
+| Clics et impressions depuis Google | Search Console |
+| Pages les plus visitées | Search Console ou outil de statistiques |
+| Demandes reçues par formulaire et téléphone | Votre messagerie, votre suivi |
+| Vitesse sur mobile | PageSpeed Insights |
+| Pages indexées | Search Console |
+
+Exportez ces données et datez-les. Inscrivez ensuite les mêmes relevés à un mois et à trois mois après la mise en ligne. Vous comparerez des chiffres, pas des impressions. Pour les seuils de vitesse, voyez le guide des [Core Web Vitals](/blog/core-web-vitals-2026).
+
+## Récupérez les accès avant de signer
+
+C'est souvent là qu'une refonte bloque. Pour chaque accès, notez qui le détient et au nom de qui le compte est ouvert.
+
+- **Nom de domaine.** Il doit être à votre nom. Commencez par lui.
+- **Hébergement** et zone DNS.
+- **Administration du site** et base de données.
+- **Code source**, s'il a été développé pour vous.
+- **Search Console** et outil de statistiques.
+- **Messagerie**, si elle dépend du même hébergeur. Une bascule mal préparée peut la couper.
+- **Services reliés** : paiement, prise de rendez-vous, CRM, lettre d'information.
+
+Demandez aussi une sauvegarde complète de l'ancien site, textes et images compris. Ne mettez aucun mot de passe dans le cahier des charges : il circule entre plusieurs prestataires.
+
+## Fixez la bascule et la recette
+
+Précisez que l'ancien site reste en ligne pendant les travaux, et que le nouveau se construit à une adresse privée, fermée aux moteurs de recherche. À la mise en ligne, ce blocage doit être levé : faites-le figurer dans la liste de contrôle.
+
+Écrivez ce qui sera vérifié avant votre accord : formulaires reçus pour de vrai, redirections testées, affichage sur téléphone, mesures d'audience actives. Ajoutez la personne qui surveille les erreurs dans les semaines suivantes, et pendant combien de temps.
+
+## Demandez des réponses comparables
+
+Envoyez le même dossier à chaque prestataire : le document, le tableau des adresses et les mesures de départ. Demandez à chacun de répondre à ces questions :
+
+- Qu'est-ce qui est repris, et qu'est-ce qui est refait ?
+- Qui saisit les contenus dans le nouveau site, et combien de pages sont comprises ?
+- Les redirections et leurs tests sont-ils dans le prix ?
+- Que se passe-t-il si un formulaire ou une page manque après la bascule ?
+- À la fin, à qui appartiennent le code, les textes et les comptes ?
+
+Un devis qui ne parle ni des contenus ni des redirections n'est pas comparable à un devis qui les inclut. Faites-le préciser avant de regarder le prix.
+
+## Budget, délai et suite
+
+Pour une refonte sur mesure, mes prix vont de 4 000 à 12 000 €. Les boutiques et les applications sortent de cette fourchette. Le détail est sur la page [refonte de site internet](/services/refonte-site-internet).
+
+Donnez une fourchette et une date dans le document. Évitez de basculer juste avant votre période la plus chargée.
+
+Si le référencement compte beaucoup pour vous, complétez avec un [cahier des charges SEO](/blog/cahier-des-charges-seo).
+
+## Exemple de cahier des charges de refonte à copier
+
+Remplacez ce qui est entre crochets. Écrivez « sans objet » plutôt que de supprimer une ligne.
+
+```
+CAHIER DES CHARGES DE REFONTE
+[Entreprise] - [Adresse du site actuel] - [Date]
+
+1. CONTEXTE
+Activité : [3 phrases]
+Âge et technologie du site actuel : [si vous les connaissez]
+Prestataire actuel : [nom, joignable ou non]
+
+2. POURQUOI REFONDRE
+Problème 1 : [fait vérifiable]
+Problème 2 : [...]
+Objectif principal du nouveau site : [une phrase]
+
+3. INVENTAIRE (tableau joint)
+Ancienne adresse | Visites | Liens reçus | Décision | Nouvelle adresse
+Fichiers, QR codes et adresses imprimées : [liste]
+
+4. CE QUE L'ON GARDE
+Textes et images : [liste]
+Fonctions : [liste]
+Identité visuelle : [gardée / à revoir]
+
+5. CE QUE L'ON ABANDONNE
+[pages, fonctions, outils, avec la raison]
+
+6. NOUVEAUTÉS ATTENDUES
+Indispensables : [liste]
+Plus tard : [liste]
+
+7. REDIRECTIONS
+Liste établie par : [nom]
+Type : permanentes côté serveur (301 ou 308)
+Test avant et après mise en ligne par : [nom]
+Durée de conservation : au moins 1 an
+
+8. ACCÈS (sans mots de passe)
+Accès | Détenteur | Compte au nom de
+Nom de domaine | [...] | [...]
+Hébergement et DNS | [...] | [...]
+Administration et code | [...] | [...]
+Search Console et statistiques | [...] | [...]
+Messagerie et services reliés | [...] | [...]
+
+9. MESURES DE DÉPART (relevées le [date])
+Clics et impressions sur [période] : [...]
+Pages les plus visitées : [...]
+Demandes par mois : [...]
+Vitesse mobile : [...]
+Nouveaux relevés à 1 mois et 3 mois.
+
+10. MISE EN LIGNE
+Ancien site en ligne pendant les travaux : oui
+Version de travail fermée aux moteurs, ouverte à la bascule : oui
+Sauvegarde complète de l'ancien site remise le : [date]
+Surveillance après mise en ligne : [qui, combien de temps]
+
+11. BUDGET ET CALENDRIER
+Fourchette : [...]
+Date visée : [...]
+Périodes à éviter : [...]
+
+12. RÉPONSE ATTENDUE
+Prix détaillé, délai, ce qui n'est pas compris.
+Avant le : [date]
+```

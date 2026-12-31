@@ -1,0 +1,62 @@
+---
+slug: "integrazione-api"
+title: "Integrazione API: come collegare due software"
+heading: "Integrazione API tra software"
+description: "Integrazione API tra due software: verificare che sia possibile, scegliere il verso dei dati, gestire guasti e doppioni, oppure usare un connettore pronto."
+intro: "La stessa informazione inserita due volte finisce per non coincidere. Un’integrazione API la ricopia per lei, se si decide quale software fa fede."
+image: "projets"
+related: ["services/automatisation-ia-entreprise", "services/logiciel-metier-sur-mesure", "services/creation-site-e-commerce", "services/maintenance-site-internet"]
+contactTitle: "Quali software vanno collegati?"
+contactText: "I loro nomi, l’informazione da trasmettere e con quale frequenza. Rispondo entro 48 ore."
+faq:
+  - question: "Quanto costa un collegamento tramite API?"
+    answer: "Il prezzo dipende dal perimetro: qualità della documentazione, volume, verso degli scambi, regole di trasformazione, dati da recuperare. I due software si verificano prima del preventivo, che è gratuito."
+  - question: "Che cos’è un’API?"
+    answer: "Una porta che un software mette a disposizione perché altri programmi leggano o scrivano i suoi dati, con regole e permessi di accesso."
+  - question: "E se il mio software non ha un’API?"
+    answer: "A volte resta un’esportazione di file, da importare a intervalli regolari. È meno immediata, ma spesso sufficiente. Chieda prima al produttore del software."
+  - question: "Il collegamento richiede manutenzione?"
+    answer: "Sì. I produttori cambiano le loro API e le chiavi di accesso scadono. Bisogna essere avvisati di un guasto e sapere chi lo ripara."
+---
+
+## Verificare prima di fare un prezzo
+
+1. **L’API c’è** nel suo abbonamento? Alcuni produttori la riservano a un piano più caro.
+2. **Che cosa permette?** Leggere, scrivere, essere avvisati di un cambiamento.
+3. **Quante chiamate** sono consentite?
+4. **Esiste un account di prova,** per non fare test sui dati veri?
+
+## Le decisioni che contano
+
+<Columns>
+<Column title="Chi fa fede?">
+Un solo software per ogni informazione: il magazzino qui, il cliente là.
+</Column>
+<Column title="In quale verso?">
+Un passaggio a senso unico è molto più sicuro di una sincronizzazione nei due sensi.
+</Column>
+<Column title="Con quale rapidità?">
+All’istante oppure ogni notte. L’immediato costa di più e serve di rado.
+</Column>
+<Column title="Come riconoscere un doppione?">
+Con un identificativo comune, non con un nome.
+</Column>
+</Columns>
+
+## Gli errori frequenti
+
+- Un guasto di cui nessuno si accorge per settimane.
+- Un invio ripetuto che crea due ordini.
+- Una chiave segreta lasciata nel codice inviato al browser.
+
+## Quando basta un connettore pronto
+
+Controlli prima se uno dei due software offre già il collegamento, poi servizi come Zapier, Make o n8n. Per un flusso semplice e poco frequente è la risposta giusta. Lo sviluppo si giustifica con volumi elevati, regole precise o un software che nessun connettore conosce.
+
+## Collegamenti in funzione
+
+Noctherm collega la sua pagina a Shopify, che gestisce prezzo, carrello e pagamento, e la chiave di accesso resta sul server. Il cruscotto di OYA mette insieme vendite, visite e pubblicità evitando i doppioni.
+
+<Projects names="noctherm, oya" />
+
+Se il compito richiede di leggere o classificare del testo, veda [l’automazione con IA](/services/automatisation-ia-entreprise).

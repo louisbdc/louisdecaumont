@@ -1,0 +1,62 @@
+---
+slug: "api-schnittstelle-entwickeln"
+title: "API-Schnittstelle entwickeln: was vorher zählt"
+heading: "API-Schnittstelle entwickeln"
+description: "API-Schnittstelle entwickeln: Machbarkeit prüfen, Richtung der Daten festlegen, Ausfälle und Dubletten abfangen oder einen fertigen Konnektor verwenden."
+intro: "Wer eine API-Schnittstelle entwickeln lässt, will doppeltes Tippen loswerden, denn zweimal erfasste Angaben weichen irgendwann ab. Zuerst muss feststehen, welches Programm recht hat."
+image: "projets"
+related: ["services/automatisation-ia-entreprise", "services/logiciel-metier-sur-mesure", "services/creation-site-e-commerce", "services/maintenance-site-internet"]
+contactTitle: "Welche Programme sollen verbunden werden?"
+contactText: "Nennen Sie mir die Namen, welche Angaben übertragen werden sollen und wie oft. Ich antworte innerhalb von 48 Stunden."
+faq:
+  - question: "Was kostet eine API-Schnittstelle?"
+    answer: "Das hängt vom Umfang ab: Qualität der Dokumentation, Datenmenge, Richtung des Austauschs, Regeln zur Umwandlung, Übernahme des Bestands. Wir prüfen beide Programme vor dem Angebot, das kostenlos ist."
+  - question: "Was ist eine API?"
+    answer: "Ein vorgesehener Zugang eines Programms, über den andere Programme seine Daten lesen oder schreiben, mit festen Regeln und Zugriffsrechten."
+  - question: "Und wenn meine Software keine API hat?"
+    answer: "Manchmal bleibt ein Dateiexport, den man in festen Abständen einliest. Das ist weniger unmittelbar, aber oft ausreichend. Fragen Sie zuerst beim Hersteller nach."
+  - question: "Braucht die Schnittstelle Wartung?"
+    answer: "Ja. Hersteller ändern ihre APIs, und Zugangsschlüssel laufen ab. Sie sollten von einem Ausfall erfahren und wissen, wer ihn behebt."
+---
+
+## Vor dem Angebot prüfen
+
+1. **Gibt es die API** in Ihrem Abonnement? Manche Hersteller bieten sie nur in einem teureren Tarif.
+2. **Was erlaubt sie?** Lesen, schreiben, über Änderungen informieren.
+3. **Wie viele Aufrufe** sind erlaubt?
+4. **Gibt es ein Testkonto,** damit nicht mit echten Daten getestet wird?
+
+## Entscheidungen, auf die es ankommt
+
+<Columns>
+<Column title="Wer hat recht?">
+Für jede Angabe ist genau ein Programm maßgeblich: der Lagerbestand hier, die Kundendaten dort.
+</Column>
+<Column title="In welche Richtung?">
+Eine Übertragung in nur eine Richtung ist viel sicherer als ein Abgleich in beide.
+</Column>
+<Column title="Wie schnell?">
+Sofort oder jede Nacht. Sofort kostet mehr und wird selten gebraucht.
+</Column>
+<Column title="Wie erkennt man eine Dublette?">
+An einer gemeinsamen Kennung, nicht an einem Namen.
+</Column>
+</Columns>
+
+## Häufige Fehler
+
+- Ein Ausfall, den wochenlang niemand bemerkt.
+- Eine wiederholte Übertragung, die zwei Bestellungen anlegt.
+- Ein geheimer Schlüssel im Code, der an den Browser geschickt wird.
+
+## Wann ein fertiger Konnektor genügt
+
+Sehen Sie zuerst nach, ob eines der beiden Programme die Verbindung schon anbietet, dann bei Diensten wie Zapier, Make oder n8n. Für einen einfachen, seltenen Ablauf ist das die richtige Antwort. Eine eigene Entwicklung lohnt sich bei großen Datenmengen, genauen Regeln oder einem Programm, das kein Konnektor kennt.
+
+## Verbindungen im Einsatz
+
+Noctherm verbindet seine Seite mit Shopify, das Preis, Warenkorb und Bezahlung verwaltet, und der Zugangsschlüssel bleibt auf dem Server. Das Dashboard von OYA führt Verkäufe, Besuche und Werbung zusammen und vermeidet Dubletten.
+
+<Projects names="noctherm, oya" />
+
+Muss dabei Text gelesen oder sortiert werden, lesen Sie mehr zur [Automatisierung mit KI](/services/automatisation-ia-entreprise).

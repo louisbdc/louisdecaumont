@@ -1,0 +1,61 @@
+---
+title: "Relier deux logiciels par API : ce qu'il faut savoir"
+heading: "Connexion entre logiciels par API"
+description: "Relier deux logiciels par API : vérifier que c'est possible, choisir le sens des données, gérer les pannes et les doublons, ou utiliser un connecteur."
+intro: "La même information saisie deux fois finit par différer. Une connexion la recopie pour vous, à condition de décider quel logiciel a raison."
+image: "projets"
+related: ["services/automatisation-ia-entreprise", "services/logiciel-metier-sur-mesure", "services/creation-site-e-commerce", "services/maintenance-site-internet"]
+contactTitle: "Quels logiciels faut-il relier ?"
+contactText: "Leurs noms, l'information à transmettre et sa fréquence. Je réponds sous 48 heures."
+faq:
+  - question: "Combien coûte une connexion par API ?"
+    answer: "Le prix dépend du périmètre : qualité de la documentation, volume, sens des échanges, règles de transformation, reprise de l'existant. On vérifie les deux logiciels avant le devis, qui est gratuit."
+  - question: "Qu'est-ce qu'une API ?"
+    answer: "Une porte prévue par un logiciel pour que d'autres programmes lisent ou écrivent ses données, avec des règles et des droits d'accès."
+  - question: "Et si mon logiciel n'a pas d'API ?"
+    answer: "Il reste parfois un export de fichiers, à importer à intervalles réguliers. C'est moins immédiat, mais souvent suffisant. Demandez à l'éditeur avant tout."
+  - question: "La connexion demande-t-elle un entretien ?"
+    answer: "Oui. Les éditeurs font évoluer leurs API et les clés d'accès expirent. Il faut être prévenu d'une panne et savoir qui la répare."
+---
+
+## Vérifier avant de chiffrer
+
+1. **L'API existe-t-elle** dans votre abonnement ? Certains éditeurs la réservent à une offre plus chère.
+2. **Que permet-elle ?** Lire, écrire, être prévenu d'un changement.
+3. **Combien d'appels** sont autorisés ?
+4. **Y a-t-il un compte d'essai,** pour ne pas tester sur vos vraies données ?
+
+## Les décisions qui comptent
+
+<Columns>
+<Column title="Qui a raison ?">
+Un seul logiciel fait foi pour chaque information : le stock ici, le client là.
+</Column>
+<Column title="Dans quel sens ?">
+Un aller simple est bien plus sûr qu'une synchronisation dans les deux sens.
+</Column>
+<Column title="À quelle vitesse ?">
+À la seconde, ou chaque nuit. L'immédiat coûte plus cher et sert rarement.
+</Column>
+<Column title="Comment reconnaître un doublon ?">
+Avec un identifiant commun, pas avec un nom.
+</Column>
+</Columns>
+
+## Les erreurs fréquentes
+
+- Une panne que personne ne remarque pendant des semaines.
+- Un envoi rejoué qui crée deux commandes.
+- Une clé secrète placée dans le code envoyé au navigateur.
+
+## Quand prendre un connecteur du marché
+
+Regardez d'abord si l'un des deux logiciels propose déjà la liaison, puis les services comme Zapier, Make ou n8n. Pour un flux simple et peu fréquent, c'est la bonne réponse. Le développement se justifie avec un gros volume, des règles précises ou un logiciel qu'aucun connecteur ne connaît.
+
+## Des liaisons en service
+
+Noctherm relie sa page à Shopify, qui gère le prix, le panier et le paiement, et la clé d'accès reste côté serveur. Le tableau de bord d'OYA rapproche ventes, visites et publicités en évitant les doublons.
+
+<Projects names="noctherm, oya" />
+
+Si la tâche demande de lire ou de classer du texte, voyez [l'automatisation par l'IA](/services/automatisation-ia-entreprise).
