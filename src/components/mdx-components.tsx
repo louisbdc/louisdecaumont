@@ -65,7 +65,7 @@ const mdxComponents = {
   ),
   blockquote: (props: React.HTMLAttributes<HTMLQuoteElement>) => (
     <blockquote
-      className="my-6 border-l-4 border-foreground/20 pl-6 italic text-foreground/70"
+      className="my-6 border-l-4 border-foreground/20 pl-6 text-foreground/80"
       {...props}
     />
   ),
