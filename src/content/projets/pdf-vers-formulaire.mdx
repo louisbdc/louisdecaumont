@@ -1,0 +1,21 @@
+---
+title: "Du PDF au formulaire"
+start: "2026-03"
+period: "Mars 2026"
+kind: "Extension Chrome"
+reason: "Éviter de recopier à la main des dossiers papier dans un logiciel de gestion."
+description: "Une extension Chrome qui lit un PDF, même manuscrit, et remplit le formulaire ouvert, sans envoyer le document sur internet."
+stack: ["JavaScript", "Ollama"]
+image: "/screenshots/pdf-formulaire.webp"
+imageNote: "Le panneau de l'extension à côté d'un formulaire, avec un dossier fictif."
+---
+
+Une personne de mon entourage recopiait des dossiers manuscrits, champ par champ, dans son logiciel. J'ai fait une extension qui lit le PDF et préremplit le formulaire ouvert à côté.
+
+## Comment ça marche
+
+Chaque page est lue par un modèle d'IA installé sur l'ordinateur. Rien ne part sur internet, ce qui compte pour des dossiers personnels. L'extension repère ensuite les champs de la page, et un interrupteur permet de choisir ceux que l'on veut remplir.
+
+## Le plus difficile
+
+L'installation. L'extension s'adresse à quelqu'un qui n'ouvrira jamais un terminal. Il a fallu un installateur pour faire les réglages à sa place.

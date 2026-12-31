@@ -53,7 +53,7 @@ export function BlogFAQ({ faqs }: Readonly<{ faqs: FAQ[] }>) {
       <h2 className="mb-6 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
         Questions fréquentes
       </h2>
-      <div className="rounded-2xl border border-border bg-card px-6">
+      <div className="rounded-2xl bg-card px-6">
         {faqs.map((faq) => (
           <FAQItem key={faq.question} faq={faq} />
         ))}

@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
         destination: "/a-propos",
         permanent: true,
       },
+      {
+        source: "/developpeur-web-freelance-lyon",
+        destination: "/creation-site-internet-lyon",
+        permanent: true,
+      },
     ];
   },
   async headers() {

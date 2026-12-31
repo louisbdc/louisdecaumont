@@ -1,0 +1,29 @@
+---
+title: "Stips"
+start: "2026-04"
+period: "Depuis avril 2026"
+kind: "Application Android et plateforme web"
+reason: "Permettre de donner par carte à l'église, quand plus personne n'a de monnaie."
+description: "Stips, le don sans contact pour les paroisses : une application Android reliée à un terminal de paiement, et un espace web pour suivre chaque don."
+stack: ["Kotlin", "Next.js", "Node.js", "MySQL"]
+url: "https://stips.fr/"
+image: "/screenshots/stips.webp"
+homeOrder: 4
+---
+
+Stips sert à donner sans espèces, au tronc ou pendant la quête. Un téléphone Android affiche les montants, un terminal de paiement encaisse, et la paroisse retrouve ses dons en ligne.
+
+## Pourquoi ce projet
+
+Les fidèles ont de moins en moins de monnaie sur eux. Au départ, Stips vivait dans le code du Carnet en Ligne. Fin octobre 2026, je l'en ai sorti pour en faire un service indépendant, avec son site, son serveur et sa base.
+
+## Ce que j'ai fait
+
+- L'application Android en Kotlin, qui dialogue en Bluetooth avec le terminal.
+- Une seconde application qui verrouille le téléphone sur Stips, installe les mises à jour et permet de le dépanner à distance.
+- L'espace des paroisses : organisations, catalogue, rapports, rapprochement avec la banque.
+- Des outils pour l'exploitant, dont un agent qui l'aide à traiter ses demandes.
+
+## Le plus difficile
+
+Une église capte souvent mal. Un don accepté est donc enregistré sur le téléphone avant tout envoi, puis transmis quand le réseau revient. Il ne doit ni se perdre, ni partir deux fois.

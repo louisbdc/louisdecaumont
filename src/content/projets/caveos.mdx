@@ -1,0 +1,30 @@
+---
+title: "CaveOS"
+start: "2026-06"
+period: "Juin et juillet 2026"
+kind: "Application iOS"
+reason: "Gérer sa cave à vin sans réseau et sans dépendre d'un fabricant."
+description: "CaveOS, application iPhone de gestion de cave à vin en Swift : fonctionnement hors ligne, lecture d'étiquettes et serveur en Go."
+stack: ["Swift", "SwiftUI", "Go", "SQLite"]
+url: "https://apps.apple.com/fr/app/caveos-gestion-de-cave/id6783906869"
+urlLabel: "Voir sur l'App Store"
+homeOrder: 6
+image: "/screenshots/caveos.webp"
+---
+
+CaveOS sert à savoir ce que l'on a en cave, où c'est rangé et quand l'ouvrir. L'application est publiée sur l'App Store.
+
+## Pourquoi ce projet
+
+Une cave est souvent un sous-sol sans réseau. L'application devait donc fonctionner entièrement hors ligne : consulter, ajouter, déplacer et chercher une bouteille. Elle reste aussi indépendante des marques de caves, et l'inventaire peut être exporté.
+
+## Ce que j'ai fait
+
+- L'inventaire, avec le plan de la cave et le rangement par emplacement.
+- La lecture des étiquettes avec l'appareil photo.
+- Une estimation de la période où boire chaque vin, avec des rappels.
+- Un serveur en Go qui complète les informations quand il y a du réseau.
+
+## Le plus difficile
+
+Ranger devait demander moins d'effort que de ne rien noter. J'ai refait toute cette partie en juillet, jusqu'à pouvoir placer une bouteille d'un seul geste.

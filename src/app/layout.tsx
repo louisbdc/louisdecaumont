@@ -1,31 +1,30 @@
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
+import { Schibsted_Grotesk } from "next/font/google"
 import Script from "next/script"
 import "./globals.css"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { MotionProvider } from "@/components/motion-provider"
-import { BackgroundGlow } from "@/components/background-glow"
 import { CookieConsent } from "@/components/cookie-consent"
 
-const inter = Inter({
-  variable: "--font-inter",
+const schibsted = Schibsted_Grotesk({
+  variable: "--font-schibsted",
   subsets: ["latin"],
   display: "swap",
 })
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://louisdecaumont.fr"),
-  title: "Louis de Caumont — Sites Web et Apps Mobiles Sur Mesure",
+  title: "Louis de Caumont, développeur web et mobile à Lyon",
   description:
-    "Studio freelance d'un développeur full-stack à Lyon. 12 projets livrés en Next.js, React et Flutter. Site vitrine, e-commerce, SaaS et application mobile sur mesure.",
+    "Développeur web et mobile à Lyon. Sites, boutiques en ligne et applications : pourquoi chaque projet existe, et ce que j'y ai fait.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Louis de Caumont — Sites Web et Apps Mobiles Sur Mesure",
+    title: "Louis de Caumont, développeur web et mobile à Lyon",
     description:
-      "Studio freelance d'un développeur full-stack à Lyon. 12 projets livrés en Next.js, React et Flutter. Site vitrine, e-commerce, SaaS et application mobile sur mesure.",
+      "Développeur web et mobile à Lyon. Sites, boutiques en ligne et applications : pourquoi chaque projet existe, et ce que j'y ai fait.",
     type: "website",
     locale: "fr_FR",
     images: [
@@ -39,9 +38,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Louis de Caumont — Sites Web et Apps Mobiles Sur Mesure",
+    title: "Louis de Caumont, développeur web et mobile à Lyon",
     description:
-      "Studio freelance d'un développeur full-stack à Lyon. 12 projets livrés en Next.js, React et Flutter. Site vitrine, e-commerce, SaaS et application mobile sur mesure.",
+      "Développeur web et mobile à Lyon. Sites, boutiques en ligne et applications : pourquoi chaque projet existe, et ce que j'y ai fait.",
     images: [
       {
         url: "/og-image.png",
@@ -69,7 +68,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="fr" className={`${inter.variable} h-full antialiased`}>
+    <html lang="fr" className={`${schibsted.variable} h-full antialiased`}>
       <head>
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
@@ -232,7 +231,6 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col">
-        <BackgroundGlow />
         <MotionProvider>
           <Header />
           <main id="main-content" className="relative z-10 flex-1">{children}</main>

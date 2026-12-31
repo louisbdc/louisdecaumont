@@ -1,0 +1,53 @@
+---
+title: "Mappy"
+start: "2025-12"
+period: "Décembre 2025 à juin 2026"
+kind: "Outil de prospection et maquettes de sites"
+reason: "Trouver des entreprises dont le site mérite une refonte, et leur montrer le résultat avant de parler de devis."
+description: "Mappy, un outil qui repère les entreprises dont le site peut être amélioré, et les maquettes de refonte réalisées pour elles."
+stack: ["Rust", "MongoDB", "Redis", "Mistral", "Astro", "Next.js"]
+image: "/screenshots/mappy.webp"
+---
+
+Mappy est un outil de prospection construit à plusieurs, au sein de Stakon. Il cherche des entreprises sur Google Maps, regarde leur site et repère ceux qui ont besoin d'être refaits. Les refontes présentées plus bas viennent de ce travail.
+
+## Pourquoi ce projet
+
+Chercher des clients à la main prend un temps fou : ouvrir chaque fiche, visiter chaque site, noter ce qui ne va pas. Mappy fait ce premier tri. Il reste ensuite le plus intéressant, imaginer un meilleur site.
+
+## Ce que fait l'outil
+
+- Il recherche des entreprises par métier et par ville, et écarte les doublons.
+- Il examine leur site : aspect, version mobile, défauts visibles.
+- Il décide si une refonte a du sens, puis prépare un e-mail qui s'appuie sur ce qu'il a constaté.
+
+La première version était en Python. Elle a ensuite été réécrite en Rust, avec des files d'attente pour mener plusieurs recherches en même temps.
+
+## Le plus difficile
+
+Empêcher l'IA d'inventer. Un e-mail pouvait reprocher à un site de n'avoir aucun moyen de contact alors qu'il en avait un. J'ai ajouté des vérifications classiques, sans IA, qui contrôlent ce genre d'affirmation.
+
+## Les refontes
+
+Un devis est abstrait. Une page qui s'ouvre sur un téléphone, avec le bon métier et les bons mots, se comprend tout de suite. Ce sont des **maquettes de démonstration**, pas les sites officiels de ces entreprises.
+
+<Mockups>
+<Mockup name="Atelier KADOR" href="https://atelier-kador.sibulcod.workers.dev/" image="/screenshots/atelier-kador.webp">Joaillerie à Strasbourg : le nom de l'atelier sert de fenêtre sur les bijoux.</Mockup>
+<Mockup name="Style Unique" href="https://style-unique-landing.sibulcod.workers.dev/" image="/screenshots/style-unique-landing.webp">Conseil en image : la prise de rendez-vous dès le premier écran.</Mockup>
+<Mockup name="Chaud Mirette" href="https://chaudmiretteprod.sibulcod.workers.dev/" image="/screenshots/chaudmiretteprod.webp">Production vidéo à Lille : les films se lancent au survol, dans une tablette qui se redresse au défilement.</Mockup>
+<Mockup name="Labo XV" href="https://labo-xv.sibulcod.workers.dev/" image="/screenshots/labo-xv.webp">Laboratoires d'analyses : une carte des laboratoires et la prise de rendez-vous.</Mockup>
+<Mockup name="Sport Santé Prévention" href="https://sportsanteprevention.sibulcod.workers.dev/" image="/screenshots/sportsanteprevention.webp">Cabinet pluridisciplinaire : deux publics à orienter, entreprises et particuliers.</Mockup>
+<Mockup name="Laetitia Mathis" href="https://laetitiamathis-kinesiologie.sibulcod.workers.dev/" image="/screenshots/laetitiamathis-kinesiologie.webp">Kinésiologie : la réservation intégrée à la page.</Mockup>
+<Mockup name="Archibald Ouramdane" href="https://archibald-ouramdane.sibulcod.workers.dev/" image="/screenshots/archibald-ouramdane.webp">Thérapie manuelle : un rendez-vous en une minute.</Mockup>
+<Mockup name="Webmarketing Lille" href="https://webmarketing-lille.sibulcod.workers.dev/" image="/screenshots/webmarketing-lille.webp">Agence de communication : une comparaison de vitesse entre le site d'origine et la maquette.</Mockup>
+</Mockups>
+
+## D'autres maquettes de la même période
+
+<Mockups>
+<Mockup name="Atelier Kunz" href="https://atelier-kunz.vercel.app/" image="/screenshots/atelier-kunz.webp">Restauration d'art : une seule œuvre, en plein écran.</Mockup>
+<Mockup name="Pascal Nourtier" href="https://nutritionniste-paris.vercel.app/" image="/screenshots/nutritionniste-paris.webp">Nutrition à Paris.</Mockup>
+<Mockup name="NutriFitness" href="https://nutrifitness.vercel.app/" image="/screenshots/nutrifitness.webp">Nutrition et sport : une première direction, tout en illustration.</Mockup>
+<Mockup name="NutriFitness, seconde version" href="https://nutrifitness-delta.vercel.app/" image="/screenshots/nutrifitness-v2.webp">Nutrition et sport : le catalogue passe devant.</Mockup>
+<Mockup name="CycloCare" href="https://cyclocare-maquette-by-stakon-2026.vercel.app/" image="/screenshots/cyclocare.webp">Ateliers vélo en entreprise.</Mockup>
+</Mockups>

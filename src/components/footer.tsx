@@ -12,8 +12,8 @@ export function Footer() {
   const recentPosts = getAllPosts().slice(0, 3)
 
   return (
-    <footer className="relative z-10 border-t border-border px-6 py-10">
-      <div className="mx-auto flex max-w-7xl flex-col gap-8">
+    <footer className="relative z-10 py-14">
+      <div className="mx-auto flex max-w-7xl flex-col px-6 gap-8">
         <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
           <div>
             <p className="mb-3 text-sm font-semibold text-foreground">
@@ -22,20 +22,35 @@ export function Footer() {
             <p className="text-sm text-muted-foreground">
               Développeur web freelance à Lyon.
               <br />
-              Sites Next.js sur mesure, SEO et performance.
+              Sites, boutiques et applications.
             </p>
           </div>
           <div>
             <p className="mb-3 text-sm font-semibold text-foreground">Site</p>
             <ul className="flex flex-col gap-2">
               <li>
+                <Link href="/projets" className={footerLinkClass}>
+                  Projets
+                </Link>
+              </li>
+              <li>
+                <Link href="/projets/diskovery" className={footerLinkClass}>
+                  Diskovery pour macOS
+                </Link>
+              </li>
+              <li>
+                <Link href="/methode" className={footerLinkClass}>
+                  Méthode
+                </Link>
+              </li>
+              <li>
                 <Link href="/a-propos" className={footerLinkClass}>
                   À propos
                 </Link>
               </li>
               <li>
-                <Link href="/developpeur-web-freelance-lyon" className={footerLinkClass}>
-                  Freelance à Lyon
+                <Link href="/creation-site-internet-lyon" className={footerLinkClass}>
+                  Création de site à Lyon
                 </Link>
               </li>
               <li>
@@ -101,7 +116,7 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="flex flex-col items-center justify-between gap-4 border-t border-border pt-6 sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-4 pt-6 sm:flex-row">
           <p className="text-sm text-muted-foreground">
             &copy; {currentYear} Louis de Caumont. Tous droits réservés.
           </p>

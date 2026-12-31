@@ -1,17 +1,22 @@
+import { HeaderPreview } from "@/components/header"
 import { Hero } from "@/components/hero"
-import { TechMarquee } from "@/components/tech-marquee"
-import { ProjectsSection } from "@/components/projects-section"
-import { AboutSection } from "@/components/about-section"
+import { DeviceIntro } from "@/components/device-intro"
+import { SelectedProjects } from "@/components/selected-projects"
+import { JourneySection } from "@/components/journey-section"
+import { MethodSection } from "@/components/method-section"
 import { BlogSection } from "@/components/blog-section"
 import { ContactSection } from "@/components/contact-section"
 
 export default function Home() {
   return (
     <>
-      <Hero />
-      <TechMarquee />
-      <ProjectsSection />
-      <AboutSection />
+      <DeviceIntro>
+        <HeaderPreview />
+        <Hero />
+      </DeviceIntro>
+      <SelectedProjects />
+      <JourneySection />
+      <MethodSection />
       <BlogSection />
       <ContactSection />
     </>

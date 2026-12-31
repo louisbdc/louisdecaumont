@@ -58,7 +58,7 @@ export function Breadcrumb({ items, className }: BreadcrumbProps) {
                     {item.label}
                   </Link>
                 ) : (
-                  <span className="text-foreground/60 line-clamp-1">
+                  <span className="text-foreground/70 line-clamp-1">
                     {item.label}
                   </span>
                 )}

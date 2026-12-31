@@ -1,5 +1,6 @@
 "use client"
 
+import { PageHero } from "@/components/page-hero"
 import { useState, useRef, type ComponentType, type SVGProps, type FormEvent } from "react"
 import { motion } from "framer-motion"
 import { Mail, ArrowUpRight, MapPin, Clock, Loader2, CheckCircle, AlertCircle } from "lucide-react"
@@ -114,32 +115,23 @@ export function ContactPage() {
   }
 
   return (
-    <div className="px-6 pt-32 pb-24">
-      <div className="mx-auto max-w-5xl">
-        {/* Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="mb-16"
-        >
-          <p className="mb-3 text-sm font-medium uppercase tracking-widest text-muted-foreground">
-            Contact
-          </p>
-          <h1 className="mb-4 text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
-            Travaillons ensemble
-          </h1>
-          <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            Un projet en tête ? Une question ? Je suis disponible pour en
-            discuter et trouver la meilleure solution pour vos besoins.
-          </p>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+    <>
+      <PageHero image="contact" title="Travaillons ensemble" breadcrumb={[{ label: "Contact" }]}>
+        <p>
+          Un projet en tête ? Une question ? Je suis disponible pour en discuter et trouver la meilleure solution
+          pour vos besoins.
+        </p>
+      </PageHero>
+      <div className="px-6 py-20 sm:py-28">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-16">
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             Décrivez votre projet en quelques lignes : site vitrine, application
             web, plateforme SaaS ou refonte de site existant. Je reviens vers
             vous sous 48h avec une première analyse et une estimation
             personnalisée. Premier échange gratuit et sans engagement.
           </p>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+          <p className="mt-3 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             Basé à Lyon, je travaille avec des clients dans toute la France et
             en Belgique. Que votre projet soit simple ou complexe, chaque
             demande reçoit une réponse détaillée et adaptée à vos objectifs
@@ -147,7 +139,7 @@ export function ContactPage() {
             spécialités : Next.js, React, TypeScript, Flutter et le SEO
             technique.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid gap-12 lg:grid-cols-2">
           {/* Contact form */}
@@ -157,7 +149,7 @@ export function ContactPage() {
             transition={{ duration: 0.5, delay: 0.1 }}
             ref={formRef}
             onSubmit={handleSubmit}
-            className="glass neu-shadow flex flex-col gap-5 rounded-2xl p-8"
+            className="glass flex flex-col gap-5 rounded-2xl p-8"
           >
             <div className="grid gap-5 sm:grid-cols-2">
               <div>
@@ -173,7 +165,7 @@ export function ContactPage() {
                   type="text"
                   required
                   placeholder="Votre nom"
-                  className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary/20"
+                  className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
                 />
               </div>
               <div>
@@ -189,7 +181,7 @@ export function ContactPage() {
                   type="email"
                   required
                   placeholder="votre@email.com"
-                  className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary/20"
+                  className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -207,7 +199,7 @@ export function ContactPage() {
                 type="text"
                 required
                 placeholder="De quoi s'agit-il ?"
-                className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary/20"
+                className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
               />
             </div>
 
@@ -224,7 +216,7 @@ export function ContactPage() {
                 required
                 rows={5}
                 placeholder="Décrivez votre projet, vos besoins, vos délais..."
-                className="neu-inset w-full resize-none rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/50 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary/20"
+                className="neu-inset w-full resize-none rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
               />
             </div>
 
@@ -247,7 +239,7 @@ export function ContactPage() {
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="flex items-center gap-2 rounded-xl bg-emerald-50 px-4 py-3 text-sm text-emerald-700"
+                className="flex items-center gap-2 rounded-xl bg-secondary px-4 py-3 text-base text-foreground"
               >
                 <CheckCircle size={16} />
                 Message envoyé avec succès ! Je reviens vers vous sous 48h.
@@ -258,7 +250,7 @@ export function ContactPage() {
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="flex items-center gap-2 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700"
+                className="flex items-center gap-2 rounded-xl bg-secondary px-4 py-3 text-base text-destructive"
               >
                 <AlertCircle size={16} />
                 {errorMessage}
@@ -288,7 +280,7 @@ export function ContactPage() {
                       ? undefined
                       : "noopener noreferrer"
                   }
-                  className="glass neu-shadow group flex cursor-pointer items-center gap-4 rounded-2xl p-5 transition-all duration-300 hover:scale-[1.01] hover:shadow-lg"
+                  className="glass group flex cursor-pointer items-center gap-4 rounded-2xl p-5 transition-all duration-300 hover:bg-secondary"
                 >
                   <div className="shrink-0 rounded-lg bg-muted p-2.5">
                     <Icon className="h-5 w-5 text-foreground" />
@@ -314,7 +306,7 @@ export function ContactPage() {
               {info.map((item) => (
                 <div
                   key={item.label}
-                  className="glass neu-shadow-sm rounded-2xl p-5"
+                  className="glass rounded-2xl p-5"
                 >
                   <item.icon
                     size={20}
@@ -338,11 +330,11 @@ export function ContactPage() {
           transition={{ duration: 0.5 }}
           className="mt-20"
         >
-          <h2 className="mb-8 text-sm font-medium uppercase tracking-widest text-muted-foreground">
+          <h2 className="titre-section mb-10">
             Questions fréquentes
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <div className="glass neu-shadow-sm rounded-2xl p-6">
+            <div className="glass rounded-2xl p-6">
               <h3 className="mb-2 text-base font-semibold text-foreground">
                 Comment se déroule un premier échange ?
               </h3>
@@ -354,7 +346,7 @@ export function ContactPage() {
                 de vous proposer une solution adaptée.
               </p>
             </div>
-            <div className="glass neu-shadow-sm rounded-2xl p-6">
+            <div className="glass rounded-2xl p-6">
               <h3 className="mb-2 text-base font-semibold text-foreground">
                 Quels sont les délais habituels ?
               </h3>
@@ -366,7 +358,7 @@ export function ContactPage() {
                 pour suivre l&apos;avancement du projet.
               </p>
             </div>
-            <div className="glass neu-shadow-sm rounded-2xl p-6">
+            <div className="glass rounded-2xl p-6">
               <h3 className="mb-2 text-base font-semibold text-foreground">
                 Que comprend le tarif ?
               </h3>
@@ -382,6 +374,7 @@ export function ContactPage() {
           </div>
         </motion.div>
       </div>
-    </div>
+      </div>
+    </>
   )
 }

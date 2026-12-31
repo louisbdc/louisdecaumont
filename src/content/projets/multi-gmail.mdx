@@ -1,0 +1,19 @@
+---
+title: "Multi-Gmail"
+start: "2026-11"
+period: "Novembre 2026"
+kind: "Outil"
+reason: "Donner à Claude l'accès à plusieurs boîtes Gmail, au lieu d'une seule."
+description: "Multi-Gmail, un serveur MCP qui relie plusieurs boîtes Gmail à Claude par un seul connecteur."
+stack: ["TypeScript", "MCP", "OAuth", "Docker"]
+image: "/screenshots/multi-gmail.webp"
+imageNote: "La page d'administration, avec des adresses d'exemple."
+---
+
+Entre mes projets, j'ai plusieurs adresses. Le connecteur Gmail que j'utilisais n'en gérait qu'une. J'ai donc écrit un petit serveur qui les réunit : chaque demande précise simplement la boîte concernée.
+
+## Ce que j'ai fait
+
+- La connexion à Google pour chaque compte.
+- L'accès protégé par OAuth, avec des invitations à usage unique.
+- Une page d'administration, et l'installation sur mon serveur.

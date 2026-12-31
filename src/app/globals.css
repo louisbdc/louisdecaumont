@@ -1,23 +1,78 @@
 @import "tailwindcss";
 
-@theme inline {
-  --color-background: #FAFAFA;
-  --color-foreground: #09090B;
-  --color-card: rgba(255, 255, 255, 0.7);
-  --color-card-foreground: #09090B;
-  --color-muted: #F4F4F5;
-  --color-muted-foreground: #52525B;
-  --color-primary: #18181B;
-  --color-primary-foreground: #FFFFFF;
-  --color-secondary: #F4F4F5;
-  --color-secondary-foreground: #18181B;
-  --color-accent: #52525B;
-  --color-accent-foreground: #FFFFFF;
-  --color-border: #E4E4E7;
-  --color-ring: #18181B;
-  --color-destructive: #EF4444;
+/* Noir, blanc, aluminium. La pièce est noire ; .clair est l'écran allumé. */
+@theme {
+  --color-background: #050505;
+  --color-foreground: #F2F2F0;
+  --color-card: #131314;
+  --color-card-foreground: #F2F2F0;
+  --color-muted: #131314;
+  --color-muted-foreground: #A6A6A9;
+  --color-primary: #F2F2F0;
+  --color-primary-foreground: #0B0B0C;
+  --color-secondary: #1E1E20;
+  --color-secondary-foreground: #F2F2F0;
+  --color-accent: #F2F2F0;
+  --color-accent-foreground: #0B0B0C;
+  --color-border: #29292C;
+  --color-ring: #F2F2F0;
+  --color-destructive: #FF7B72;
+}
 
-  --font-sans: var(--font-inter);
+@theme inline {
+  --font-sans: var(--font-schibsted);
+}
+
+.clair {
+  --color-background: #F5F5F4;
+  --color-foreground: #101011;
+  --color-card: #E9E9E8;
+  --color-muted: #E9E9E8;
+  --color-muted-foreground: #57575B;
+  --color-primary: #101011;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #E9E9E8;
+  --color-secondary-foreground: #101011;
+  --color-accent: #101011;
+  --color-accent-foreground: #FFFFFF;
+  --color-border: #D9D9D8;
+  --color-ring: #101011;
+  color: var(--color-foreground);
+}
+
+/* Grands titres */
+.titre-page,
+.titre-section {
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+.titre-page {
+  font-size: clamp(2.75rem, 7vw, 6.5rem);
+}
+.titre-section {
+  font-size: clamp(2.25rem, 5vw, 4.5rem);
+}
+
+.annee {
+  font-size: clamp(5rem, 15vw, 13rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 0.8;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Assombrit le rendu là où le texte se pose. */
+.voile {
+  background: linear-gradient(to top, var(--color-background) 22%, rgb(5 5 5 / 0.8) 60%, rgb(5 5 5 / 0.3));
+}
+@media (min-width: 768px) {
+  .voile {
+    background:
+      linear-gradient(to top, var(--color-background), transparent 22%),
+      linear-gradient(to right, rgb(5 5 5 / 0.9) 15%, rgb(5 5 5 / 0.72) 45%, transparent 74%);
+  }
 }
 
 html {
@@ -28,15 +83,14 @@ html {
   html {
     scroll-behavior: auto;
   }
+}
 
-  .marquee,
-  .marquee-reverse {
-    animation: none !important;
-  }
+html {
+  color-scheme: dark;
 }
 
 body {
-  background-color: transparent;
+  background-color: var(--color-background);
   color: var(--color-foreground);
   font-family: var(--font-sans), system-ui, sans-serif;
 }
@@ -46,65 +100,21 @@ body {
   color: var(--color-primary-foreground);
 }
 
-/*
- * Glass — ONLY on header (fixed, small area = acceptable GPU cost).
- * Cards use simple bg + border instead of backdrop-filter.
- */
-.glass-header {
-  background: rgba(250, 250, 250, 0.7);
-  backdrop-filter: blur(20px) saturate(140%);
-  -webkit-backdrop-filter: blur(20px) saturate(140%);
-  border-bottom: 1px solid var(--color-border);
-}
-
-/* Cards — no backdrop-filter, just semi-transparent bg */
-.glass {
-  background: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.7);
-}
-
+/* Surfaces à plat : le fond, un cran plus foncé. */
+.glass,
 .glass-strong {
-  background: rgba(255, 255, 255, 0.75);
-  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: var(--color-card);
 }
 
-.neu-shadow {
-  box-shadow:
-    6px 6px 20px rgba(0, 0, 0, 0.06),
-    -3px -3px 12px rgba(255, 255, 255, 0.8);
-}
-
-.neu-shadow-sm {
-  box-shadow:
-    3px 3px 10px rgba(0, 0, 0, 0.05),
-    -2px -2px 8px rgba(255, 255, 255, 0.7);
-}
-
+/* Champs de formulaire et pastilles */
 .neu-inset {
-  box-shadow:
-    inset 2px 2px 6px rgba(0, 0, 0, 0.06),
-    inset -2px -2px 6px rgba(255, 255, 255, 0.7);
+  background: #0B0B0C;
+  box-shadow: inset 0 0 0 1px #6F6F74;
 }
 
-/* Marquee — pure CSS, no JS per frame */
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-@keyframes marquee-reverse {
-  from { transform: translateX(-50%); }
-  to { transform: translateX(0); }
-}
-
-.marquee {
-  animation: marquee 40s linear infinite;
-  will-change: transform;
-}
-
-.marquee-reverse {
-  animation: marquee-reverse 40s linear infinite;
-  will-change: transform;
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 3px;
 }
 
 /* Hide scrollbar but keep scroll functionality */
@@ -114,4 +124,278 @@ body {
 }
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
+}
+
+@keyframes mac-reveal {
+  to { opacity: 1; pointer-events: auto; }
+}
+
+/* Intro : le Mac s'ouvre (sur mobile, le téléphone pivote) au défilement et on entre dans son écran.
+   Sans JavaScript, sans WebGL, en mouvement réduit ou sur un écran trop bas, le hero reste une section normale. */
+.mac-canvas,
+.mac-open,
+.mac-screen > [aria-hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (min-height: 560px) {
+  .mac-intro:not([data-phase="off"]) {
+    height: 480lvh;
+    background: var(--color-background);
+
+    .mac-stage {
+      position: sticky;
+      top: 0;
+      height: 100lvh;
+      overflow: hidden;
+    }
+    .mac-canvas {
+      display: block;
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 900ms ease-out;
+    }
+    .mac-canvas[data-ready] {
+      opacity: 1;
+    }
+    .mac-screen {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      align-items: center;
+      background: var(--color-background);
+      transform-origin: 0 0;
+      opacity: 0;
+      pointer-events: none;
+    }
+    /* Focus clavier pendant le chargement : jamais sur un élément invisible. */
+    .mac-screen:focus-within {
+      opacity: 1 !important;
+      transform: none !important;
+      pointer-events: auto;
+    }
+    /* Si le JavaScript n'arrive pas, le hero apparaît quand même. */
+    &:not([data-started]) .mac-screen {
+      animation: mac-reveal 0s 8s forwards;
+    }
+    .mac-open button:focus-visible {
+      outline-color: #f2f2f0;
+    }
+    .mac-screen > [aria-hidden] {
+      display: block;
+    }
+    .mac-screen > section {
+      padding-block: 5rem 1.5rem;
+    }
+    .mac-open {
+      display: flex;
+      bottom: calc(100lvh - 100svh + 2rem);
+      transition: opacity 300ms;
+    }
+    &:not([data-phase="dark"]) .mac-open {
+      opacity: 0;
+      visibility: hidden;
+    }
+    &[data-phase="in"] .mac-screen {
+      opacity: 1;
+      pointer-events: auto;
+    }
+  }
+
+  body:has(.mac-intro[data-phase="dark"]) header {
+    background: transparent;
+    & :is(a, button) {
+      color: #f2f2f0;
+      outline-color: #f2f2f0;
+    }
+    &:has([aria-expanded="true"]) {
+      background: #0b0b0c;
+    }
+  }
+  body:has(.mac-intro[data-phase="enter"]) header:not(:focus-within) {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (min-height: 560px) and (max-width: 767px) {
+  /* Version courte : à peine plus d'un écran à faire défiler. */
+  .mac-intro:not([data-phase="off"]) {
+    height: 235lvh;
+  }
+  .mac-intro:not([data-phase="off"]) .mac-screen > section {
+    gap: 1.25rem;
+    & h1 { font-size: 2rem; }
+    & p { margin-top: 1rem; font-size: 1.0625rem; }
+    & h1 ~ div { margin-top: 1.25rem; }
+    & img { order: -1; width: 5.5rem; }
+  }
+}
+
+/* Section projets : un Mac 3D reste en place à droite, son écran suit le projet lu. */
+.showcase-stage {
+  display: none;
+}
+
+@media (min-width: 1024px) and (min-height: 560px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  /* Mise en page réservée avant le chargement : rien ne saute quand le Mac arrive. */
+  .showcase:not([data-mode="cards"]) {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+    gap: 2rem;
+
+    & > ul {
+      display: block;
+      margin-top: 0;
+      grid-row: 1;
+      grid-column: 1;
+    }
+    & > ul > li {
+      display: flex;
+      align-items: center;
+      min-height: 82vh;
+    }
+    &[data-mode="3d"] > ul img {
+      display: none;
+    }
+    .showcase-title {
+      font-size: clamp(2.5rem, 4vw, 4rem);
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+    .showcase-stage {
+      display: block;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      grid-row: 1;
+      grid-column: 1 / -1;
+      width: 100vw;
+      margin-left: calc(50% - 50vw);
+    }
+    /* Toute la fenêtre : le Mac fait un tour complet sans qu'aucun cadre ne le coupe. */
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    & > ul {
+      position: relative;
+      z-index: 1;
+      pointer-events: none;
+    }
+    & > ul a { pointer-events: auto; }
+  }
+}
+
+/* Trois relecteurs : gros plan sur un objectif, recul, puis chacun s'allume avec son texte.
+   Sans 3D, la section est une suite de textes ordinaire. */
+.lenses-stage {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: 7rem 1.5rem;
+  display: grid;
+  gap: 2.5rem;
+}
+.lenses canvas,
+.lenses-line {
+  display: none;
+}
+.lenses-title { max-width: 52rem; }
+.lenses-intro { max-width: 40rem; }
+.lenses-cards { display: grid; gap: 2.5rem; }
+@media (min-width: 768px) {
+  .lenses-cards { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (min-height: 560px) {
+  /* Hauteur réservée avant le chargement : rien ne saute quand la scène arrive. */
+  .lenses:not([data-mode="cards"]) {
+    height: 620lvh;
+
+    .lenses-stage {
+      position: sticky;
+      top: 0;
+    }
+    canvas {
+      display: block;
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+  }
+  .lenses[data-mode="3d"] {
+    .lenses-stage {
+      display: block;
+      max-width: none;
+      height: 100lvh;
+      padding: 0;
+      overflow: hidden;
+    }
+    [data-part] {
+      position: absolute;
+      opacity: 0;
+    }
+    .lenses-title {
+      inset: 0;
+      display: grid;
+      place-content: center;
+      max-width: none;
+      padding-inline: 6vw;
+      font-size: clamp(2.5rem, 7vw, 8rem);
+      line-height: 0.95;
+      text-align: center;
+    }
+    .lenses-intro {
+      left: max(1.5rem, (100vw - 80rem) / 2 + 1.5rem);
+      bottom: 14lvh;
+      max-width: min(21rem, 24vw);
+    }
+    .lenses-cards li {
+      width: min(20rem, 22vw);
+      translate: 0 -1.35rem;
+    }
+    .lenses-cards li:nth-child(-n + 2) { left: max(1.5rem, (100vw - 80rem) / 2 + 1.5rem); }
+    .lenses-cards li:nth-child(3) { right: max(1.5rem, (100vw - 80rem) / 2 + 1.5rem); }
+    .lenses-line {
+      display: block;
+      height: 1px;
+      background: rgb(242 242 240 / 0.55);
+    }
+    .lenses-end {
+      left: max(1.5rem, (100vw - 80rem) / 2 + 1.5rem);
+      bottom: 12lvh;
+      max-width: 22rem;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (min-height: 560px) and (max-width: 767px) {
+  .lenses:not([data-mode="cards"]) { height: 380lvh; }
+  .lenses[data-mode="3d"] {
+    & .lenses-title { padding-inline: 1.5rem; }
+    & .lenses-stage::after {
+      content: "";
+      position: absolute;
+      inset: 45% 0 0;
+      background: linear-gradient(to top, var(--color-background) 45%, transparent);
+    }
+    & [data-part] { z-index: 1; }
+    & .lenses-cards li,
+    & .lenses-cards li:nth-child(3),
+    & .lenses-intro,
+    & .lenses-end {
+      top: auto !important;
+      bottom: calc(100lvh - 100svh + 3rem);
+      left: 1.5rem;
+      right: 1.5rem;
+      width: auto;
+      max-width: none;
+      translate: none;
+    }
+  }
 }

@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { motion } from "framer-motion"
 import { Code2, Paintbrush, TrendingUp, Headphones } from "lucide-react"
 
@@ -8,6 +9,7 @@ interface TeamMember {
   readonly role: string
   readonly description: string
   readonly icon: typeof Code2
+  readonly image?: string
   readonly expertise: readonly string[]
 }
 
@@ -18,6 +20,7 @@ const teamMembers: readonly TeamMember[] = [
     description:
       "Architecte technique et développeur full-stack. Je conçois la structure, le code et la vision de chaque projet. Mon objectif : des sites performants, maintenables et beaux.",
     icon: Code2,
+    image: "/louis-de-caumont-2026.webp",
     expertise: [
       "Next.js",
       "React",
@@ -138,9 +141,21 @@ export function TeamPage() {
               className="glass neu-shadow group flex flex-col rounded-2xl p-7 transition-all duration-300 hover:scale-[1.02] hover:shadow-lg"
             >
               <div className="mb-5 flex items-center gap-4">
-                <div className="shrink-0 rounded-lg bg-muted p-2.5">
-                  <member.icon size={24} className="text-foreground" />
-                </div>
+                {member.image ? (
+                  <div className="shrink-0 overflow-hidden rounded-full">
+                    <Image
+                      src={member.image}
+                      alt={member.name}
+                      width={48}
+                      height={48}
+                      className="h-12 w-12 object-cover"
+                    />
+                  </div>
+                ) : (
+                  <div className="shrink-0 rounded-lg bg-muted p-2.5">
+                    <member.icon size={24} className="text-foreground" />
+                  </div>
+                )}
                 <div>
                   <h3 className="text-base font-semibold text-foreground">
                     {member.name}

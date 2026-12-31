@@ -143,7 +143,7 @@ export function DiskoveryPage({
       <section className="mx-auto max-w-7xl px-6">
         <Breadcrumb items={[{ label: "Projets" }, { label: "Diskovery" }]} />
 
-        <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-8">
+        <div className="grid items-center gap-12 *:min-w-0 lg:grid-cols-2 lg:gap-8">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
@@ -167,7 +167,7 @@ export function DiskoveryPage({
                 <Terminal size={12} />
                 Pensé pour les devs
               </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-600">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">
                 Gratuit & open source
               </span>
             </div>
@@ -214,7 +214,7 @@ export function DiskoveryPage({
       <section className="mx-auto mt-20 max-w-7xl px-6">
         <motion.div
           {...fadeUp}
-          className="grid grid-cols-2 gap-4 rounded-3xl glass neu-shadow p-6 sm:p-8 lg:grid-cols-4"
+          className="grid grid-cols-2 gap-4 rounded-3xl glass p-6 sm:p-8 lg:grid-cols-4"
         >
           {stats.map((stat) => (
             <div key={stat.label} className="text-center">
@@ -297,7 +297,7 @@ export function DiskoveryPage({
             <ul className="mt-5 space-y-4">
               {diskoveryWins.map((win) => (
                 <li key={win} className="flex items-start gap-3 text-sm text-primary-foreground/90">
-                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-400/20 text-emerald-300">
+                  <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-foreground/10 text-primary-foreground">
                     <Check size={13} />
                   </span>
                   {win}
@@ -312,7 +312,7 @@ export function DiskoveryPage({
       <section className="mx-auto mt-24 max-w-7xl px-6">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <motion.div {...fadeUp}>
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#0a84ff]/10 px-3 py-1 text-xs font-semibold text-[#0a84ff]">
+            <span className="inline-flex items-center gap-2 rounded-full bg-[#0a84ff]/10 px-3 py-1 text-xs font-semibold text-[#6db8ff]">
               <HardDrive size={13} /> Outil 1
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -358,7 +358,7 @@ export function DiskoveryPage({
             transition={{ ...fadeUp.transition, delay: 0.1 }}
             className="lg:order-2"
           >
-            <span className="inline-flex items-center gap-2 rounded-full bg-orange-500/10 px-3 py-1 text-xs font-semibold text-orange-600">
+            <span className="inline-flex items-center gap-2 rounded-full bg-orange-500/10 px-3 py-1 text-xs font-semibold text-orange-400">
               <Package size={13} /> Outil 2
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -397,7 +397,7 @@ export function DiskoveryPage({
       <section className="mx-auto mt-28 max-w-7xl px-6">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <motion.div {...fadeUp}>
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#0a84ff]/10 px-3 py-1 text-xs font-semibold text-[#0a84ff]">
+            <span className="inline-flex items-center gap-2 rounded-full bg-[#0a84ff]/10 px-3 py-1 text-xs font-semibold text-[#6db8ff]">
               <FileSearch size={13} /> Outil 3
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -439,7 +439,7 @@ export function DiskoveryPage({
       <section className="mx-auto mt-28 max-w-4xl px-6">
         <motion.div
           {...fadeUp}
-          className="relative overflow-hidden rounded-3xl glass neu-shadow p-8 text-center sm:p-12"
+          className="relative overflow-hidden rounded-3xl glass p-8 text-center sm:p-12"
         >
           <div className="absolute -top-20 left-1/2 -z-10 h-56 w-56 -translate-x-1/2 rounded-full bg-[#0a84ff]/15 blur-3xl" />
           <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-primary-foreground">
@@ -467,7 +467,7 @@ export function DiskoveryPage({
             transition={{ ...fadeUp.transition, delay: 0.1 }}
             className="lg:order-2"
           >
-            <span className="inline-flex items-center gap-2 rounded-full bg-orange-500/10 px-3 py-1 text-xs font-semibold text-orange-600">
+            <span className="inline-flex items-center gap-2 rounded-full bg-orange-500/10 px-3 py-1 text-xs font-semibold text-orange-400">
               <Hammer size={13} /> Outil 4
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -559,7 +559,7 @@ export function DiskoveryPage({
       <section className="mx-auto mt-32 max-w-7xl px-6">
         <div className="grid items-center gap-10 rounded-3xl bg-primary p-8 text-primary-foreground sm:p-12 lg:grid-cols-2 lg:gap-16">
           <motion.div {...fadeUp}>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold">
+            <span className="inline-flex items-center gap-2 rounded-full bg-primary-foreground/10 px-3 py-1 text-xs font-semibold">
               <Boxes size={13} /> Architecture
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
@@ -623,7 +623,7 @@ export function DiskoveryPage({
               key={step.title}
               {...fadeUp}
               transition={{ ...fadeUp.transition, delay: i * 0.1 }}
-              className="relative rounded-2xl glass neu-shadow p-6"
+              className="relative rounded-2xl glass p-6"
             >
               <span className="text-3xl font-bold text-foreground/15">
                 0{i + 1}
@@ -663,7 +663,7 @@ export function DiskoveryPage({
       <section className="mx-auto my-32 max-w-7xl px-6">
         <motion.div
           {...fadeUp}
-          className="relative overflow-hidden rounded-3xl glass neu-shadow px-6 py-16 text-center sm:px-12"
+          className="relative overflow-hidden rounded-3xl glass px-6 py-16 text-center sm:px-12"
         >
           <div className="absolute -top-24 left-1/2 -z-10 h-64 w-64 -translate-x-1/2 rounded-full bg-[#0a84ff]/15 blur-3xl" />
           <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl">

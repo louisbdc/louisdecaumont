@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next"
 import { getAllPosts } from "@/lib/blog"
+import { getArticleProjects } from "@/lib/projects"
 
 const BASE_URL = "https://louisdecaumont.fr"
 
@@ -12,10 +13,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: BASE_URL, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 1 },
-    { url: `${BASE_URL}/developpeur-web-freelance-lyon`, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 0.95 },
+    { url: `${BASE_URL}/creation-site-internet-lyon`, lastModified: new Date("2026-12-31"), changeFrequency: "monthly", priority: 0.95 },
     { url: `${BASE_URL}/a-propos`, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/blog`, lastModified: latestPostDate, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/contact`, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/methode`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/projets`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/projets/diskovery`, lastModified: new Date("2026-06-22"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/mentions-legales`, lastModified: STATIC_LAST_MOD, changeFrequency: "yearly", priority: 0.3 },
   ]
@@ -27,5 +30,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }))
 
-  return [...staticRoutes, ...blogRoutes]
+  const projectRoutes: MetadataRoute.Sitemap = getArticleProjects().map((project) => ({
+    url: `${BASE_URL}/projets/${project.slug}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }))
+
+  return [...staticRoutes, ...projectRoutes, ...blogRoutes]
 }

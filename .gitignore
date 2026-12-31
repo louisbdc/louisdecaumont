@@ -50,3 +50,6 @@ squirrel.toml
 # IDE
 .vscode/
 .idea/
+
+# sauvegardes automatiques de Blender
+*.blend1

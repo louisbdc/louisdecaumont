@@ -8,7 +8,7 @@ Unsplash, chaque photo est créditée à son auteur avec un lien retour vers son
 
 - **Photographe** : Jonathan Vinial ([@__jonathan__](https://unsplash.com/@__jonathan__))
 - **Photo** : <https://unsplash.com/photos/KrPMdG7v_nI>
-- **Utilisation** : illustration de la section "Un développeur freelance, pas une agence" sur `/developpeur-web-freelance-lyon`
+- **Utilisation** : plus utilisée depuis la page `/creation-site-internet-lyon`
 
 ## blog-prix-architecture.jpg
 
