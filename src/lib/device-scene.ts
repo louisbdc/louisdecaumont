@@ -120,7 +120,7 @@ function screenCorners(screen: THREE.Mesh, topAtFront: boolean) {
 }
 
 /** Dresse le téléphone face à +Z, centré sur l'origine. */
-function standUp(phone: THREE.Object3D) {
+export function standUp(phone: THREE.Object3D) {
   const pivot = new THREE.Group()
   pivot.add(phone)
   pivot.rotation.x = Math.PI / 2

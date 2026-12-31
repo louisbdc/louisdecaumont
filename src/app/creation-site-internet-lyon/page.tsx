@@ -153,7 +153,7 @@ export default function CreationSiteLyonPage() {
   return (
     <ServicePage
       info={info}
-      intro="Je suis Louis, développeur web freelance à Lyon. Je dessine et je construis votre site moi-même, à partir de 3 000 €, et vous me parlez directement du début à la fin."
+      intro="Je m'appelle Louis, développeur web freelance à Lyon. Je dessine et je construis votre site moi-même, à partir de 3 000 €, et vous me parlez directement du début à la fin."
       secondaryLink={{ href: "#prix", label: "Voir les prix" }}
       faq={faq}
       prices={offers.map((offer) => ({ ...offer, name: offer.title }))}

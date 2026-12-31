@@ -24,7 +24,7 @@ const clamp = (value: number, min: number, max: number) => Math.min(max, Math.ma
 
 /** Un seul moteur 3D pour tous les petits objets de la page : chaque image est recopiée dans son canvas. */
 function createStage() {
-  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" })
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" })
   renderer.debug.checkShaderErrors = false // la vérification bloque la page
   renderer.toneMapping = THREE.ACESFilmicToneMapping
   renderer.setClearColor(0x050505)
@@ -64,7 +64,8 @@ function createStage() {
       : { x: 0, y: 0 }
     item.pointer = { x: item.pointer.x + (goal.x - item.pointer.x) * follow, y: item.pointer.y + (goal.y - item.pointer.y) * follow }
     const since = item.actedAt === null ? null : still.matches ? DONE : (now - item.actedAt) / 1000
-    vignette.update({ progress: item.progress, pointer: item.pointer, since })
+    const rise = still.matches ? 0 : clamp(1 - centerY / (window.innerHeight / 2), -1, 1)
+    vignette.update({ progress: item.progress, rise, pointer: item.pointer, since })
 
     camera.aspect = width / height
     camera.updateProjectionMatrix()
@@ -77,8 +78,11 @@ function createStage() {
 
     renderer.setViewport(0, 0, width, height)
     renderer.setScissor(0, 0, width, height)
+    renderer.setClearAlpha(vignette.transparent ? 0 : 1)
     renderer.render(item.scene, camera)
+    if (vignette.transparent) context.clearRect(0, 0, width, height)
     context.drawImage(renderer.domElement, 0, buffer.height - height, width, height, 0, 0, width, height)
+    canvas.dataset.drawn = ""
   }
 
   const tick = (now: number) => {
@@ -114,9 +118,9 @@ function createStage() {
   renderer.domElement.addEventListener("webglcontextlost", onLost)
 
   const add = (canvas: HTMLCanvasElement, name: VignetteName) => {
-    const context = canvas.getContext("2d", { alpha: false })
+    const vignette: VignetteScene = vignettes[name](materials)
+    const context = canvas.getContext("2d", { alpha: vignette.transparent ?? false })
     if (!context) throw new Error("Canvas 2D indisponible")
-    const vignette = vignettes[name](materials)
     const scene = new THREE.Scene()
     scene.environment = studio.texture
     scene.add(vignette.root)
@@ -126,13 +130,17 @@ function createStage() {
       scene.add(light)
       return light
     })
-    castShadows(vignette.root, key, 4)
     const item: Item = { canvas, context, vignette, scene, visible: false, ready: false, progress: null, actedAt: null, pointer: { x: 0, y: 0 } }
     items.set(canvas, item)
-    renderer.compileAsync(scene, camera)
+    Promise.resolve(vignette.loaded)
+      .then(() => {
+        castShadows(vignette.root, key, 4)
+        return renderer.compileAsync(scene, camera)
+      })
       .then(() => {
         item.ready = true
         if (items.has(canvas)) wake()
+        else disposeMeshes(scene) // retiré de la page pendant le chargement
       })
       .catch((error: unknown) => {
         console.error("Objet 3D indisponible, texte seul", error)

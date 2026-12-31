@@ -73,7 +73,7 @@ const faq = [
   {
     question: "Combien de temps faut-il pour une visite virtuelle en 3D ?",
     answer:
-      "Cela dépend de la taille du bien et du nombre de variantes à montrer. Le devis indique une date, que l'on cale sur la mise en vente.",
+      "En général 2 à 4 semaines pour une maquette 3D, selon la taille du bien et le nombre de variantes. Le devis indique une date, que l'on cale sur la mise en vente.",
   },
   {
     question: "Quels documents fournir ?",

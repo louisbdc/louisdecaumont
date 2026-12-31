@@ -62,7 +62,7 @@ const faq = [
   {
     question: "Combien de temps faut-il pour obtenir la maquette ?",
     answer:
-      "Cela dépend de la taille du terrain, du niveau de détail et des plans disponibles. Le devis indique une date, et vous voyez la maquette avancer avant la livraison.",
+      "En général 2 à 4 semaines, selon la taille du terrain, le niveau de détail et les plans disponibles. Le devis indique une date, et vous voyez la maquette avancer avant la livraison.",
   },
   {
     question: "Logiciel gratuit ou professionnel pour modéliser sa maison ?",

@@ -66,7 +66,7 @@ const faq = [
   {
     question: "Combien de temps faut-il pour créer un configurateur 3D ?",
     answer:
-      "Cela dépend surtout du nombre de produits à modéliser et du lien avec votre boutique. Le devis indique une date. Commencer par un seul produit permet de mettre en ligne une première version plus tôt.",
+      "En général 4 à 8 semaines pour un seul produit, et 3 à 6 mois pour un catalogue relié à votre boutique. Le devis indique une date. Commencer par un seul produit permet de mettre en ligne une première version plus tôt.",
   },
   {
     question: "Un configurateur 3D fonctionne-t-il sur smartphone ?",

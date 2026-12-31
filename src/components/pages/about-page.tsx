@@ -1,8 +1,8 @@
-import Image from "next/image"
 import Link from "next/link"
 import { FaqSection } from "@/components/faq-section"
 import type { FAQ } from "@/lib/blog"
 import { buttonClass } from "@/components/page-hero"
+import { Portrait } from "@/components/portrait"
 import { Breadcrumb } from "@/components/breadcrumb"
 
 const timeline = [
@@ -76,11 +76,11 @@ export function AboutPage() {
   return (
     <>
       <div className="clair bg-background">
-      <header className="mx-auto grid max-w-7xl items-end gap-10 px-6 pt-32 md:grid-cols-[1fr_minmax(0,400px)] md:gap-16">
+      <header className="mx-auto grid max-w-7xl items-end gap-10 px-6 pt-32 md:grid-cols-[1fr_minmax(0,340px)] md:gap-16">
         <div className="pb-4 md:pb-20">
           <Breadcrumb items={[{ label: "À propos" }]} />
           <h1 className="titre-page">
-            Je suis Louis, développeur à Lyon
+            Je m&apos;appelle Louis, développeur à Lyon
           </h1>
           <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-foreground/80">
             <p>
@@ -109,15 +109,7 @@ export function AboutPage() {
             </p>
           </div>
         </div>
-        <Image
-          src="/louis-de-caumont-2026.webp"
-          alt="Louis de Caumont"
-          width={800}
-          height={934}
-          preload
-          sizes="(max-width: 768px) 60vw, 400px"
-          className="w-60 md:w-full"
-        />
+        <Portrait className="mb-10 w-56 md:mb-14 md:w-full" />
       </header>
       </div>
       <div className="mx-auto max-w-7xl px-6 pb-28">

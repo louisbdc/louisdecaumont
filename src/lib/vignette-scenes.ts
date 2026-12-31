@@ -1,10 +1,13 @@
 import * as THREE from "three"
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js"
+import { phonePortrait } from "@/lib/phone-portrait"
 import { createAgent, createRigMaterials, type Face } from "@/lib/agent-rig"
 
 export interface Frame {
   /** Avancée du défilement, de 0 à 1. */
   readonly progress: number
+  /** Place de l'objet dans la fenêtre : -1 en bas, 0 au milieu, 1 en haut. */
+  readonly rise: number
   /** Position de la souris autour de l'objet, de -1 à 1. */
   readonly pointer: { readonly x: number; readonly y: number }
   /** Secondes depuis la dernière action du visiteur, ou null. */
@@ -17,6 +20,10 @@ export interface VignetteScene {
   readonly size: readonly [number, number]
   readonly yaw: number
   readonly update: (frame: Frame) => void
+  /** Ce qu'il faut charger avant le premier dessin. */
+  readonly loaded?: Promise<unknown>
+  /** Laisse voir la page derrière l'objet, au lieu du fond noir. */
+  readonly transparent?: boolean
 }
 
 type Materials = ReturnType<typeof createRigMaterials>
@@ -428,6 +435,7 @@ export const vignettes = {
   padlock,
   rules,
   exploded,
+  phone: phonePortrait,
 } as const satisfies Record<string, Build>
 
 export type VignetteName = keyof typeof vignettes

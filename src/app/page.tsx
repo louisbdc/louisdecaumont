@@ -17,6 +17,11 @@ const questions: readonly FAQ[] = [
       "Chez moi, un site vitrine sur mesure coûte entre 3 000 et 8 000 €, une boutique en ligne entre 8 000 et 25 000 € et une application web entre 10 000 et 40 000 €. Le devis est gratuit et son prix est fixe.",
   },
   {
+    question: "Combien coûte une application mobile ?",
+    answer:
+      "De 5 000 à 12 000 € pour une application simple, de 12 000 à 30 000 € avec des comptes et des données partagées, et jusqu'à 60 000 € avec paiement et administration.",
+  },
+  {
     question: "Combien de temps faut-il pour créer un site internet ?",
     answer:
       "3 à 6 semaines pour un site vitrine, 4 à 8 semaines pour une boutique en ligne, 3 à 6 mois pour une application web.",

@@ -71,7 +71,7 @@ const faq = [
   {
     question: "Combien de temps faut-il pour une modélisation 3D ?",
     answer:
-      "Cela dépend du nombre d'objets, du niveau de détail et des animations. Le devis indique une date, et vous voyez l'objet avancer chaque semaine.",
+      "En général 1 à 2 semaines pour un objet simple, et 2 à 4 semaines pour une scène animée au défilement. Le devis indique une date, et vous voyez l'objet avancer chaque semaine.",
   },
   {
     question: "Faut-il un studio 3D ou un développeur ?",

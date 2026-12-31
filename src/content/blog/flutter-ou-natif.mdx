@@ -1,0 +1,60 @@
+---
+title: "Flutter ou natif : que choisir pour une première application ?"
+seoTitle: "Flutter ou natif : que choisir pour votre application ?"
+description: "Flutter ou développement natif en Swift et Kotlin ? Coût, délai, limites : le choix expliqué par un développeur qui a publié avec les deux."
+date: "2026-12-31"
+keywords: ["flutter ou natif", "flutter vs natif", "application native ou hybride", "développeur flutter lyon", "swift kotlin ou flutter"]
+cover: "/screenshots/recettes.webp"
+coverAlt: "Trois écrans de Recettes de Maman, une application développée avec Flutter"
+faq:
+  - question: "Flutter ou natif pour une première application ?"
+    answer: "Flutter dans la plupart des cas : une seule application à écrire pour iPhone et Android, donc un budget et un délai plus courts. Le natif se justifie si l'application dépend beaucoup du matériel ou ne vise qu'un seul système."
+  - question: "Une application Flutter est-elle moins rapide ?"
+    answer: "Pour des listes, des formulaires, des photos ou des messages, la différence ne se voit pas. Elle peut se sentir sur la 3D lourde, le traitement vidéo ou un usage intensif du Bluetooth."
+  - question: "Peut-on passer de Flutter au natif plus tard ?"
+    answer: "Oui, mais les écrans sont à réécrire. Le serveur, les données, le design et les comptes des utilisateurs sont conservés."
+  - question: "Une application Flutter est-elle acceptée sur l'App Store ?"
+    answer: "Oui. Apple et Google acceptent les applications Flutter comme les autres. Recettes de Maman, que j'ai écrite avec Flutter, est sur l'App Store."
+  - question: "Et React Native ?"
+    answer: "Il répond au même besoin que Flutter : une application pour les deux systèmes. C'est un bon choix si votre équipe travaille déjà avec React."
+related: ["prix-application-mobile", "site-web-vs-application-web", "choisir-developpeur-freelance-web"]
+---
+
+Pour une première application, choisissez Flutter si vous visez iPhone et Android avec un seul budget. Choisissez le natif si vous ne visez qu'un système, ou si l'application dépend beaucoup du matériel du téléphone.
+
+J'ai publié avec les deux, et j'ai déjà réécrit en natif une application Flutter. Voici ce qui compte pour décider.
+
+| | Flutter | Natif (Swift et Kotlin) |
+|---|---|---|
+| Applications à écrire | Une | Deux |
+| Budget pour les deux systèmes | Le plus bas | Plus élevé |
+| Aspect | Identique partout | Celui de chaque système |
+| Nouveautés d'iOS et d'Android | Parfois avec du retard | Dès leur sortie |
+| Bluetooth, terminal, widgets | Possible, avec du code natif en plus | Direct |
+
+## Quand Flutter suffit largement
+
+[Recettes de Maman](/projets/recettes-de-maman) est écrite avec Flutter : des recettes, des photos, un mode cuisine, et tout fonctionne sans réseau. Rien dans ce projet ne demandait deux applications séparées.
+
+C'est le cas de la plupart des premières versions : réservation, annuaire, catalogue, suivi, contenu à lire.
+
+## Quand le natif vaut son prix
+
+[Stips](/projets/stips) reçoit des dons par carte sur Android. L'application dialogue en Bluetooth avec un terminal de paiement. Elle n'existe que sur Android, donc Flutter n'aurait rien fait gagner : je l'ai écrite en Kotlin.
+
+[Vide-Grenier](/projets/vide-grenier) ne vise que l'iPhone et repose sur la carte d'Apple. Swift était le choix simple.
+
+## Pourquoi j'ai réécrit une application Flutter
+
+[Le Carnet en Ligne](/projets/carnet-application-flutter) a commencé en Flutter en 2024. En 2026, le service avait changé et l'application devait suivre. J'ai adapté la version Flutter, puis j'ai préféré repartir sur deux applications natives, pour coller aux habitudes de chaque système.
+
+Flutter n'était pas une erreur au départ : il a permis de couvrir iPhone et Android avec une seule application.
+
+## Quatre questions pour décider
+
+1. Vos utilisateurs sont-ils sur iPhone et sur Android ? Si oui, Flutter.
+2. L'application parle-t-elle à un appareil extérieur ? Si oui, plutôt natif.
+3. Le budget est-il serré ? Flutter évite d'écrire deux fois les mêmes écrans.
+4. Qui reprendra le code ? Choisissez un outil que cette personne connaît.
+
+Les fourchettes de budget sont dans [Prix d'une application mobile](/blog/prix-application-mobile). Pour un avis sur votre cas, [écrivez-moi](/contact) : je vous dirai ce que je choisirais et pourquoi.
