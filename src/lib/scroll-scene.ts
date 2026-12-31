@@ -1,3 +1,5 @@
+import { hasFastGraphics } from "@/lib/fast-graphics"
+
 export interface ScrollScene {
   readonly resize: (width: number, height: number) => void
   readonly render: (delta: number) => void
@@ -18,6 +20,12 @@ interface Options {
  */
 export function mountScrollScene({ root, canvas, query, load }: Options): () => void {
   const media = window.matchMedia(query)
+  if (media.matches && !hasFastGraphics()) {
+    root.dataset.mode = "cards"
+    return () => {
+      delete root.dataset.mode
+    }
+  }
 
   const play = () => {
     let cancelled = false

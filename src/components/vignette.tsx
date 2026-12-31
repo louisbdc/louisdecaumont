@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState, type RefObject } from "react"
+import { hasFastGraphics } from "@/lib/fast-graphics"
 import type { VignetteName } from "@/lib/vignette-scenes"
 import type { getStage } from "@/lib/vignette-stage"
 
@@ -18,6 +19,10 @@ function useVignette(name: VignetteName): { readonly ref: RefObject<HTMLCanvasEl
     const approach = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return
       approach.disconnect()
+      if (!hasFastGraphics()) {
+        canvas.hidden = true
+        return
+      }
       import("@/lib/vignette-stage")
         .then(async ({ getStage, pause }) => {
           if (cancelled) return

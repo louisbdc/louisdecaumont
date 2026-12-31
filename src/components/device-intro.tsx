@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useRef } from "react"
+import { hasFastGraphics } from "@/lib/fast-graphics"
 
 const ANIMATED_SHARE = 0.94 // le reste du défilement laisse le hero posé
 const FOLLOW_SPEED = 9 // rattrapage du défilement, par seconde
@@ -157,7 +158,7 @@ export function DeviceIntro({ text, children }: Readonly<{ text: IntroText; chil
       stop = () => {}
       setPhase("dark")
       if (!intro.matches) return
-      if (!fits()) return setPhase("off")
+      if (!fits() || !hasFastGraphics()) return setPhase("off")
       stop = play()
     }
     restart()
