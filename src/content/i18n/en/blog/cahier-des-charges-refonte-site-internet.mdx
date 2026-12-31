@@ -1,0 +1,189 @@
+---
+slug: "website-redesign-brief-template"
+title: "Website redesign brief: a template to copy"
+seoTitle: "Website redesign brief template and example"
+description: "A website redesign brief with a template to copy: inventory of the old site, addresses to keep, redirects, logins to recover and figures to record."
+keywords: ["website redesign brief", "website redesign brief template", "website redesign requirements", "website redesign checklist"]
+coverAlt: "Steel framework seen from below, to illustrate the structure to rework in a redesign"
+faq:
+  - question: "What should a website redesign brief contain?"
+    answer: "The reasons for the redesign, an inventory of current pages, the decision made for each, the redirect plan, the logins to recover, the starting figures, then the budget and date."
+  - question: "Who makes the inventory of the old site?"
+    answer: "You can start it with your list of pages and your statistics. The supplier completes it by crawling the site. Write down in the document who does what."
+  - question: "Should page addresses stay the same?"
+    answer: "Yes, when nothing forces a change. Every address that is changed or removed needs a permanent redirect to the closest page."
+  - question: "How long should redirects be kept?"
+    answer: "Google advises keeping them for as long as possible, generally at least a year."
+---
+
+A website redesign brief describes the current site, what you keep, what you drop and what the new site must do. Its centrepiece is a table: one line per old address, with the decision and the new address.
+
+The rest (audience, design, schedule) is filled in as for a new site. The general [website brief template](/blog/cahier-des-charges-site-web) covers it. This article deals only with what a redesign adds. The template to copy is at the end of the page.
+
+## Start by saying what is wrong
+
+Nobody can price "the site looks old". Write down problems that can be checked:
+
+- "I cannot change a price without going through a supplier."
+- "The menu is unusable on a phone."
+- "The site shows a line of business we have stopped."
+
+Each problem becomes an acceptance test: on delivery, you check that it has gone. If the list fits on one line, a fix may be enough. The article on [website redesign](/blog/refonte-site-web) helps you decide.
+
+## Take stock of what exists
+
+Without an inventory, the supplier prices blind. And a forgotten page disappears at launch.
+
+Gather addresses from several sources: the sitemap, Google Search Console, your analytics tool and the links pointing to you. Google also advises looking at [server logs](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) to find addresses visited recently.
+
+Do not forget what is not a page: PDFs, images, forms, addresses printed on your documents or QR codes.
+
+## Decide page by page: keep, rewrite, merge, delete
+
+| Current page | Finding | Decision | New address |
+|---|---|---|---|
+| /our-services.html | Gets visits from Google | Keep the text | /services |
+| /news-2019.html | Out of date, no visits | Delete | No equivalent |
+| /quote and /contact | Same form | Merge | /contact |
+
+The lines above are examples. The useful rule: do not delete a page before looking at its visits and links. Keep any text that brings enquiries, even if it seems dated to you.
+
+Sort the features in the same way. A form, a customer area, a newsletter, a calendar: for each, write "carried over as is", "changed" or "dropped".
+
+## Write down the redirect rule
+
+A redirect sends the old address to the new one. The brief must say who draws up the list, who sets it up and who tests it.
+
+Require this:
+
+- Permanent server-side redirects (301 or 308), as Google [recommends](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes).
+- A close destination for each page. Sending everything to the home page helps neither the visitor nor Google.
+- A test of the whole list before and after launch.
+- Redirects kept for at least a year.
+
+Also plan to submit the new sitemap in Search Console. Google says picking up the new addresses can take a few weeks, or longer.
+
+## Record your figures before touching the site
+
+After the switch, you can no longer measure the old site. Note these first:
+
+| Measure | Where to read it |
+|---|---|
+| Clicks and impressions from Google | Search Console |
+| Most visited pages | Search Console or analytics |
+| Enquiries by form and phone | Your inbox, your records |
+| Speed on mobile | PageSpeed Insights |
+| Indexed pages | Search Console |
+
+Export the data and date it. Then record the same figures one month and three months after launch. You will be comparing numbers, not impressions. For speed thresholds, see the guide to [Core Web Vitals](/blog/core-web-vitals-2026).
+
+## Recover your logins before signing
+
+This is often where a redesign stalls. For each login, note who holds it and whose name the account is in.
+
+- **Domain name.** It should be in your name. Start here.
+- **Hosting** and DNS zone.
+- **Site administration** and database.
+- **Source code**, if it was written for you.
+- **Search Console** and analytics.
+- **Email**, if it relies on the same host. A badly prepared switch can cut it off.
+- **Connected services**: payments, appointments, CRM, newsletter.
+
+Also ask for a full backup of the old site, text and images included. Put no passwords in the brief: it goes round several suppliers.
+
+## Fix the switch-over and the acceptance tests
+
+State that the old site stays online during the work, and that the new one is built at a private address closed to search engines. At launch, that block must be lifted: put it on the checklist.
+
+Write down what will be checked before you sign off: forms actually received, redirects tested, display on a phone, analytics working. Add who watches for errors in the following weeks, and for how long.
+
+## Ask for answers you can compare
+
+Send every supplier the same pack: the document, the table of addresses and the starting figures. Ask each to answer these questions:
+
+- What is carried over, and what is rebuilt?
+- Who enters the content in the new site, and how many pages are included?
+- Are the redirects and their testing in the price?
+- What happens if a form or a page is missing after the switch?
+- At the end, who owns the code, the text and the accounts?
+
+A quote that mentions neither content nor redirects cannot be compared with one that includes them. Get it clarified before looking at the price.
+
+## Budget, timing and next steps
+
+For a custom redesign, my prices range from €4,000 to €12,000. Shops and applications fall outside that range. Details are on the [website redesign page](/services/refonte-site-internet).
+
+Give a range and a date in the document. Avoid switching just before your busiest period.
+
+If search traffic matters a lot to you, add an [SEO brief](/blog/cahier-des-charges-seo).
+
+## A website redesign brief to copy
+
+Replace what is in square brackets. Write "not applicable" rather than deleting a line.
+
+```
+WEBSITE REDESIGN BRIEF
+[Company] - [Current website address] - [Date]
+
+1. BACKGROUND
+Business: [3 sentences]
+Age and technology of the current site: [if you know]
+Current supplier: [name, reachable or not]
+
+2. WHY REDESIGN
+Problem 1: [verifiable fact]
+Problem 2: [...]
+Main objective of the new site: [one sentence]
+
+3. INVENTORY (table attached)
+Old address | Visits | Inbound links | Decision | New address
+Files, QR codes and printed addresses: [list]
+
+4. WHAT WE KEEP
+Text and images: [list]
+Features: [list]
+Visual identity: [kept / to be reviewed]
+
+5. WHAT WE DROP
+[pages, features, tools, with the reason]
+
+6. NEW ITEMS EXPECTED
+Essential: [list]
+Later: [list]
+
+7. REDIRECTS
+List drawn up by: [name]
+Type: permanent, server side (301 or 308)
+Tested before and after launch by: [name]
+Kept for: at least 1 year
+
+8. ACCESS (no passwords)
+Login | Held by | Account in the name of
+Domain name | [...] | [...]
+Hosting and DNS | [...] | [...]
+Administration and code | [...] | [...]
+Search Console and analytics | [...] | [...]
+Email and connected services | [...] | [...]
+
+9. STARTING FIGURES (recorded on [date])
+Clicks and impressions over [period]: [...]
+Most visited pages: [...]
+Enquiries per month: [...]
+Mobile speed: [...]
+Recorded again at 1 month and 3 months.
+
+10. LAUNCH
+Old site online during the work: yes
+Working version closed to search engines, opened at the switch: yes
+Full backup of the old site handed over on: [date]
+Monitoring after launch: [who, how long]
+
+11. BUDGET AND TIMING
+Range: [...]
+Target date: [...]
+Periods to avoid: [...]
+
+12. RESPONSE EXPECTED
+Itemised price, timescale, what is not included.
+By: [date]
+```

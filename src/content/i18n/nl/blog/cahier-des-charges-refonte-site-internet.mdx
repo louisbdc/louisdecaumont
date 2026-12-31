@@ -1,0 +1,189 @@
+---
+slug: "programma-van-eisen-website-vernieuwen"
+title: "Programma van eisen voor je websitevernieuwing"
+seoTitle: "Programma van eisen website vernieuwen: voorbeeld"
+description: "Voorbeeld van een programma van eisen voor een vernieuwing: inventaris van de oude site, redirects, toegangen, nulmeting en een sjabloon om te kopiëren."
+keywords: ["programma van eisen website vernieuwen", "website vernieuwen checklist", "redirectplan website", "website migratie checklist"]
+coverAlt: "Stalen dakconstructie van onderaf gezien, als beeld van de structuur die je bij een vernieuwing opnieuw bekijkt"
+faq:
+  - question: "Wat staat in een programma van eisen voor een vernieuwing?"
+    answer: "De redenen, de inventaris van de huidige pagina’s, het besluit per pagina, het redirectplan, de toegangen die je moet verzamelen, de nulmeting en daarna budget en datum."
+  - question: "Wie maakt de inventaris van de oude site?"
+    answer: "Jij kunt beginnen met je paginalijst en statistieken. De leverancier vult die aan door de site te crawlen. Schrijf in het document wie wat doet."
+  - question: "Moeten de paginaadressen gelijk blijven?"
+    answer: "Ja, als niets een wijziging vraagt. Elk gewijzigd of verwijderd adres krijgt een permanente redirect naar de meest verwante pagina."
+  - question: "Hoe lang houd je redirects in stand?"
+    answer: "Google raadt aan ze zo lang mogelijk te bewaren, in het algemeen minstens een jaar."
+---
+
+Een programma van eisen om je website te vernieuwen beschrijft de huidige site, wat je houdt, wat je weggooit en wat de nieuwe site moet doen. De kern is een tabel: een regel per oud adres, met het besluit en het nieuwe adres.
+
+De rest (doelgroepen, ontwerp, planning) vul je in zoals bij een nieuwe site. Het [algemene sjabloon voor een programma van eisen](/blog/cahier-des-charges-site-web) legt dat uit. Dit artikel behandelt alleen wat een vernieuwing toevoegt. Het sjabloon staat onderaan.
+
+## Begin met wat er niet goed gaat
+
+Op ‘De site is verouderd’ kan niemand een prijs geven. Schrijf problemen op die je kunt controleren:
+
+- ‘Ik kan geen prijs wijzigen zonder leverancier.’
+- ‘Het menu is onbruikbaar op de telefoon.’
+- ‘De site toont een dienst waarmee we gestopt zijn.’
+
+Elk probleem wordt een opleveringscriterium: bij oplevering controleer je of het weg is. Past de lijst op één regel, dan is een reparatie misschien genoeg. Het artikel over [een website vernieuwen](/blog/refonte-site-web) helpt kiezen.
+
+## Maak een inventaris
+
+Zonder inventaris offreert de leverancier blind. En een vergeten pagina verdwijnt bij de livegang.
+
+Verzamel adressen uit meerdere bronnen: de sitemap, Google Search Console, je statistiekentool en de links naar je site. Google raadt ook aan de [serverlogboeken](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=nl) te bekijken om recent bezochte adressen te vinden.
+
+Vergeet niet wat geen pagina is: pdf’s, afbeeldingen, formulieren en adressen op drukwerk of QR-codes.
+
+## Beslis per pagina: houden, herschrijven, samenvoegen, verwijderen
+
+| Huidige pagina | Bevinding | Besluit | Nieuw adres |
+|---|---|---|---|
+| /diensten.html | Krijgt bezoek via Google | Tekst houden | /diensten |
+| /nieuws-2019.html | Verouderd, geen bezoek | Verwijderen | Geen verwant adres |
+| /offerte en /contact | Zelfde formulier | Samenvoegen | /contact |
+
+Dit zijn voorbeelden. De vuistregel: verwijder geen pagina voordat je het bezoek en de links hebt bekeken. Tekst die aanvragen oplevert blijft, ook als die gedateerd lijkt.
+
+Doe hetzelfde met functies. Formulier, klantomgeving, nieuwsbrief, agenda: schrijf bij elk ‘ongewijzigd overnemen’, ‘aanpassen’ of ‘vervalt’.
+
+## Leg de regel voor redirects vast
+
+Een redirect stuurt het oude adres door naar het nieuwe. In het document staat wie de lijst maakt, wie hem instelt en wie test.
+
+Eis dit:
+
+- Permanente redirects aan de serverkant (301 of 308), zoals Google [aanraadt](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=nl).
+- Een verwante bestemming per pagina. Alles naar de homepage sturen helpt bezoeker noch Google.
+- Een test van de hele lijst vóór en na de livegang.
+- Minstens een jaar in stand houden.
+
+Plan ook het indienen van de nieuwe sitemap in Search Console. Volgens Google kan het verwerken van nieuwe adressen enkele weken of langer duren.
+
+## Meet vóórdat je iets verandert
+
+Na de overgang kun je de oude site niet meer meten. Noteer vooraf:
+
+| Cijfer | Waar je het vindt |
+|---|---|
+| Klikken en vertoningen uit Google | Search Console |
+| Meest bezochte pagina’s | Search Console of statistiekentool |
+| Aanvragen via formulier en telefoon | Je mailbox, je eigen registratie |
+| Snelheid op mobiel | PageSpeed Insights |
+| Geïndexeerde pagina’s | Search Console |
+
+Exporteer de gegevens met datum. Meet hetzelfde opnieuw na een en na drie maanden. Dan vergelijk je cijfers en geen indrukken. Voor snelheidsgrenzen zie de gids over [Core Web Vitals](/blog/core-web-vitals-2026).
+
+## Verzamel de toegangen vóór je tekent
+
+Hier loopt een vernieuwing vaak vast. Noteer per toegang wie die heeft en op wiens naam het account staat.
+
+- **Domeinnaam.** Die hoort op jouw naam te staan. Begin daarmee.
+- **Hosting** en DNS-zone.
+- **Beheer van de site** en de database.
+- **Broncode**, als die voor jou is geschreven.
+- **Search Console** en statistiekentool.
+- **E-mail**, als die bij dezelfde host draait. Een slecht voorbereide overgang kan die stilleggen.
+- **Gekoppelde diensten**: betalen, afspraken, CRM, nieuwsbrief.
+
+Vraag ook een volledige back-up van de oude site, met teksten en beelden. Zet geen wachtwoorden in het document: het gaat langs meerdere partijen.
+
+## Regel de overgang en de oplevering
+
+Schrijf op dat de oude site online blijft tijdens het werk en dat de nieuwe op een afgeschermd adres wordt gebouwd, gesloten voor zoekmachines. Bij de livegang moet die blokkade eraf: zet dat op de controlelijst.
+
+Leg vast wat je controleert voordat je akkoord gaat: formulieren die echt aankomen, geteste redirects, weergave op de telefoon, werkende statistieken. Noem wie in de weken erna op fouten let, en hoe lang.
+
+## Vraag vergelijkbare antwoorden
+
+Stuur elke leverancier hetzelfde pakket: het document, de adrestabel en de nulmeting. Stel iedereen deze vragen:
+
+- Wat neem je over en wat maak je opnieuw?
+- Wie zet de inhoud in de nieuwe site, en hoeveel pagina’s zijn inbegrepen?
+- Zitten de redirects en de tests in de prijs?
+- Wat als er na de overgang een formulier of pagina ontbreekt?
+- Van wie zijn code, teksten en accounts aan het eind?
+
+Een offerte zonder inhoud en redirects is niet te vergelijken met een offerte die ze wel bevat. Laat dat eerst verduidelijken en kijk dan naar de prijs.
+
+## Budget, doorlooptijd en vervolg
+
+Voor een vernieuwing op maat liggen mijn prijzen tussen € 4.000 en € 12.000. Webshops en applicaties vallen daarbuiten. Meer staat op de pagina [website vernieuwen: prijs en stappen](/services/refonte-site-internet).
+
+Geef in het document een bandbreedte en een datum. Ga liever niet live vlak voor je drukste periode.
+
+Weegt vindbaarheid zwaar, vul dan aan met een [programma van eisen voor SEO](/blog/cahier-des-charges-seo).
+
+## Voorbeeld om te kopiëren
+
+Vervang wat tussen haakjes staat. Schrijf ‘niet van toepassing’ in plaats van een regel te schrappen.
+
+```
+PROGRAMMA VAN EISEN - VERNIEUWING
+[Bedrijf] - [Adres huidige site] - [Datum]
+
+1. AANLEIDING
+Activiteit: [3 zinnen]
+Leeftijd en techniek van de site: [als je die kent]
+Huidige leverancier: [naam, bereikbaar of niet]
+
+2. WAAROM VERNIEUWEN
+Probleem 1: [controleerbaar feit]
+Probleem 2: [...]
+Hoofddoel van de nieuwe site: [één zin]
+
+3. INVENTARIS (tabel als bijlage)
+Oud adres | Bezoek | Links | Besluit | Nieuw adres
+Bestanden, QR-codes en gedrukte adressen: [lijst]
+
+4. WAT WE HOUDEN
+Teksten en beelden: [lijst]
+Functies: [lijst]
+Huisstijl: [houden / herzien]
+
+5. WAT VERVALT
+[pagina's, functies, tools, met reden]
+
+6. NIEUWE WENSEN
+Onmisbaar: [lijst]
+Later: [lijst]
+
+7. REDIRECTS
+Lijst gemaakt door: [naam]
+Type: permanent aan de serverkant (301 of 308)
+Test vóór en na livegang door: [naam]
+Bewaartermijn: minstens 1 jaar
+
+8. TOEGANGEN (zonder wachtwoorden)
+Toegang | Beheerder | Account op naam van
+Domeinnaam | [...] | [...]
+Hosting en DNS | [...] | [...]
+Beheer en code | [...] | [...]
+Search Console en statistieken | [...] | [...]
+E-mail en gekoppelde diensten | [...] | [...]
+
+9. NULMETING (op [datum])
+Klikken en vertoningen over [periode]: [...]
+Meest bezochte pagina's: [...]
+Aanvragen per maand: [...]
+Snelheid mobiel: [...]
+Opnieuw meten na 1 en 3 maanden.
+
+10. LIVEGANG
+Oude site online tijdens het werk: ja
+Testversie gesloten voor zoekmachines, open bij overgang: ja
+Volledige back-up van de oude site geleverd op: [datum]
+Controle na livegang: [wie, hoe lang]
+
+11. BUDGET EN PLANNING
+Bandbreedte: [...]
+Streefdatum: [...]
+Periodes om te vermijden: [...]
+
+12. GEVRAAGDE REACTIE
+Uitgesplitste prijs, doorlooptijd, wat niet inbegrepen is.
+Vóór: [datum]
+```

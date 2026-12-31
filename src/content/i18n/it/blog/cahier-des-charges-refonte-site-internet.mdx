@@ -1,0 +1,189 @@
+---
+slug: "capitolato-restyling-sito-web"
+title: "Capitolato per il restyling di un sito: esempio da copiare"
+seoTitle: "Capitolato restyling sito web: esempio da copiare"
+description: "Esempio di capitolato per il restyling di un sito: inventario, indirizzi da conservare, reindirizzamenti, accessi, misure e un modello da copiare."
+keywords: ["capitolato restyling sito web", "capitolato rifacimento sito web", "esempio capitolato restyling", "modello capitolato restyling"]
+coverAlt: "Struttura metallica vista dal basso, immagine della struttura da riprendere in un restyling"
+faq:
+  - question: "Che cosa deve contenere un capitolato per il restyling di un sito?"
+    answer: "I motivi del restyling, l’inventario delle pagine attuali, la decisione per ciascuna, il piano dei reindirizzamenti, gli accessi da recuperare, le misure di partenza, il budget e la data."
+  - question: "Chi fa l’inventario del vecchio sito?"
+    answer: "Può cominciarlo lei con l’elenco delle pagine e le statistiche. Il fornitore lo completa esplorando il sito. Scriva nel documento chi fa che cosa."
+  - question: "Bisogna conservare gli stessi indirizzi delle pagine?"
+    answer: "Sì, quando nulla obbliga a cambiarli. Ogni indirizzo modificato o eliminato deve avere un reindirizzamento permanente alla pagina più vicina."
+  - question: "Per quanto tempo conservare i reindirizzamenti?"
+    answer: "Google consiglia di mantenerli il più a lungo possibile, in genere almeno un anno."
+---
+
+Un capitolato per il restyling di un sito web descrive il sito attuale, che cosa si tiene, che cosa si butta e che cosa deve fare il nuovo. Il pezzo centrale è una tabella: una riga per ogni vecchio indirizzo, con la decisione e il nuovo indirizzo.
+
+Il resto (pubblico, design, calendario) si compila come per un sito nuovo. Lo spiega il [modello generale di capitolato](/blog/cahier-des-charges-site-web). Qui c’è solo ciò che un restyling aggiunge. Il modello da copiare è in fondo alla pagina.
+
+## Cominci da ciò che non va
+
+«Il sito è vecchio» non permette di fare un prezzo. Scriva problemi verificabili:
+
+- «Non posso modificare un prezzo senza chiamare un fornitore.»
+- «Il menu è inutilizzabile sul telefono.»
+- «Il sito presenta un’attività che abbiamo chiuso.»
+
+Ogni problema diventa un criterio di collaudo: alla consegna si controlla che sia sparito. Se l’elenco sta in una riga, forse basta una correzione. L’articolo sul [restyling di un sito web](/blog/refonte-site-web) aiuta a decidere.
+
+## Faccia l’inventario di ciò che esiste
+
+Senza inventario il fornitore fa un prezzo alla cieca. E una pagina dimenticata sparisce con la pubblicazione.
+
+Raccolga gli indirizzi da più fonti: la sitemap, Google Search Console, lo strumento di statistiche e i link ricevuti. Google consiglia di guardare anche i [log del server](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=it) per ritrovare gli indirizzi visitati di recente.
+
+Non dimentichi ciò che non è una pagina: PDF, immagini, moduli, indirizzi stampati sui documenti o nei codici QR.
+
+## Decida pagina per pagina: tenere, riscrivere, unire, eliminare
+
+| Pagina attuale | Constatazione | Decisione | Nuovo indirizzo |
+|---|---|---|---|
+| /prestazioni.html | Riceve visite da Google | Tenere il testo | /prestazioni |
+| /notizie-2019.html | Superata, nessuna visita | Eliminare | Nessuno equivalente |
+| /preventivo e /contatti | Stesso modulo | Unire | /contatti |
+
+Le righe sopra sono esempi. La regola utile: non elimini una pagina prima di averne guardato visite e link. Un testo che porta richieste si conserva, anche se le sembra datato.
+
+Faccia lo stesso per le funzioni. Modulo, area clienti, newsletter, calendario: per ciascuno scriva «ripreso tale e quale», «modificato» o «abbandonato».
+
+## Scriva la regola dei reindirizzamenti
+
+Un reindirizzamento manda il vecchio indirizzo al nuovo. Il capitolato deve dire chi prepara l’elenco, chi lo attiva e chi lo prova.
+
+Pretenda questo:
+
+- Reindirizzamenti permanenti lato server (301 o 308), come [raccomanda Google](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=it).
+- Una destinazione vicina per ogni pagina. Mandare tutto alla pagina iniziale non aiuta né il visitatore né Google.
+- Una prova dell’intero elenco prima e dopo la pubblicazione.
+- La loro conservazione per almeno un anno.
+
+Preveda anche l’invio della nuova sitemap in Search Console. Google precisa che la presa in conto dei nuovi indirizzi può richiedere alcune settimane, o di più.
+
+## Rilevi le misure prima di toccare il sito
+
+Dopo il passaggio non potrà più misurare il vecchio sito. Annoti prima:
+
+| Misura | Dove leggerla |
+|---|---|
+| Clic e impressioni da Google | Search Console |
+| Pagine più visitate | Search Console o strumento di statistiche |
+| Richieste ricevute da modulo e telefono | La sua posta, il suo registro |
+| Velocità su mobile | PageSpeed Insights |
+| Pagine indicizzate | Search Console |
+
+Esporti i dati e li dati. Segni poi gli stessi rilievi a un mese e a tre mesi dalla pubblicazione. Confronterà numeri, non impressioni. Per le soglie di velocità veda la guida ai [Core Web Vitals](/blog/core-web-vitals-2026).
+
+## Recuperi gli accessi prima di firmare
+
+Spesso un restyling si blocca qui. Per ogni accesso annoti chi lo possiede e a nome di chi è aperto l’account.
+
+- **Nome di dominio.** Deve essere intestato a lei. Cominci da questo.
+- **Hosting** e zona DNS.
+- **Amministrazione del sito** e database.
+- **Codice sorgente**, se è stato sviluppato per lei.
+- **Search Console** e strumento di statistiche.
+- **Posta elettronica**, se dipende dallo stesso hosting. Un passaggio preparato male può interromperla.
+- **Servizi collegati**: pagamenti, appuntamenti, CRM, newsletter.
+
+Chieda anche una copia completa del vecchio sito, testi e immagini compresi. Non metta password nel capitolato: passa tra più fornitori.
+
+## Stabilisca il passaggio e il collaudo
+
+Precisi che il vecchio sito resta online durante i lavori e che il nuovo si costruisce a un indirizzo privato, chiuso ai motori di ricerca. Alla pubblicazione il blocco va tolto: lo metta nella lista di controllo.
+
+Scriva che cosa si verifica prima del suo via libera: moduli ricevuti davvero, reindirizzamenti provati, visualizzazione sul telefono, statistiche attive. Aggiunga chi controlla gli errori nelle settimane successive, e per quanto tempo.
+
+## Chieda risposte confrontabili
+
+Invii lo stesso dossier a tutti: il documento, la tabella degli indirizzi e le misure di partenza. Chieda a ciascuno:
+
+- Che cosa viene ripreso e che cosa rifatto?
+- Chi inserisce i contenuti nel nuovo sito, e quante pagine sono comprese?
+- Reindirizzamenti e prove sono nel prezzo?
+- Che cosa succede se dopo il passaggio manca un modulo o una pagina?
+- Alla fine, di chi sono codice, testi e account?
+
+Un preventivo che non parla né di contenuti né di reindirizzamenti non si può confrontare con uno che li comprende. Lo faccia precisare prima di guardare il prezzo.
+
+## Budget, tempi e seguito
+
+Per un restyling su misura i miei prezzi vanno da 4.000 a 12.000 €. Negozi online e applicazioni escono da questa fascia. I dettagli sono nella pagina [restyling sito web](/services/refonte-site-internet).
+
+Indichi nel documento una fascia e una data. Eviti di passare al nuovo sito poco prima del periodo più intenso.
+
+Se il posizionamento conta molto, aggiunga un [capitolato SEO](/blog/cahier-des-charges-seo).
+
+## Esempio di capitolato per il restyling da copiare
+
+Sostituisca ciò che è tra parentesi quadre. Scriva «non pertinente» invece di cancellare una riga.
+
+```
+CAPITOLATO PER IL RESTYLING
+[Azienda] - [Indirizzo del sito attuale] - [Data]
+
+1. CONTESTO
+Attività: [3 frasi]
+Età e tecnologia del sito attuale: [se le conosce]
+Fornitore attuale: [nome, raggiungibile o no]
+
+2. PERCHÉ RIFARLO
+Problema 1: [fatto verificabile]
+Problema 2: [...]
+Obiettivo principale del nuovo sito: [una frase]
+
+3. INVENTARIO (tabella allegata)
+Vecchio indirizzo | Visite | Link ricevuti | Decisione | Nuovo indirizzo
+File, codici QR e indirizzi stampati: [elenco]
+
+4. COSA SI TIENE
+Testi e immagini: [elenco]
+Funzioni: [elenco]
+Identità visiva: [mantenuta / da rivedere]
+
+5. COSA SI ABBANDONA
+[pagine, funzioni, strumenti, con il motivo]
+
+6. NOVITÀ ATTESE
+Indispensabili: [elenco]
+Più avanti: [elenco]
+
+7. REINDIRIZZAMENTI
+Elenco preparato da: [nome]
+Tipo: permanenti lato server (301 o 308)
+Prova prima e dopo la pubblicazione: [nome]
+Durata: almeno 1 anno
+
+8. ACCESSI (senza password)
+Accesso | Chi lo possiede | Account a nome di
+Nome di dominio | [...] | [...]
+Hosting e DNS | [...] | [...]
+Amministrazione e codice | [...] | [...]
+Search Console e statistiche | [...] | [...]
+Posta e servizi collegati | [...] | [...]
+
+9. MISURE DI PARTENZA (rilevate il [data])
+Clic e impressioni nel periodo [periodo]: [...]
+Pagine più visitate: [...]
+Richieste al mese: [...]
+Velocità su mobile: [...]
+Nuovi rilievi a 1 e 3 mesi.
+
+10. PUBBLICAZIONE
+Vecchio sito online durante i lavori: sì
+Versione di lavoro chiusa ai motori, aperta al passaggio: sì
+Copia completa del vecchio sito consegnata il: [data]
+Controllo dopo la pubblicazione: [chi, per quanto]
+
+11. BUDGET E CALENDARIO
+Fascia: [...]
+Data desiderata: [...]
+Periodi da evitare: [...]
+
+12. RISPOSTA ATTESA
+Prezzo dettagliato, tempi, cosa non è compreso.
+Entro il: [data]
+```

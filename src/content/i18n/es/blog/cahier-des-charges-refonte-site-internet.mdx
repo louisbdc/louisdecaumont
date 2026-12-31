@@ -1,0 +1,189 @@
+---
+slug: "briefing-rediseno-web"
+title: "Briefing de rediseño web: ejemplo para copiar"
+seoTitle: "Briefing de rediseño web: ejemplo y plantilla"
+description: "Ejemplo de briefing de rediseño web: inventario de lo actual, direcciones que conservar, redirecciones, accesos, mediciones y plantilla para copiar."
+keywords: ["briefing rediseño web", "briefing rediseño de página web", "plantilla rediseño web", "requisitos rediseño web"]
+coverAlt: "Estructura metálica vista desde abajo, imagen de la base que se retoma en un rediseño"
+faq:
+  - question: "¿Qué debe incluir un briefing de rediseño web?"
+    answer: "Los motivos del rediseño, el inventario de páginas actuales, la decisión sobre cada una, el plan de redirecciones, los accesos que recuperar, las mediciones de partida y el presupuesto y la fecha."
+  - question: "¿Quién hace el inventario de la web antigua?"
+    answer: "Puedes empezarlo con la lista de tus páginas y tus estadísticas. El proveedor lo completa rastreando la web. Escribe en el documento quién hace qué."
+  - question: "¿Hay que conservar las mismas direcciones?"
+    answer: "Sí, cuando nada obliga a cambiarlas. Cada dirección modificada o eliminada necesita una redirección permanente a la página más parecida."
+  - question: "¿Cuánto tiempo hay que mantener las redirecciones?"
+    answer: "Google aconseja mantenerlas todo el tiempo posible, por lo general al menos un año."
+---
+
+Un briefing de rediseño web describe la web actual, lo que conservas, lo que tiras y lo que debe hacer la nueva. Su pieza central es una tabla: una línea por cada dirección antigua, con la decisión y la dirección nueva.
+
+El resto (público, diseño, calendario) se rellena como en una web nueva. La [plantilla general de briefing](/blog/cahier-des-charges-site-web) lo detalla. Aquí solo trato lo que añade un rediseño. La plantilla para copiar está al final.
+
+## Empieza por decir qué falla
+
+Con «la web está anticuada» no se puede presupuestar. Escribe problemas que se puedan comprobar:
+
+- «No puedo cambiar un precio sin pasar por un proveedor».
+- «El menú no se puede usar en el móvil».
+- «La web muestra una actividad que ya dejamos».
+
+Cada problema se convierte en un criterio de aceptación: en la entrega se comprueba que ha desaparecido. Si la lista cabe en una línea, quizá baste con un arreglo. El artículo sobre [rediseño web](/blog/refonte-site-web) ayuda a decidir.
+
+## Haz el inventario de lo que hay
+
+Sin inventario, el proveedor presupuesta a ciegas. Y una página olvidada desaparece al publicar.
+
+Reúne las direcciones desde varias fuentes: el mapa del sitio (sitemap), Google Search Console, tu herramienta de estadísticas y los enlaces recibidos. Google aconseja mirar también los [registros del servidor](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=es) para encontrar las direcciones visitadas hace poco.
+
+No olvides lo que no es una página: los PDF, las imágenes, los formularios y las direcciones impresas en tus documentos o en tus códigos QR.
+
+## Decide página por página: conservar, reescribir, unir o borrar
+
+| Página actual | Situación | Decisión | Dirección nueva |
+|---|---|---|---|
+| /servicios.html | Recibe visitas desde Google | Conservar el texto | /servicios |
+| /noticia-2019.html | Caducada, sin visitas | Borrar | Ninguna equivalente |
+| /presupuesto y /contacto | Mismo formulario | Unir | /contacto |
+
+Las líneas anteriores son ejemplos. La regla útil: no borres una página sin haber mirado sus visitas y sus enlaces. Un texto que trae solicitudes se conserva, aunque te parezca antiguo.
+
+Haz lo mismo con las funciones. Un formulario, una zona de clientes, un boletín, una agenda: para cada uno escribe «se mantiene igual», «se modifica» o «se abandona».
+
+## Escribe la regla de las redirecciones
+
+Una redirección envía la dirección antigua a la nueva. El briefing debe decir quién hace la lista, quién la aplica y quién la prueba.
+
+Exige esto:
+
+- Redirecciones permanentes en el servidor (301 o 308), como [recomienda Google](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=es).
+- Un destino parecido para cada página. Mandarlo todo a la portada no ayuda ni al visitante ni a Google.
+- Una prueba de la lista completa antes y después de publicar.
+- Mantenerlas al menos un año.
+
+Prevé también el envío del nuevo sitemap en Search Console. Google advierte que reconocer las nuevas direcciones puede llevar unas semanas o más.
+
+## Anota las mediciones antes de tocar nada
+
+Después del cambio ya no podrás medir la web antigua. Apunta antes:
+
+| Medición | Dónde verla |
+|---|---|
+| Clics e impresiones desde Google | Search Console |
+| Páginas más visitadas | Search Console o herramienta de estadísticas |
+| Solicitudes por formulario y teléfono | Tu correo y tu registro |
+| Velocidad en el móvil | PageSpeed Insights |
+| Páginas indexadas | Search Console |
+
+Exporta los datos y ponles fecha. Repite la medición un mes y tres meses después de publicar. Compararás cifras, no impresiones. Para los umbrales de velocidad, consulta la guía de [Core Web Vitals](/blog/core-web-vitals-2026).
+
+## Recupera los accesos antes de firmar
+
+Aquí es donde suele atascarse un rediseño. Para cada acceso, anota quién lo tiene y a nombre de quién está la cuenta.
+
+- **Dominio.** Debe estar a tu nombre. Empieza por él.
+- **Alojamiento** y zona DNS.
+- **Administración de la web** y base de datos.
+- **Código fuente**, si se programó para ti.
+- **Search Console** y herramienta de estadísticas.
+- **Correo**, si depende del mismo alojamiento. Un cambio mal preparado puede cortarlo.
+- **Servicios conectados**: pagos, citas, CRM, boletín.
+
+Pide también una copia de seguridad completa de la web antigua, con textos e imágenes. No pongas ninguna contraseña en el briefing: pasa por varios proveedores.
+
+## Fija el cambio y las comprobaciones
+
+Indica que la web antigua sigue activa durante los trabajos y que la nueva se construye en una dirección privada, cerrada a los buscadores. Al publicar hay que quitar ese bloqueo: ponlo en la lista de control.
+
+Escribe qué se comprobará antes de tu aprobación: formularios que llegan de verdad, redirecciones probadas, vista en el móvil y medición de visitas activa. Añade quién vigila los errores en las semanas siguientes y durante cuánto tiempo.
+
+## Pide respuestas comparables
+
+Envía el mismo expediente a cada proveedor: el documento, la tabla de direcciones y las mediciones. Pide que respondan a esto:
+
+- ¿Qué se conserva y qué se rehace?
+- ¿Quién introduce los contenidos en la web nueva y cuántas páginas entran?
+- ¿Las redirecciones y sus pruebas están en el precio?
+- ¿Qué pasa si falta un formulario o una página tras el cambio?
+- Al final, ¿de quién son el código, los textos y las cuentas?
+
+Un presupuesto que no habla de contenidos ni de redirecciones no se puede comparar con uno que los incluye. Pide que lo aclaren antes de mirar el precio.
+
+## Presupuesto, plazo y siguientes pasos
+
+Para un rediseño a medida, mis precios van de 4.000 € a 12.000 €. Las tiendas y las aplicaciones quedan fuera de ese rango. El detalle está en la página de [rediseño web](/services/refonte-site-internet).
+
+Da un rango y una fecha en el documento. Evita publicar justo antes de tu temporada más fuerte.
+
+Si el posicionamiento te importa mucho, complétalo con un [briefing SEO](/blog/cahier-des-charges-seo).
+
+## Ejemplo de briefing de rediseño para copiar
+
+Sustituye lo que está entre corchetes. Escribe «no aplica» en lugar de borrar una línea.
+
+```
+BRIEFING DE REDISEÑO WEB
+[Empresa] - [Dirección de la web actual] - [Fecha]
+
+1. CONTEXTO
+Actividad: [3 frases]
+Antigüedad y tecnología de la web: [si las sabes]
+Proveedor actual: [nombre, localizable o no]
+
+2. POR QUÉ REDISEÑAR
+Problema 1: [hecho comprobable]
+Problema 2: [...]
+Objetivo principal de la nueva web: [una frase]
+
+3. INVENTARIO (tabla adjunta)
+Dirección antigua | Visitas | Enlaces recibidos | Decisión | Dirección nueva
+Archivos, códigos QR y direcciones impresas: [lista]
+
+4. LO QUE SE CONSERVA
+Textos e imágenes: [lista]
+Funciones: [lista]
+Identidad visual: [se mantiene / se revisa]
+
+5. LO QUE SE ABANDONA
+[páginas, funciones, herramientas, con el motivo]
+
+6. NOVEDADES ESPERADAS
+Imprescindibles: [lista]
+Para más adelante: [lista]
+
+7. REDIRECCIONES
+Lista elaborada por: [nombre]
+Tipo: permanentes en el servidor (301 o 308)
+Prueba antes y después de publicar a cargo de: [nombre]
+Duración: al menos 1 año
+
+8. ACCESOS (sin contraseñas)
+Acceso | Quién lo tiene | Cuenta a nombre de
+Dominio | [...] | [...]
+Alojamiento y DNS | [...] | [...]
+Administración y código | [...] | [...]
+Search Console y estadísticas | [...] | [...]
+Correo y servicios conectados | [...] | [...]
+
+9. MEDICIONES DE PARTIDA (tomadas el [fecha])
+Clics e impresiones en [periodo]: [...]
+Páginas más visitadas: [...]
+Solicitudes al mes: [...]
+Velocidad en móvil: [...]
+Nuevas mediciones al mes y a los 3 meses.
+
+10. PUBLICACIÓN
+Web antigua activa durante los trabajos: sí
+Versión de trabajo cerrada a buscadores y abierta al publicar: sí
+Copia completa de la web antigua entregada el: [fecha]
+Vigilancia tras publicar: [quién, cuánto tiempo]
+
+11. PRESUPUESTO Y CALENDARIO
+Rango: [...]
+Fecha prevista: [...]
+Periodos que evitar: [...]
+
+12. RESPUESTA ESPERADA
+Precio detallado, plazo y lo que no entra.
+Antes del: [fecha]
+```
