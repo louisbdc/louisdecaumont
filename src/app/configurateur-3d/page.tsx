@@ -53,6 +53,26 @@ const faq = [
     answer:
       "Non. Je peux les créer à partir de photos et de cotes. Si vous avez des fichiers de fabrication, ils servent de base après allègement pour le web.",
   },
+  {
+    question: "Peut-on intégrer un configurateur 3D à WordPress ou WooCommerce ?",
+    answer:
+      "Oui. Le configurateur est un module web : il s'intègre dans une page existante. Le lien avec le panier demande un développement adapté à votre boutique, chiffré dans le devis.",
+  },
+  {
+    question: "Configurateur sur mesure ou solution en abonnement ?",
+    answer:
+      "Une solution en abonnement démarre vite et convient à un produit simple avec des options standard. Le sur-mesure se justifie quand les options se combinent, que le prix suit vos propres règles ou que l'outil doit ressembler à votre marque. Le code vous appartient.",
+  },
+  {
+    question: "Combien de temps faut-il pour créer un configurateur 3D ?",
+    answer:
+      "Cela dépend surtout du nombre de produits à modéliser et du lien avec votre boutique. Le devis indique une date. Commencer par un seul produit permet de mettre en ligne une première version plus tôt.",
+  },
+  {
+    question: "Un configurateur 3D fonctionne-t-il sur smartphone ?",
+    answer:
+      "Oui. On tourne le produit au doigt et les options restent sous le pouce. Si le téléphone est trop faible pour la 3D, une image prend le relais et la commande reste possible.",
+  },
 ]
 
 export default function ConfigurateurPage() {

@@ -59,6 +59,21 @@ const faq = [
     answer:
       "Non. Je suis basé à Lyon, où je peux me déplacer pour prendre des mesures. Ailleurs en France, on travaille avec vos plans et vos photos.",
   },
+  {
+    question: "Combien de temps faut-il pour obtenir la maquette ?",
+    answer:
+      "Cela dépend de la taille du terrain, du niveau de détail et des plans disponibles. Le devis indique une date, et vous voyez la maquette avancer avant la livraison.",
+  },
+  {
+    question: "Logiciel gratuit ou professionnel pour modéliser sa maison ?",
+    answer:
+      "Un logiciel gratuit suffit pour tester une disposition de pièces, si vous avez du temps pour l'apprendre. Un professionnel est utile pour le terrain réel, les matières, la lumière et une maquette que vos proches ou vos artisans ouvrent avec un simple lien.",
+  },
+  {
+    question: "Peut-on modéliser l'intérieur d'une maison ?",
+    answer:
+      "Oui, à partir des plans et de photos de chaque pièce. L'intérieur demande plus de détails que l'extérieur : dites-moi quelles pièces comptent, et on se limite à celles-là.",
+  },
 ]
 
 export default function ModelisationMaisonPage() {

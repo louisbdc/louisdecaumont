@@ -140,6 +140,11 @@ const faq = [
     answer:
       "30 % à la signature du devis, 30 % à la validation du design et 40 % à la mise en ligne. Pour une application web, le paiement suit des étapes de deux semaines.",
   },
+  {
+    question: "Combien de temps faut-il pour qu'un nouveau site apparaisse sur Google ?",
+    answer:
+      "Google peut trouver un site en quelques jours, ou en quelques semaines. Bien se placer sur une recherche disputée demande plutôt des mois. Je déclare le site à Google dès la mise en ligne, et une fiche Google Business aide à apparaître localement plus tôt.",
+  },
 ]
 
 const euros = (amount: number) => amount.toLocaleString("fr-FR")

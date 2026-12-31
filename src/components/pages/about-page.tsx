@@ -1,5 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
+import { FaqSection } from "@/components/faq-section"
+import type { FAQ } from "@/lib/blog"
 import { buttonClass } from "@/components/page-hero"
 import { Breadcrumb } from "@/components/breadcrumb"
 
@@ -41,6 +43,34 @@ const tools = [
 
 const linkClass =
   "font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground"
+
+const questions: readonly FAQ[] = [
+  {
+    question: "Travaillez-vous seulement avec des clients de Lyon ?",
+    answer:
+      "Non. Je travaille à distance partout en France, avec un point chaque semaine en visio. J'ai aussi travaillé pour des clients à Paris, en Belgique et en Suisse. Dans la région lyonnaise, on peut se rencontrer.",
+  },
+  {
+    question: "Travaillez-vous au tarif journalier ou au forfait ?",
+    answer:
+      "Au forfait. Vous connaissez le prix avant de commencer, et il ne change pas si je mets plus de temps que prévu. Les fourchettes de prix sont sur la page création de site internet à Lyon.",
+  },
+  {
+    question: "Que se passe-t-il si vous n'êtes plus disponible ?",
+    answer:
+      "Le code vous appartient et ne dépend d'aucun outil à moi. J'utilise des technologies répandues : un autre développeur peut reprendre le projet.",
+  },
+  {
+    question: "Comment vérifier vos compétences ?",
+    answer:
+      "Ouvrez les sites que j'ai mis en ligne : chaque page de projet dit pourquoi il existe et ce que j'ai fait. Mon code public est sur GitHub.",
+  },
+  {
+    question: "Comment se passe un projet avec vous ?",
+    answer:
+      "On commence par un échange sur votre activité, puis un devis gratuit à prix fixe. Vous validez le design avant le développement, avec un point chaque semaine jusqu'à la mise en ligne.",
+  },
+]
 
 export function AboutPage() {
   return (
@@ -118,6 +148,8 @@ export function AboutPage() {
           ))}
         </dl>
       </section>
+
+      <FaqSection items={questions} className="mt-28" />
 
       <section className="mt-28">
         <h2 className="titre-section">Travailler ensemble</h2>

@@ -65,6 +65,21 @@ const faq = [
     answer:
       "Oui, surtout pour une maison avec du terrain, une vue ou des travaux à prévoir. Pour un appartement en bon état, de bonnes photos et un plan suffisent le plus souvent.",
   },
+  {
+    question: "Peut-on faire une visite virtuelle avec son smartphone ?",
+    answer:
+      "Oui, pour des photos à 360° d'un bien tel qu'il est : des applications assemblent les prises de vue. Pour montrer le terrain, l'ensoleillement ou des travaux à venir, il faut une maquette 3D.",
+  },
+  {
+    question: "Combien de temps faut-il pour une visite virtuelle en 3D ?",
+    answer:
+      "Cela dépend de la taille du bien et du nombre de variantes à montrer. Le devis indique une date, que l'on cale sur la mise en vente.",
+  },
+  {
+    question: "Quels documents fournir ?",
+    answer:
+      "Des photos du bien et de ses abords, et les plans si vous en avez. L'adresse sert à retrouver le relief réel du terrain.",
+  },
 ]
 
 export default function VisiteVirtuellePage() {

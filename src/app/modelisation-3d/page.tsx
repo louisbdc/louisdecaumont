@@ -58,6 +58,36 @@ const faq = [
     answer:
       "Blender et Three.js. Les objets s'affichent et s'animent directement dans le navigateur, sans rien installer.",
   },
+  {
+    question: "Quelle différence entre une image 3D, une vidéo 3D et une 3D interactive ?",
+    answer:
+      "L'image montre un seul point de vue. La vidéo impose un trajet et une durée. La 3D interactive répond au visiteur : il tourne l'objet, le fait défiler ou l'actionne. Un même modèle peut servir aux trois.",
+  },
+  {
+    question: "Photos ou modélisation 3D pour présenter un produit ?",
+    answer:
+      "Les photos montrent la matière réelle et suffisent pour beaucoup de produits. La 3D devient utile quand il faut montrer un mécanisme, l'intérieur, de nombreuses variantes ou un produit qui n'est pas encore fabriqué.",
+  },
+  {
+    question: "Combien de temps faut-il pour une modélisation 3D ?",
+    answer:
+      "Cela dépend du nombre d'objets, du niveau de détail et des animations. Le devis indique une date, et vous voyez l'objet avancer chaque semaine.",
+  },
+  {
+    question: "Faut-il un studio 3D ou un développeur ?",
+    answer:
+      "Un studio convient pour un film ou des images très réalistes. Pour une 3D qui vit dans une page web, il faut aussi l'alléger, l'animer et prévoir les téléphones modestes. Je fais les deux : le modèle et son intégration dans le site.",
+  },
+  {
+    question: "Quel format de fichier 3D pour un site web ?",
+    answer:
+      "Le plus courant est le glTF, et sa version compacte GLB. Un fichier de CAO ou de logiciel 3D doit d'abord être converti et allégé.",
+  },
+  {
+    question: "La 3D s'affiche-t-elle bien sur mobile ?",
+    answer:
+      "Oui, si elle est prévue pour. Les objets de cette page s'affichent sur téléphone, sans application à installer. Pour les visiteurs qui ont réduit les animations, l'objet reste fixe.",
+  },
 ]
 
 export default function ModelisationPage() {

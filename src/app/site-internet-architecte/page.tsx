@@ -77,6 +77,21 @@ const faq = [
     answer:
       "Un export dans un format d'échange courant peut servir de base. Il faut presque toujours l'alléger pour le web, car un modèle de chantier contient bien plus de détails qu'un navigateur ne peut en afficher vite. Envoyez-moi un fichier et je vous dirai ce qui est réutilisable.",
   },
+  {
+    question: "Combien de temps faut-il pour créer un site d'architecte ?",
+    answer:
+      "3 à 6 semaines pour un site vitrine sur mesure, du premier échange à la mise en ligne. Les photos de vos projets et les textes sont souvent ce qui prend le plus de temps : mieux vaut les réunir avant.",
+  },
+  {
+    question: "Wix, Squarespace ou site sur mesure ?",
+    answer:
+      "Wix et Squarespace conviennent pour un portfolio simple, à petit budget, que vous montez vous-même. Le sur-mesure se justifie si vous voulez être trouvé sur Google par type de mission, montrer des maquettes 3D ou avoir un site qui ne ressemble pas à un modèle.",
+  },
+  {
+    question: "Faut-il afficher ses honoraires sur son site ?",
+    answer:
+      "Rien ne vous y oblige pour un premier contact. Expliquer comment ils se calculent, et ce que comprend chaque mission, répond déjà à la question que se posent la plupart des visiteurs.",
+  },
 ]
 
 export default function SiteArchitectePage() {

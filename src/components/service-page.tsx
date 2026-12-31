@@ -2,6 +2,8 @@ import type { Metadata } from "next"
 import type { ReactNode } from "react"
 import Link from "next/link"
 import { buttonClass, PageHero, type HeroImage } from "@/components/page-hero"
+import { FaqSection } from "@/components/faq-section"
+import { JsonLd } from "@/components/json-ld"
 import type { FAQ } from "@/lib/blog"
 
 const SITE_URL = "https://louisdecaumont.fr"
@@ -36,10 +38,6 @@ export function serviceMetadata({ path, title, description, image }: ServiceInfo
     openGraph: { title, description, url: `${SITE_URL}${path}`, type: "website", locale: "fr_FR", images },
     twitter: { card: "summary_large_image", title, description, images },
   }
-}
-
-function JsonLd({ data }: { readonly data: Record<string, unknown> }) {
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
 }
 
 export function ServiceSection({ title, children }: { readonly title: string; readonly children: ReactNode }) {
@@ -102,18 +100,6 @@ export function ServicePage({
           }),
         }}
       />
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faq.map((item) => ({
-            "@type": "Question",
-            name: item.question,
-            acceptedAnswer: { "@type": "Answer", text: item.answer },
-          })),
-        }}
-      />
-
       <PageHero image={info.visual ? undefined : info.image} visual={info.visual} title={info.heading} spacious={Boolean(info.visual)} breadcrumb={[{ label: info.heading }]}>
         <p>{intro}</p>
         <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
@@ -129,24 +115,7 @@ export function ServicePage({
       {children}
 
       <div className="mx-auto max-w-7xl space-y-28 px-6 pb-24 sm:space-y-40 sm:pb-32">
-        <ServiceSection title="Vos questions">
-          <div className="max-w-4xl space-y-3">
-            {faq.map((item) => (
-              <details key={item.question} className="group rounded-xl bg-card [&_summary::-webkit-details-marker]:hidden">
-                <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-6 p-6 text-xl font-semibold">
-                  {item.question.replace(" ?", "\u00a0?")}
-                  <span
-                    aria-hidden="true"
-                    className="text-2xl font-normal text-muted-foreground transition-transform duration-200 group-open:rotate-45"
-                  >
-                    +
-                  </span>
-                </summary>
-                <p className="max-w-3xl px-6 pb-7 text-lg leading-relaxed text-foreground/80">{item.answer}</p>
-              </details>
-            ))}
-          </div>
-        </ServiceSection>
+        <FaqSection items={faq} />
 
         <section>
           <h2 className="titre-section max-w-4xl">{contactTitle}</h2>
