@@ -2,6 +2,7 @@ import Link from "next/link"
 import { FaqSection } from "@/components/faq-section"
 import type { FAQ } from "@/lib/blog"
 import { buttonClass } from "@/components/page-hero"
+import { ImageCompare } from "@/components/image-compare"
 import { Portrait } from "@/components/portrait"
 import { Breadcrumb } from "@/components/breadcrumb"
 import { IDENTITY } from "@/lib/identity"
@@ -158,6 +159,30 @@ export function AboutPage() {
             </div>
           ))}
         </dl>
+      </section>
+
+      <section className="mt-28">
+        <h2 className="titre-section">Un site avant et après sa refonte</h2>
+        <p className="mt-6 mb-10 max-w-2xl text-lg leading-relaxed text-foreground/80">
+          Delphine de Lapeyrière est biographe familiale. La première version avait trop de couleurs et trop
+          d&apos;effets pour un métier fondé sur l&apos;écoute.{" "}
+          <Link href="/projets/delphine-de-lapeyriere" className={linkClass}>
+            Lire l&apos;histoire du projet
+          </Link>
+        </p>
+        <ImageCompare
+          label="Comparer le site de Delphine de Lapeyrière avant et après la refonte"
+          before={{
+            src: "/screenshots/biographe-delphine.webp",
+            alt: "Première version du site de Delphine de Lapeyrière, biographe",
+            label: "Avant",
+          }}
+          after={{
+            src: "/screenshots/delphine-2026.webp",
+            alt: "Site de Delphine de Lapeyrière après la refonte de décembre 2026",
+            label: "Après",
+          }}
+        />
       </section>
 
       <section className="mt-28">
