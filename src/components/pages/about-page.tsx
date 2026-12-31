@@ -4,6 +4,7 @@ import type { FAQ } from "@/lib/blog"
 import { buttonClass } from "@/components/page-hero"
 import { Portrait } from "@/components/portrait"
 import { Breadcrumb } from "@/components/breadcrumb"
+import { getAllProjects } from "@/lib/projects"
 
 const timeline = [
   {
@@ -41,6 +42,22 @@ const tools = [
   { label: "Mise en ligne", value: "Vercel, Cloudflare, Docker" },
 ] as const
 
+const proofs = [
+  { label: "Mes applications", links: [
+    { href: "https://apps.apple.com/fr/app/le-carnet-en-ligne-famille/id6479218747", text: "Le Carnet en Ligne" },
+    { href: "https://apps.apple.com/fr/app/caveos-gestion-de-cave/id6783906869", text: "Caveos" },
+    { href: "https://apps.apple.com/fr/app/recettes-de-maman/id6794125446", text: "Recettes de Maman" },
+  ] },
+  { label: "Mon code et mon parcours", links: [
+    { href: "https://github.com/louisbdc", text: "GitHub" },
+    { href: "https://linkedin.com/in/louis-de-caumont", text: "LinkedIn" },
+  ] },
+  { label: "Mes règles", links: [
+    { href: "/conditions", text: "Prix, paiement et garantie" },
+    { href: "/mentions-legales", text: "SIRET et mentions légales" },
+  ] },
+] as const
+
 const linkClass =
   "font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground"
 
@@ -73,6 +90,7 @@ const questions: readonly FAQ[] = [
 ]
 
 export function AboutPage() {
+  const projects = getAllProjects()
   return (
     <>
       <div className="clair bg-background">
@@ -85,7 +103,7 @@ export function AboutPage() {
           <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-foreground/80">
             <p>
               J&apos;ai étudié à Epitech, et j&apos;ai commencé à travailler sur de vraies applications avant
-              d&apos;avoir fini. Depuis, je fais des sites pour des clients et je construis mes propres projets.
+              d&apos;avoir fini. Depuis 2024, j&apos;ai mené {projects.length} projets, pour des clients et pour moi.
             </p>
             <p>
               Un site doit charger vite, se trouver sur Google et dire clairement ce que vous faites. Avant de
@@ -136,6 +154,24 @@ export function AboutPage() {
             <div key={tool.label} className="grid gap-1 text-lg md:grid-cols-[5fr_7fr] md:gap-12">
               <dt className="text-muted-foreground">{tool.label}</dt>
               <dd className="text-foreground">{tool.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section className="mt-28">
+        <h2 className="titre-section">Vérifiez par vous-même</h2>
+        <dl className="mt-8 space-y-4">
+          {proofs.map(({ label, links }) => (
+            <div key={label} className="grid gap-1 text-lg md:grid-cols-[5fr_7fr] md:gap-12">
+              <dt className="text-muted-foreground">{label}</dt>
+              <dd className="flex flex-wrap gap-x-6 gap-y-2">
+                {links.map(({ href, text }) => (
+                  <a key={href} href={href} className={linkClass}>
+                    {text}
+                  </a>
+                ))}
+              </dd>
             </div>
           ))}
         </dl>

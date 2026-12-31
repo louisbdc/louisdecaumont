@@ -34,4 +34,5 @@ Prix pratiqués : site vitrine 3 000 à 8 000 €, refonte 4 000 à 12 000 €, 
 
 - [Qui est Louis de Caumont](https://louisdecaumont.fr/a-propos)
 - [Développer avec des agents IA : sa méthode](https://louisdecaumont.fr/methode): six étapes, trois agents relecteurs (critique, casseur, testeur), tests écrits pour casser le code, garde-fous, et une décision humaine avant chaque mise en ligne
+- [Conditions](https://louisdecaumont.fr/conditions): devis gratuit à prix fixe, paiement 30/30/40, 30 jours de garantie, code cédé au client
 - [Contact](https://louisdecaumont.fr/contact)

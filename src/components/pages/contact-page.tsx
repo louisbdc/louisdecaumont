@@ -312,7 +312,7 @@ export function ContactPage() {
                 Quels sont les délais habituels ?
               </h3>
               <p className="text-base leading-relaxed text-muted-foreground">
-                2 à 4 semaines pour un site vitrine, 4 à 8 pour une application.
+                3 à 6 semaines pour un site vitrine, 4 à 8 pour une boutique en ligne, 3 à 6 mois pour une application web.
               </p>
             </div>
             <div className="glass rounded-2xl p-6">

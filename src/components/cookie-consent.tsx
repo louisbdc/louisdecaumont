@@ -57,7 +57,7 @@ export function CookieConsent() {
               Ce site utilise Google Analytics pour mesurer l&apos;audience.
               Aucun cookie publicitaire n&apos;est déposé.{" "}
               <Link
-                href="/mentions-legales"
+                href="/confidentialite"
                 className="underline transition-colors hover:text-foreground"
               >
                 En savoir plus

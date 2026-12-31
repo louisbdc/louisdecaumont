@@ -94,6 +94,12 @@ export function Footer() {
             <Link href="/mentions-legales" className={linkClass}>
               Mentions légales
             </Link>
+            <Link href="/confidentialite" className={linkClass}>
+              Confidentialité
+            </Link>
+            <Link href="/conditions" className={linkClass}>
+              Conditions
+            </Link>
             <CookieSettingsButton />
           </div>
         </div>

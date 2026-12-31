@@ -3,6 +3,7 @@ title: "Core Web Vitals en 2026 : le guide complet pour passer au vert"
 seoTitle: "Core Web Vitals 2026 : guide complet"
 description: "Tout sur les Core Web Vitals en 2026 : LCP, INP, CLS. Comment les mesurer, les comprendre et passer durablement au vert sur PageSpeed et Search Console."
 date: "2026-05-09"
+updated: "2026-12-31"
 keywords: ["core web vitals", "lcp", "inp", "cls", "core web vitals 2026", "optimiser core web vitals", "passer core web vitals au vert"]
 cover: "/photos/blog-cwv.jpg"
 coverAlt: "Architecture moderne en courbes blanches minimalistes, métaphore de la fluidité et de la performance d'un site optimisé"
@@ -33,9 +34,9 @@ faq:
 related: ["pourquoi-mon-site-est-lent", "7-erreurs-seo-2026", "next-js-vs-wordpress"]
 ---
 
-Sébastien dirige une plateforme de recrutement à Lyon. En février 2026, son trafic SEO chute de 22 pourcents en quatre semaines. Aucun changement éditorial, aucun problème technique apparent. Quand on plonge dans Google Search Console, on découvre la cause : 47 pourcents de ses pages mobiles sont passées en "Médiocre" sur les Core Web Vitals. Google a tout simplement déclassé les pages lentes au profit de concurrents plus rapides.
+Les Core Web Vitals sont trois mesures de Google : le temps d'affichage du contenu principal (LCP), la réactivité (INP) et la stabilité de la page (CLS). Pour être au vert, visez moins de 2,5 secondes, moins de 200 millisecondes et moins de 0,1.
 
-Cette histoire devient banale. Depuis 2021, les Core Web Vitals sont un facteur officiel de classement Google. Depuis 2024, INP remplace FID et durcit le test. En 2026, ne pas être au vert sur les CWV, c'est laisser des positions à la concurrence chaque semaine.
+Ils comptent dans le classement Google depuis 2021. INP a remplacé FID en mars 2024.
 
 Dans cet article, je détaille :
 
@@ -43,8 +44,6 @@ Dans cet article, je détaille :
 - **Comment mesurer** correctement les CWV (lab vs terrain)
 - **Les 5 optimisations majeures** pour chaque métrique
 - **Le plan d'action** pour faire passer un site au vert durablement
-
-Pas de théorie abstraite. Du concret, avec les chiffres et les outils.
 
 ## Les trois métriques expliquées
 
@@ -203,37 +202,21 @@ Voici l'ordre dans lequel j'aborde une optimisation CWV.
 
 ## Le lien direct avec le SEO
 
-Les CWV sont un facteur de classement, mais ils ne sont qu'un signal parmi des centaines. Voici l'impact réel observé sur mes projets :
+Les CWV sont un facteur de classement, mais ils ne sont qu'un signal parmi des centaines. À contenu égal, une page rapide a un léger avantage. Une page rapide au contenu faible n'en a pas.
 
-| État CWV | Impact observé sur les positions |
-|---|---|
-| 100 pourcents au vert | +3 à +8 positions sur les requêtes compétitives |
-| 75 pourcents au vert | Positions stables, pas de pénalité |
-| 50 pourcents médiocres | Chute de 5 à 15 positions sur 4-8 semaines |
-| 90 pourcents médiocres | Chute massive, perte de 30 à 50 pourcents du trafic |
-
-Les CWV ne créent pas un trafic explosif s'ils sont bons. Mais ils peuvent détruire le trafic existant s'ils sont mauvais.
+L'effet le plus net est ailleurs : un visiteur qui attend trop longtemps repart.
 
 Pour comprendre les autres facteurs qui ralentissent un site, lisez [Pourquoi votre site est lent : diagnostic et solutions](https://louisdecaumont.fr/blog/pourquoi-mon-site-est-lent).
 
 ## Cas WordPress vs Next.js
 
-Sur 12+ projets que j'ai migrés ou refondus, voici la comparaison des CWV avant/après.
-
-| Métrique | WordPress moyen | Next.js statique |
-|---|---|---|
-| LCP mobile (médiane) | 3,8 s | 1,2 s |
-| INP (médiane) | 280 ms | 90 ms |
-| CLS (médiane) | 0,18 | 0,02 |
-| Pourcentage pages "Bonnes" en Search Console | 40-60 % | 92-100 % |
-
-Cette différence vient de l'architecture : WordPress génère chaque page à la volée et charge des dizaines de scripts plugins, Next.js sert des pages pré-rendues avec un JS minimal.
+L'écart vient de l'architecture. Sans cache, WordPress génère chaque page à la demande, et chaque extension peut ajouter ses scripts. Next.js peut servir des pages préparées à l'avance. Un WordPress sobre et bien réglé peut aussi être au vert : mesurez votre site avant de conclure.
 
 Pour le détail, lisez [Next.js vs WordPress : le guide 2026](https://louisdecaumont.fr/blog/next-js-vs-wordpress).
 
 ## Ce que je propose
 
-Sur tous mes projets, les CWV sont au vert dès la livraison, et le restent. Concrètement :
+Voici ce que je vise à la livraison d'un site :
 
 - LCP mobile sous 1,5 seconde sur connexion 4G
 - INP sous 100 ms même avec interactions complexes

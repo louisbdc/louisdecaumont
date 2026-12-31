@@ -26,6 +26,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/methode`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/projets`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/projets/diskovery`, lastModified: new Date("2026-06-22"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/conditions`, lastModified: STATIC_LAST_MOD, changeFrequency: "yearly", priority: 0.5 },
+    { url: `${BASE_URL}/confidentialite`, lastModified: STATIC_LAST_MOD, changeFrequency: "yearly", priority: 0.3 },
     { url: `${BASE_URL}/mentions-legales`, lastModified: STATIC_LAST_MOD, changeFrequency: "yearly", priority: 0.3 },
   ]
 

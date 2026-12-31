@@ -101,6 +101,14 @@ export default function RootLayout({
               "@id": "https://louisdecaumont.fr/#louis",
               name: "Louis de Caumont",
               jobTitle: "Développeur web et mobile freelance",
+              email: "l2caumont@gmail.com",
+              worksFor: { "@id": "https://louisdecaumont.fr/#service" },
+              alumniOf: { "@type": "EducationalOrganization", name: "Epitech Lyon", url: "https://www.epitech.eu" },
+              hasCredential: {
+                "@type": "EducationalOccupationalCredential",
+                name: "Expert en ingénierie logicielle, RNCP niveau 7 (bac +5)",
+                credentialCategory: "Titre professionnel",
+              },
               url: "https://louisdecaumont.fr",
               image: "https://louisdecaumont.fr/louis-de-caumont-2026.webp",
               sameAs: [
@@ -140,17 +148,7 @@ export default function RootLayout({
               url: "https://louisdecaumont.fr",
               description:
                 "Louis de Caumont, développeur web freelance à Lyon. Création de sites performants sur mesure.",
-              publisher: {
-                "@type": "Person",
-                name: "Louis de Caumont",
-                image: "https://louisdecaumont.fr/og-image.png",
-                logo: {
-                  "@type": "ImageObject",
-                  url: "https://louisdecaumont.fr/logo.png",
-                  width: 512,
-                  height: 512,
-                },
-              },
+              publisher: { "@id": "https://louisdecaumont.fr/#louis" },
             }),
           }}
         />
@@ -167,6 +165,15 @@ export default function RootLayout({
               url: "https://louisdecaumont.fr",
               image: "https://louisdecaumont.fr/og-image.png",
               email: "l2caumont@gmail.com",
+              logo: "https://louisdecaumont.fr/logo.png",
+              identifier: { "@type": "PropertyValue", propertyID: "SIRET", value: "92985203600011" },
+              contactPoint: {
+                "@type": "ContactPoint",
+                contactType: "Demande de devis",
+                email: "l2caumont@gmail.com",
+                url: "https://louisdecaumont.fr/contact",
+                availableLanguage: "French",
+              },
               priceRange: "€€-€€€",
               currenciesAccepted: "EUR",
               areaServed: [
