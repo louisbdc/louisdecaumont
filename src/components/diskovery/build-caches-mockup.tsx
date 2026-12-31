@@ -82,7 +82,7 @@ export function BuildCachesMockup() {
               <span className="flex w-32 items-center justify-end gap-2">
                 <span className="h-1.5 w-16 overflow-hidden rounded-full bg-zinc-100">
                   <span
-                    className="block h-full rounded-full bg-[#0a84ff]/70"
+                    className="block h-full rounded-full bg-[#0068d6]/70"
                     style={{ width: `${row.fraction * 100}%` }}
                   />
                 </span>

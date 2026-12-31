@@ -36,7 +36,7 @@ export function ToolSidebar({ active }: { readonly active: ToolId }) {
             key={tool.id}
             className={`flex items-center gap-2 rounded-lg px-2 py-1.5 text-[13px] ${
               isActive
-                ? "bg-[#0a84ff] font-medium text-white"
+                ? "bg-[#0068d6] font-medium text-white"
                 : "text-zinc-700"
             }`}
           >

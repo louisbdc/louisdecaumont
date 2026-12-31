@@ -310,7 +310,7 @@ export function DiskoveryPage({
       <section className="mx-auto mt-24 max-w-7xl px-6">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <motion.div {...fadeUp}>
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#0a84ff]/10 px-3 py-1 text-xs font-semibold text-[#6db8ff]">
+            <span className="inline-flex items-center gap-2 rounded-full bg-[#0068d6]/10 px-3 py-1 text-xs font-semibold text-[#6db8ff]">
               <HardDrive size={13} /> Outil 1
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -395,7 +395,7 @@ export function DiskoveryPage({
       <section className="mx-auto mt-28 max-w-7xl px-6">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <motion.div {...fadeUp}>
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#0a84ff]/10 px-3 py-1 text-xs font-semibold text-[#6db8ff]">
+            <span className="inline-flex items-center gap-2 rounded-full bg-[#0068d6]/10 px-3 py-1 text-xs font-semibold text-[#6db8ff]">
               <FileSearch size={13} /> Outil 3
             </span>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -439,7 +439,7 @@ export function DiskoveryPage({
           {...fadeUp}
           className="relative overflow-hidden rounded-3xl glass p-8 text-center sm:p-12"
         >
-          <div className="absolute -top-20 left-1/2 -z-10 h-56 w-56 -translate-x-1/2 rounded-full bg-[#0a84ff]/15 blur-3xl" />
+          <div className="absolute -top-20 left-1/2 -z-10 h-56 w-56 -translate-x-1/2 rounded-full bg-[#0068d6]/15 blur-3xl" />
           <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-primary-foreground">
             <Sparkles size={22} />
           </span>
@@ -663,7 +663,7 @@ export function DiskoveryPage({
           {...fadeUp}
           className="relative overflow-hidden rounded-3xl glass px-6 py-16 text-center sm:px-12"
         >
-          <div className="absolute -top-24 left-1/2 -z-10 h-64 w-64 -translate-x-1/2 rounded-full bg-[#0a84ff]/15 blur-3xl" />
+          <div className="absolute -top-24 left-1/2 -z-10 h-64 w-64 -translate-x-1/2 rounded-full bg-[#0068d6]/15 blur-3xl" />
           <h2 className="mx-auto max-w-2xl text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Récupérez vos gigaoctets dès aujourd'hui
           </h2>

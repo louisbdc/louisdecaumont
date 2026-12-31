@@ -96,7 +96,7 @@ export function DiskUsageMockup() {
             >
               {/* Proportion bar */}
               <span
-                className="absolute inset-y-0 left-0 bg-[#0a84ff]/[0.07]"
+                className="absolute inset-y-0 left-0 bg-[#0068d6]/[0.07]"
                 style={{ width: `${row.fraction * 100}%` }}
               />
               <span className="relative flex min-w-0 flex-1 items-center gap-2">
