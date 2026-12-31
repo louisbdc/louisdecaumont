@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const metaTitle = post.seoTitle ?? post.title
   return {
-    title: `${metaTitle} — Louis de Caumont`,
+    title: `${metaTitle} | Louis de Caumont`,
     description: post.description,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
@@ -28,13 +28,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       locale: "fr_FR",
       publishedTime: post.date,
       authors: ["Louis de Caumont"],
-      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: post.title }],
+      images: [post.cover ?? "/og-image.png"],
     },
     twitter: {
       card: "summary_large_image",
       title: metaTitle,
       description: post.description,
-      images: ["/og-image.png"],
+      images: [post.cover ?? "/og-image.png"],
     },
   }
 }
@@ -50,12 +50,14 @@ export default async function BlogPostPage({ params }: PageProps) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.updated ?? post.date,
     author: {
       "@type": "Person",
+      "@id": "https://louisdecaumont.fr/#louis",
       name: "Louis de Caumont",
-      url: "https://louisdecaumont.fr",
+      url: "https://louisdecaumont.fr/a-propos",
     },
-    image: "https://louisdecaumont.fr/og-image.png",
+    image: `https://louisdecaumont.fr${post.cover ?? "/og-image.png"}`,
     publisher: {
       "@type": "Organization",
       name: "Louis de Caumont",

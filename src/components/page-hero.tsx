@@ -5,14 +5,25 @@ import { Breadcrumb, type BreadcrumbItem } from "@/components/breadcrumb"
 export const buttonClass =
   "inline-flex min-h-14 items-center justify-center rounded-lg bg-primary px-8 text-lg font-medium text-primary-foreground transition-colors hover:bg-primary/85"
 
-/** Tête de page : un rendu Blender (blender/images.py) pleine largeur, le titre posé dessus. */
+export type HeroImage =
+  | "architecte"
+  | "blog"
+  | "configurateur"
+  | "contact"
+  | "freelance"
+  | "immobilier"
+  | "maison-3d"
+  | "methode"
+  | "projets"
+
+/** Tête de page : un rendu pleine largeur (blender/images.py ou maquette de maison), le titre posé dessus. */
 export function PageHero({
   image,
   title,
   breadcrumb,
   children,
 }: {
-  readonly image: "blog" | "contact" | "freelance" | "methode" | "projets"
+  readonly image: HeroImage
   readonly title: string
   readonly breadcrumb: readonly BreadcrumbItem[]
   readonly children?: ReactNode

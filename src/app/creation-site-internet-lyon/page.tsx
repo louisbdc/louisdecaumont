@@ -1,31 +1,17 @@
-import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
-import { buttonClass, PageHero } from "@/components/page-hero"
+import { linkClass, serviceMetadata, ServicePage, type ServiceInfo } from "@/components/service-page"
 
-const SITE_URL = "https://louisdecaumont.fr"
-const PAGE_PATH = "/creation-site-internet-lyon"
-const TITLE = "Création de site internet à Lyon : prix et réalisations"
-const DESCRIPTION =
-  "Création de site internet à Lyon par un développeur freelance : site vitrine dès 3 000 €, boutique en ligne, refonte. Prix affichés, SEO technique inclus, devis gratuit sous 48 h."
-
-const linkClass =
-  "font-medium text-foreground underline decoration-foreground/40 underline-offset-4 hover:decoration-foreground"
-
-export const metadata: Metadata = {
-  title: TITLE,
-  description: DESCRIPTION,
-  alternates: { canonical: PAGE_PATH },
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: `${SITE_URL}${PAGE_PATH}`,
-    type: "website",
-    locale: "fr_FR",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Louis de Caumont, développeur web à Lyon" }],
-  },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION, images: ["/og-image.png"] },
+const info: ServiceInfo = {
+  path: "/creation-site-internet-lyon",
+  title: "Création de site internet à Lyon : prix et réalisations",
+  heading: "Création de site internet à Lyon",
+  description:
+    "Création de site internet à Lyon par un développeur freelance : site vitrine dès 3 000 €, e-commerce, refonte. Prix affichés, SEO inclus, devis gratuit.",
+  image: "freelance",
 }
+
+export const metadata = serviceMetadata(info)
 
 interface Offer {
   readonly title: string
@@ -122,7 +108,7 @@ const faq = [
   {
     question: "Quel est le prix d'un site internet à Lyon ?",
     answer:
-      "Chez moi, un site vitrine sur mesure coûte entre 3 000 et 8 000 €, une refonte entre 4 000 et 12 000 €, une boutique en ligne entre 8 000 et 25 000 € et une application web entre 10 000 et 40 000 €. L'écart dépend surtout du nombre de pages, du design et des fonctions à développer. Le devis est gratuit et son prix est fixe.",
+      "Chez moi, un site vitrine sur mesure coûte entre 3 000 et 8 000 €, une refonte entre 4 000 et 12 000 €, une boutique en ligne entre 8 000 et 25 000 € et une application web entre 10 000 et 40 000 €. L'écart dépend surtout du nombre de pages, du design et des fonctions à développer. Le devis est gratuit et son prix est fixe.",
   },
   {
     question: "Combien de temps faut-il pour créer un site internet ?",
@@ -158,78 +144,17 @@ const faq = [
 
 const euros = (amount: number) => amount.toLocaleString("fr-FR")
 
-const serviceJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Service",
-  serviceType: "Création de site internet",
-  name: "Création de site internet à Lyon",
-  description: DESCRIPTION,
-  url: `${SITE_URL}${PAGE_PATH}`,
-  provider: {
-    "@type": "ProfessionalService",
-    name: "Louis de Caumont",
-    url: SITE_URL,
-    image: `${SITE_URL}/og-image.png`,
-    email: "l2caumont@gmail.com",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Lyon",
-      addressRegion: "Auvergne-Rhône-Alpes",
-      addressCountry: "FR",
-    },
-  },
-  areaServed: [
-    { "@type": "City", name: "Lyon" },
-    { "@type": "Country", name: "France" },
-  ],
-  offers: offers.map((offer) => ({
-    "@type": "Offer",
-    name: offer.title,
-    description: offer.description,
-    priceSpecification: {
-      "@type": "PriceSpecification",
-      priceCurrency: "EUR",
-      minPrice: offer.minPrice,
-      maxPrice: offer.maxPrice,
-    },
-  })),
-}
-
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faq.map((item) => ({
-    "@type": "Question",
-    name: item.question,
-    acceptedAnswer: { "@type": "Answer", text: item.answer },
-  })),
-}
-
 export default function CreationSiteLyonPage() {
   return (
-    <article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-
-      <PageHero
-        image="freelance"
-        title="Création de site internet à Lyon"
-        breadcrumb={[{ label: "Création de site internet à Lyon" }]}
-      >
-        <p>
-          Je suis Louis, développeur web freelance à Lyon. Je dessine et je construis votre site moi-même, à partir de
-          3 000 €, et vous me parlez directement du début à la fin.
-        </p>
-        <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
-          <Link href="/contact" className={buttonClass}>
-            Demander un devis gratuit
-          </Link>
-          <a href="#prix" className={`inline-flex min-h-11 items-center text-lg ${linkClass}`}>
-            Voir les prix
-          </a>
-        </div>
-      </PageHero>
-
+    <ServicePage
+      info={info}
+      intro="Je suis Louis, développeur web freelance à Lyon. Je dessine et je construis votre site moi-même, à partir de 3 000 €, et vous me parlez directement du début à la fin."
+      secondaryLink={{ href: "#prix", label: "Voir les prix" }}
+      faq={faq}
+      prices={offers.map((offer) => ({ ...offer, name: offer.title }))}
+      contactTitle="Parlez-moi de votre site"
+      contactText="Dites-moi ce que fait votre entreprise et ce que le site doit changer. Je réponds sous 48 heures, sans engagement."
+    >
       <section className="mx-auto max-w-7xl px-6 py-24 sm:py-32">
         <h2 className="titre-section max-w-4xl">Deux sites faits pour des entreprises lyonnaises</h2>
         <div className="mt-16 grid items-center gap-x-14 gap-y-7 lg:grid-cols-[1.7fr_1fr]">
@@ -401,41 +326,7 @@ export default function CreationSiteLyonPage() {
             ))}
           </ul>
         </section>
-
-        <section>
-          <h2 className="titre-section max-w-4xl">Vos questions</h2>
-          <div className="mt-12 max-w-4xl space-y-3">
-            {faq.map((item) => (
-              <details
-                key={item.question}
-                className="group rounded-xl bg-card [&_summary::-webkit-details-marker]:hidden"
-              >
-                <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-6 p-6 text-xl font-semibold">
-                  {item.question}
-                  <span
-                    aria-hidden="true"
-                    className="text-2xl font-normal text-muted-foreground transition-transform duration-200 group-open:rotate-45"
-                  >
-                    +
-                  </span>
-                </summary>
-                <p className="max-w-3xl px-6 pb-7 text-lg leading-relaxed text-foreground/80">{item.answer}</p>
-              </details>
-            ))}
-          </div>
-        </section>
-
-        <section>
-          <h2 className="titre-section max-w-4xl">Parlez-moi de votre site</h2>
-          <p className="mt-7 mb-9 max-w-2xl text-xl leading-relaxed text-foreground/80">
-            Dites-moi ce que fait votre entreprise et ce que le site doit changer. Je réponds sous 48 heures, sans
-            engagement.
-          </p>
-          <Link href="/contact" className={buttonClass}>
-            Demander un devis gratuit
-          </Link>
-        </section>
       </div>
-    </article>
+    </ServicePage>
   )
 }

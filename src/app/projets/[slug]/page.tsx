@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!project) return {}
 
   return {
-    title: `${project.title} | Louis de Caumont`,
+    title: `${project.title} : ${project.kind.charAt(0).toLowerCase()}${project.kind.slice(1)} | Louis de Caumont`,
     description: project.description,
     alternates: { canonical: `/projets/${slug}` },
     openGraph: {

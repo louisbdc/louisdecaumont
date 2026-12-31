@@ -1,61 +1,25 @@
-"use client"
-
-import { useState } from "react"
-import { motion, AnimatePresence } from "framer-motion"
-import { ChevronDown } from "lucide-react"
 import type { FAQ } from "@/lib/blog"
 
-function FAQItem({ faq }: Readonly<{ faq: FAQ }>) {
-  const [isOpen, setIsOpen] = useState(false)
-
-  return (
-    <div className="border-b border-border last:border-b-0">
-      <button
-        type="button"
-        onClick={() => setIsOpen((prev) => !prev)}
-        className="flex w-full items-center justify-between gap-4 py-5 text-left transition-colors duration-200 hover:text-foreground"
-      >
-        <span className="text-base font-medium text-foreground">
-          {faq.question}
-        </span>
-        <motion.span
-          animate={{ rotate: isOpen ? 180 : 0 }}
-          transition={{ duration: 0.2 }}
-          className="shrink-0 text-muted-foreground"
-        >
-          <ChevronDown size={18} />
-        </motion.span>
-      </button>
-      <AnimatePresence initial={false}>
-        {isOpen && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="overflow-hidden"
-          >
-            <p className="pb-5 leading-relaxed text-foreground/70">
-              {faq.answer}
-            </p>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  )
-}
-
-export function BlogFAQ({ faqs }: Readonly<{ faqs: FAQ[] }>) {
+export function BlogFAQ({ faqs }: Readonly<{ faqs: readonly FAQ[] }>) {
   if (faqs.length === 0) return null
 
   return (
     <section className="mt-12">
-      <h2 className="mb-6 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
-        Questions fréquentes
-      </h2>
-      <div className="rounded-2xl bg-card px-6">
+      <h2 className="mb-6 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">Questions fréquentes</h2>
+      <div className="space-y-3">
         {faqs.map((faq) => (
-          <FAQItem key={faq.question} faq={faq} />
+          <details key={faq.question} className="group rounded-xl bg-card [&_summary::-webkit-details-marker]:hidden">
+            <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-6 px-6 py-5 text-lg font-medium text-foreground">
+              {faq.question}
+              <span
+                aria-hidden="true"
+                className="text-2xl font-normal text-muted-foreground transition-transform duration-200 group-open:rotate-45"
+              >
+                +
+              </span>
+            </summary>
+            <p className="px-6 pb-6 leading-relaxed text-foreground/80">{faq.answer}</p>
+          </details>
         ))}
       </div>
     </section>

@@ -54,6 +54,26 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/modelisation-3d-maison" className={footerLinkClass}>
+                  Modélisation 3D de maison
+                </Link>
+              </li>
+              <li>
+                <Link href="/visite-virtuelle-immobilier" className={footerLinkClass}>
+                  Visite virtuelle immobilier
+                </Link>
+              </li>
+              <li>
+                <Link href="/site-internet-architecte" className={footerLinkClass}>
+                  Site internet d&apos;architecte
+                </Link>
+              </li>
+              <li>
+                <Link href="/configurateur-3d" className={footerLinkClass}>
+                  Configurateur 3D
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog" className={footerLinkClass}>
                   Blog
                 </Link>
@@ -105,7 +125,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://linkedin.com/in/epitech"
+                  href="https://linkedin.com/in/louis-de-caumont"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={footerLinkClass}

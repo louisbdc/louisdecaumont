@@ -23,6 +23,7 @@ export interface BlogPost {
   seoTitle?: string
   description: string
   date: string
+  updated?: string
   keywords: string[]
   faq: FAQ[]
   readingTime: string
@@ -38,6 +39,7 @@ export interface BlogPostMeta {
   seoTitle?: string
   description: string
   date: string
+  updated?: string
   keywords: string[]
   readingTime: string
   cover?: string
@@ -63,6 +65,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
     seoTitle: data.seoTitle,
     description: data.description ?? "",
     date: data.date ?? "",
+    updated: data.updated,
     keywords: data.keywords ?? [],
     faq: data.faq ?? [],
     readingTime: stats.text.replace("read", "de lecture"),
@@ -89,6 +92,7 @@ export function getAllPosts(): BlogPostMeta[] {
       seoTitle: data.seoTitle,
       description: data.description ?? "",
       date: data.date ?? "",
+      updated: data.updated,
       keywords: data.keywords ?? [],
       readingTime: stats.text.replace("read", "de lecture"),
       cover: data.cover,

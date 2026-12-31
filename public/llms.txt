@@ -1,0 +1,34 @@
+# Louis de Caumont
+
+> Développeur web et mobile freelance à Lyon. Il conçoit des sites internet sur mesure, des boutiques en ligne, des applications et des maquettes 3D interactives pour l'immobilier et l'architecture. Il n'est pas architecte.
+
+Prix pratiqués : site vitrine 3 000 à 8 000 €, refonte 4 000 à 12 000 €, boutique en ligne 8 000 à 25 000 €, application web 10 000 à 40 000 €. Les maquettes 3D et les configurateurs sont sur devis gratuit.
+
+## Services
+
+- [Création de site internet à Lyon](https://louisdecaumont.fr/creation-site-internet-lyon): prix, délais, déroulement et réalisations
+- [Modélisation 3D de maison](https://louisdecaumont.fr/modelisation-3d-maison): maquettes explorables dans le navigateur, ce qu'il faut fournir
+- [Visite virtuelle immobilière en 3D](https://louisdecaumont.fr/visite-virtuelle-immobilier): comparaison entre photo 360°, home staging virtuel et maquette 3D
+- [Site internet pour architecte](https://louisdecaumont.fr/site-internet-architecte): contenu d'un site d'architecte, prix, maquettes intégrées
+- [Configurateur 3D](https://louisdecaumont.fr/configurateur-3d): configurateurs sur mesure, compatibles Shopify
+
+## Réalisations
+
+- [Tous les projets, par année](https://louisdecaumont.fr/projets)
+- [Modélisation 3D](https://louisdecaumont.fr/projets/modelisation-3d)
+- [Renov'Route](https://louisdecaumont.fr/projets/renov-route): site et référencement d'une entreprise lyonnaise de marquage au sol
+- [Joconde de Retraite](https://louisdecaumont.fr/projets/joconde-de-retraite): site d'un cabinet de conseil à Lyon
+- [OYA](https://louisdecaumont.fr/projets/oya): boutique en cinq langues, Astro et Shopify
+
+## Guides
+
+- [Cahier des charges d'un site internet, avec modèle Word](https://louisdecaumont.fr/blog/cahier-des-charges-site-web)
+- [Prix d'un site internet](https://louisdecaumont.fr/blog/combien-coute-un-site-internet)
+- [Choisir un développeur web freelance](https://louisdecaumont.fr/blog/choisir-developpeur-freelance-web)
+- [SEO local à Lyon](https://louisdecaumont.fr/blog/seo-local-lyon)
+
+## À propos
+
+- [Qui est Louis de Caumont](https://louisdecaumont.fr/a-propos)
+- [Méthode de travail](https://louisdecaumont.fr/methode)
+- [Contact](https://louisdecaumont.fr/contact)

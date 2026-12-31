@@ -47,8 +47,8 @@ const contactLinks: readonly ContactLink[] = [
   {
     icon: LinkedinIcon,
     label: "LinkedIn",
-    value: "linkedin.com/in/epitech",
-    href: "https://linkedin.com/in/epitech",
+    value: "linkedin.com/in/louis-de-caumont",
+    href: "https://linkedin.com/in/louis-de-caumont",
   },
 ]
 

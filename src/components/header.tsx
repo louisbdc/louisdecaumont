@@ -10,6 +10,7 @@ const navLinks = [
   { href: "/methode", label: "Méthode" },
   { href: "/a-propos", label: "À propos" },
   { href: "/creation-site-internet-lyon", label: "Création de site" },
+  { href: "/modelisation-3d-maison", label: "Maquettes 3D" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ] as const
@@ -81,19 +82,19 @@ export function Header() {
           <Link href="/" onClick={() => setMenuOpen(false)} className="flex min-h-11 items-center text-lg font-semibold text-foreground">
             Louis de Caumont
           </Link>
-          <ul className="hidden gap-5 md:flex lg:gap-7">{links}</ul>
+          <ul className="hidden gap-6 lg:flex">{links}</ul>
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
             aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
-            className="-mr-2.5 flex size-11 cursor-pointer items-center justify-center text-foreground md:hidden"
+            className="-mr-2.5 flex size-11 cursor-pointer items-center justify-center text-foreground lg:hidden"
           >
             {menuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
-        <ul id="mobile-menu" hidden={!menuOpen} className="pt-2 pb-4 text-lg md:hidden">
+        <ul id="mobile-menu" hidden={!menuOpen} className="pt-2 pb-4 text-lg lg:hidden">
           {links}
         </ul>
       </nav>
@@ -107,12 +108,12 @@ export function HeaderPreview() {
     <div aria-hidden="true" className="absolute inset-x-0 top-0 bg-background">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
         <span className="flex min-h-11 items-center text-lg font-semibold text-foreground">Louis de Caumont</span>
-        <span className="hidden gap-5 text-muted-foreground md:flex lg:gap-7">
+        <span className="hidden gap-6 text-muted-foreground lg:flex">
           {navLinks.map(({ href, label }) => (
             <span key={href} className="flex min-h-11 items-center">{label}</span>
           ))}
         </span>
-        <Menu size={24} className="text-foreground md:hidden" />
+        <Menu size={24} className="text-foreground lg:hidden" />
       </div>
     </div>
   )

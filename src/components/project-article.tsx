@@ -28,7 +28,7 @@ function Mockup({
     <>
       <Image
         src={image}
-        alt=""
+        alt={`Aperçu : ${name}`}
         {...SCREENSHOT}
         sizes="(max-width: 640px) 100vw, 360px"
         className="aspect-[16/10] w-full rounded-lg object-cover object-top"
