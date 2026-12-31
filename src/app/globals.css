@@ -291,7 +291,7 @@ body {
   }
 }
 
-/* Trois relecteurs : gros plan sur un objectif, recul, puis chacun s'allume avec son texte.
+/* Trois relecteurs : gros plan sur un regard, recul, puis chacun corrige une ligne de code.
    Sans 3D, la section est une suite de textes ordinaire. */
 .lenses-stage {
   max-width: 80rem;
@@ -366,10 +366,19 @@ body {
       height: 1px;
       background: rgb(242 242 240 / 0.55);
     }
+    .lenses-stage::after {
+      content: "";
+      position: absolute;
+      inset: 55% 0 0;
+      background: linear-gradient(to top, var(--color-background) 40%, transparent);
+      opacity: var(--ending, 0);
+      pointer-events: none;
+    }
     .lenses-end {
-      left: max(1.5rem, (100vw - 80rem) / 2 + 1.5rem);
-      bottom: 12lvh;
-      max-width: 22rem;
+      z-index: 1;
+      inset-inline: 1.5rem;
+      bottom: 9lvh;
+      text-align: center;
     }
   }
 }
@@ -383,6 +392,7 @@ body {
       position: absolute;
       inset: 45% 0 0;
       background: linear-gradient(to top, var(--color-background) 45%, transparent);
+      opacity: 1;
     }
     & [data-part] { z-index: 1; }
     & .lenses-cards li,

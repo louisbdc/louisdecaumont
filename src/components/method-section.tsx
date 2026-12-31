@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react"
 import Link from "next/link"
-import type { TIMELINE as Timeline } from "@/lib/lens-scene"
+import type { TIMELINE as Timeline } from "@/lib/agent-scene"
 import { reviewers } from "@/lib/reviewers"
 import { mountScrollScene } from "@/lib/scroll-scene"
 
@@ -41,16 +41,18 @@ export function MethodSection() {
       setPart(title, t < 0.02 ? 1 : window01(t, -1, 0.1))
       title.style.scale = String(1 + Math.max(0, 0.1 - t) * 1.2)
       setPart(intro, window01(t, 0.26, 0.4))
-      setPart(end, t > 0.95 ? 1 : window01(t, timeline.allOn, 2))
+      const ending = window01(t, timeline.allOn + 0.03, 2, 0.05)
+      setPart(end, ending)
+      root.style.setProperty("--ending", String(ending))
       const wide = window.innerWidth >= 768
       cards.forEach((card, index) => {
-        const start = timeline.lenses[index]
+        const start = timeline.turns[index]
         const visible = window01(t, start, start + 0.16)
         setPart(card, visible)
         const line = lines[index]
         setPart(line, wide ? visible : 0)
         if (!wide || visible === 0) return
-        // Un trait relie l'objectif allumé à son texte.
+        // Un trait relie la ligne de code corrigée à son texte.
         const { x, y } = spots[index]
         const box = card.getBoundingClientRect()
         const onRight = box.left > x
@@ -69,8 +71,8 @@ export function MethodSection() {
       canvas,
       query: LENS_QUERY,
       load: async () => {
-        const { createLensScene, TIMELINE } = await import("@/lib/lens-scene")
-        const scene = await createLensScene(canvas)
+        const { createAgentScene, TIMELINE } = await import("@/lib/agent-scene")
+        const scene = await createAgentScene(canvas)
         const readScroll = () => {
           const { top, height } = root.getBoundingClientRect()
           return Math.min(1, Math.max(0, -top / (height - canvas.clientHeight)))
