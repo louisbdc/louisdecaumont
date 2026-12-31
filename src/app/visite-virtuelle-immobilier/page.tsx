@@ -173,6 +173,10 @@ export default function VisiteVirtuellePage() {
               <Link href="/modelisation-3d-maison" className={linkClass}>
                 comment se passe la modélisation d&apos;une maison
               </Link>
+              , ou voyez mes autres{" "}
+              <Link href="/modelisation-3d" className={linkClass}>
+                modélisations et animations 3D
+              </Link>
               .
             </p>
           </Prose>

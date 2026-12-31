@@ -31,6 +31,8 @@ export interface BlogPost {
   cover?: string
   coverAlt?: string
   coverCredit?: PhotoCredit
+  /** Slugs des articles proposés en fin de lecture. */
+  related: string[]
 }
 
 export interface BlogPostMeta {
@@ -73,6 +75,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
     cover: data.cover,
     coverAlt: data.coverAlt,
     coverCredit: data.coverCredit,
+    related: data.related ?? [],
   }
 }
 

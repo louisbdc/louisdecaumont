@@ -30,6 +30,7 @@ faq:
     answer: "Oui, c'est possible avec un hébergement performant, un thème léger, peu de plugins, et un cache bien configuré. Mais c'est un combat permanent : chaque mise à jour de plugin peut tout casser. Sur Next.js avec génération statique et déploiement Vercel, les CWV sont au vert par défaut, sans optimisation manuelle."
   - question: "Combien de temps pour faire passer un site au vert ?"
     answer: "Pour un site avec une stack moderne mais mal optimisé : 1 à 3 jours de travail technique pour un gain typique de 30 à 50 pourcents. Pour un site WordPress hérité avec problèmes structurels : 1 à 2 semaines minimum, ou bien envisager une refonte complète qui sera plus durable. Le retour sur investissement se mesure en quelques mois grâce au gain de positions Google."
+related: ["pourquoi-mon-site-est-lent", "7-erreurs-seo-2026", "next-js-vs-wordpress"]
 ---
 
 Sébastien dirige une plateforme de recrutement à Lyon. En février 2026, son trafic SEO chute de 22 pourcents en quatre semaines. Aucun changement éditorial, aucun problème technique apparent. Quand on plonge dans Google Search Console, on découvre la cause : 47 pourcents de ses pages mobiles sont passées en "Médiocre" sur les Core Web Vitals. Google a tout simplement déclassé les pages lentes au profit de concurrents plus rapides.
@@ -117,7 +118,7 @@ Sur 80 pourcents des sites, le LCP est une image (hero, bannière, photo de prod
 
 Un TTFB au-dessus de 600 ms ruine le LCP. Pour le réduire :
 
-- Hébergement performant (Vercel, OVH Performance, Cloudways)
+- [Hébergement](/blog/hebergement-vercel-vs-netlify-vs-ovh) performant (Vercel, OVH Performance, Cloudways)
 - Génération statique (Next.js `export const dynamic = "force-static"`)
 - CDN devant les pages dynamiques
 

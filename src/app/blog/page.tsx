@@ -24,7 +24,7 @@ export default function BlogPage() {
 
   return (
     <>
-      <PageHero image="blog" title="Blog : développement web, Next.js et SEO" breadcrumb={[{ label: "Blog" }]}>
+      <PageHero compact image="blog" title="Blog : développement web, Next.js et SEO" breadcrumb={[{ label: "Blog" }]}>
         <p>
           Guides pratiques sur le développement web, le SEO et la performance. Pour entrepreneurs et décideurs
           qui veulent faire les bons choix techniques.

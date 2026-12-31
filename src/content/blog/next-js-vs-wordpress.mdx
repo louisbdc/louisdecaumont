@@ -31,6 +31,7 @@ faq:
     answer: "Oui, c'est le concept de WordPress headless. WordPress sert de back-office pour gérer le contenu, et Next.js s'occupe de l'affichage côté visiteur. Vous gardez l'interface d'édition familière avec les performances de Next.js."
   - question: "Next.js est-il adapté pour un site e-commerce ?"
     answer: "Oui. Next.js s'intègre avec Shopify, Stripe, Snipcart et d'autres solutions de paiement. Les performances supérieures améliorent le taux de conversion. Des marques comme Nike et Target utilisent Next.js pour leur e-commerce."
+related: ["migrer-wordpress-vers-next-js", "pourquoi-mon-site-est-lent", "site-web-vs-application-web"]
 ---
 
 Quand Antoine, gérant d'un cabinet de conseil à Lyon, a lancé la refonte de son site en janvier 2025, son agence lui a proposé deux options : WordPress avec un thème premium à 5 000 EUR, ou un site sur mesure en Next.js à 8 000 EUR. Il a choisi WordPress. Neuf mois plus tard, il m'a contacté pour tout refaire. Son site mettait 6 secondes à charger, les plugins se battaient entre eux, et Google avait relégué ses pages au-delà de la troisième page de résultats.
@@ -42,7 +43,7 @@ Dans cet article, je compare Next.js et WordPress sur les critères qui comptent
 - **Performance** : temps de chargement et Core Web Vitals
 - **SEO** (Search Engine Optimization) : référencement technique
 - **Sécurité** : vulnérabilités et maintenance
-- **Coût total** : développement, hébergement et maintenance sur trois ans
+- **Coût total** : développement, [hébergement](/blog/hebergement-vercel-vs-netlify-vs-ovh) et maintenance sur trois ans
 - **Évolutivité** : jusqu'où chaque solution peut vous emmener
 
 Je développe en Next.js au quotidien. J'ai aussi travaillé avec WordPress. Mon objectif n'est pas de vendre une solution, mais de vous donner les éléments pour décider en connaissance de cause.
@@ -71,7 +72,7 @@ Un site WordPress typique embarque :
 - Des requêtes PHP à chaque chargement de page
 - Une base de données MySQL sollicitée en permanence
 
-Résultat : les temps de chargement grimpent entre 3 et 6 secondes sans optimisation. Vous pouvez installer un plugin de cache (WP Rocket, W3 Total Cache), mais c'est un pansement sur une architecture qui n'a pas été conçue pour la vitesse.
+Résultat : les [temps de chargement](/blog/pourquoi-mon-site-est-lent) grimpent entre 3 et 6 secondes sans optimisation. Vous pouvez installer un plugin de cache (WP Rocket, W3 Total Cache), mais c'est un pansement sur une architecture qui n'a pas été conçue pour la vitesse.
 
 ### Next.js : la performance par conception
 
@@ -107,7 +108,7 @@ WordPress n'est pas optimisé pour le SEO par défaut. Il le devient grâce à d
 Le problème : chaque plugin ajoute du code. Et certaines optimisations SEO fondamentales restent difficiles à implémenter :
 
 - Le rendu côté serveur (SSR) n'est pas natif
-- Les Core Web Vitals sont souvent en rouge à cause des plugins
+- Les [Core Web Vitals](/blog/core-web-vitals-2026) sont souvent en rouge à cause des plugins
 - La structure HTML dépend du thème, pas toujours propre
 - Les URL sont parfois mal gérées (catégories, tags, redirections)
 

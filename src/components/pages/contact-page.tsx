@@ -115,11 +115,11 @@ export function ContactPage() {
 
   return (
     <>
-      <PageHero image="contact" title="Travaillons ensemble" breadcrumb={[{ label: "Contact" }]}>
+      <PageHero compact image="contact" title={<>Travaillons <br />ensemble</>} breadcrumb={[{ label: "Contact" }]}>
         <p>Réponse sous 48 h, devis gratuit.</p>
       </PageHero>
-      <div className="px-6 py-20 sm:py-28">
-      <div className="mx-auto max-w-7xl">
+      <div className="pt-6 pb-20 sm:pt-10 sm:pb-28">
+      <div className="mx-auto max-w-7xl px-6">
         <div className="grid gap-12 lg:grid-cols-2">
           {/* Contact form */}
           <form

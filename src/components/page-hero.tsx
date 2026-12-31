@@ -22,6 +22,7 @@ export function PageHero({
   visual,
   title,
   spacious = false,
+  compact = false,
   breadcrumb,
   children,
 }: {
@@ -31,11 +32,15 @@ export function PageHero({
   readonly title: ReactNode
   /** Sur mobile, laisse la place de l'objet 3D au-dessus du titre. */
   readonly spacious?: boolean
+  /** Tête réduite : le contenu de la page est visible dès l'arrivée. */
+  readonly compact?: boolean
   readonly breadcrumb: readonly BreadcrumbItem[]
   readonly children?: ReactNode
 }) {
   return (
-    <header className="relative isolate flex min-h-[80svh] items-end overflow-hidden md:min-h-[88svh]">
+    <header
+      className={`relative isolate flex items-end overflow-hidden ${compact ? "min-h-[42svh] md:min-h-[50svh]" : "min-h-[80svh] md:min-h-[88svh]"}`}
+    >
       {visual}
       {image && (
         <Image
@@ -48,7 +53,8 @@ export function PageHero({
         />
       )}
       <div className="voile absolute inset-0 -z-10" />
-      <div className={`mx-auto w-full max-w-7xl px-6 pb-14 md:pt-32 md:pb-20 ${spacious ? "pt-[44svh]" : "pt-32"}`}>
+      {compact && <div className="absolute inset-0 -z-10 bg-linear-to-r from-background/80 via-background/65 via-45% to-transparent to-80%" />}
+      <div className={`mx-auto w-full max-w-7xl px-6 ${compact ? "pt-24 pb-10 md:pb-14" : `pb-14 md:pt-32 md:pb-20 ${spacious ? "pt-[44svh]" : "pt-32"}`}`}>
         <Breadcrumb items={breadcrumb} />
         <h1 className="titre-page max-w-4xl">{title}</h1>
         {children && <div className="mt-7 max-w-xl text-lg leading-relaxed text-foreground/85 sm:text-xl sm:leading-relaxed">{children}</div>}

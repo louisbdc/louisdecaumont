@@ -119,6 +119,10 @@ export default function ModelisationMaisonPage() {
                 <Link href="/site-internet-architecte" className={linkClass}>
                   le site de l&apos;architecte
                 </Link>
+                . Pour autre chose qu&apos;une maison, voyez{" "}
+                <Link href="/modelisation-3d" className={linkClass}>
+                  la modélisation et l&apos;animation 3D
+                </Link>
                 .
               </p>
             </div>

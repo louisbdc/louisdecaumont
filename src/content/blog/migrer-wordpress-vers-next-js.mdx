@@ -30,6 +30,7 @@ faq:
     answer: "Si vous êtes développeur, oui, en suivant la méthode ci-dessous. Mais la partie SEO (redirections, structure, audit avant/après) demande une expertise spécifique. Une mauvaise migration peut faire perdre 30 à 50 % du trafic organique pendant des mois. Pour un site qui génère du chiffre d'affaires, faire appel à un freelance spécialisé est souvent rentable."
   - question: "Quand est-ce qu'il ne faut pas migrer ?"
     answer: "Quand votre site est purement éditorial avec une équipe non technique de cinq rédacteurs ou plus, WordPress reste pertinent. Quand vous dépendez de plugins très spécifiques sans équivalent moderne. Quand votre budget est inférieur à 5 000 EUR : mieux vaut optimiser le WordPress existant. Et si votre site fonctionne bien et n'a pas de problème de performance ou de sécurité, la migration peut être prématurée."
+related: ["next-js-vs-wordpress", "refonte-site-web", "hebergement-vercel-vs-netlify-vs-ovh"]
 ---
 
 Antoine gère un cabinet de conseil en management à Lyon. Son site WordPress, créé en 2021 par une agence, génère 30 à 40 leads qualifiés par mois. Mais en mars 2026, il commence à perdre du trafic sans raison apparente. PageSpeed Insights crache 32 sur mobile. Trois plugins de sécurité se contredisent. La page d'accueil charge en 7,2 secondes. Quand il me contacte, il pose une question simple : "Est-ce que ça vaut le coup de tout refaire en Next.js, ou je continue à patcher ?"
@@ -39,7 +40,7 @@ Cette question revient souvent. Migrer un site WordPress vers Next.js n'est pas 
 Dans cet article, je détaille :
 
 - **Quand migrer** vers Next.js, et quand rester sur WordPress
-- **La méthode en six étapes** que j'utilise sur tous mes projets de refonte
+- **La méthode en six étapes** que j'utilise sur tous mes projets de [refonte](/blog/refonte-site-web)
 - **Les pièges SEO** à éviter pour ne pas perdre vos positions Google
 - **Les coûts et délais** réels selon la taille du site
 
@@ -55,9 +56,9 @@ Avant de toucher à quoi que ce soit, il faut être sûr que la migration en vau
 
 **2. La sécurité.** WordPress est la cible de 90 % des attaques sur les CMS selon Sucuri. Les vecteurs sont connus : plugins obsolètes, base de données exposée, page d'administration publique, mise à jour PHP en retard. Un site Next.js statique sur Vercel n'a aucun de ces vecteurs : pas de base de données accessible, pas de PHP, pas d'admin public.
 
-**3. Les coûts récurrents.** WordPress génère 500 à 2 500 EUR par an de maintenance (mises à jour, plugins premium, hébergement performant, monitoring sécurité). Next.js sur Vercel : 0 à 240 EUR par an. Sur trois ans, l'écart paie une partie de la migration.
+**3. Les coûts récurrents.** WordPress génère 500 à 2 500 EUR par an de maintenance (mises à jour, plugins premium, [hébergement](/blog/hebergement-vercel-vs-netlify-vs-ovh) performant, monitoring sécurité). Next.js sur Vercel : 0 à 240 EUR par an. Sur trois ans, l'écart paie une partie de la migration.
 
-**4. Le SEO technique.** Next.js intègre nativement ce que WordPress demande dix plugins pour faire : sitemap automatique, balises meta dynamiques, données structurées JSON-LD, URLs propres, hreflang, canonical, performance. Ces signaux techniques pèsent dans le classement Google, surtout depuis l'introduction des Core Web Vitals comme facteur de ranking.
+**4. Le SEO technique.** Next.js intègre nativement ce que WordPress demande dix plugins pour faire : sitemap automatique, balises meta dynamiques, données structurées JSON-LD, URLs propres, hreflang, canonical, performance. Ces signaux techniques pèsent dans le classement Google, surtout depuis l'introduction des [Core Web Vitals](/blog/core-web-vitals-2026) comme facteur de ranking.
 
 ### Les trois cas où il ne faut pas migrer
 

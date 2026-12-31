@@ -30,7 +30,7 @@ export default function ProjectsPage() {
 
   return (
     <>
-      <PageHero image="projets" title="Mes projets, année par année" breadcrumb={[{ label: "Projets" }]}>
+      <PageHero compact image="projets" title="Mes projets, année par année" breadcrumb={[{ label: "Projets" }]}>
         <p>
           Des sites pour des clients, des boutiques, des applications et des outils que j&apos;ai faits pour
           moi. Chaque page raconte pourquoi le projet existe et ce que j&apos;y ai fait.

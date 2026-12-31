@@ -59,7 +59,11 @@ export function AboutPage() {
             </p>
             <p>
               Un site doit charger vite, se trouver sur Google et dire clairement ce que vous faites. Avant de
-              proposer quoi que ce soit, je prends le temps de comprendre votre métier.
+              proposer quoi que ce soit, je prends le temps de comprendre votre métier. Je fais aussi de la{" "}
+              <Link href="/modelisation-3d" className={linkClass}>
+                modélisation 3D pour le web
+              </Link>
+              .
             </p>
             <p>
               Le plus simple pour vous faire une idée est de lire{" "}

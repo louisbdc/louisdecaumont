@@ -30,6 +30,7 @@ faq:
     answer: "Entre 1 000 et 5 000 EUR pour une optimisation ciblée (compression images, minification CSS/JS, cache, hébergement) qui fait gagner 30 à 60 % de vitesse. Au-delà, l'investissement bascule sur une refonte (4 000 à 15 000 EUR) qui apporte des gains plus durables et résout des problèmes structurels."
   - question: "Quels outils utilisez-vous pour optimiser la vitesse ?"
     answer: "PageSpeed Insights et Chrome Lighthouse pour le diagnostic. WebPageTest pour les analyses approfondies. Sur mes projets Next.js, j'utilise les outils intégrés : optimisation d'images automatique, code splitting, prefetching des liens, et déploiement Vercel Edge pour minimiser la latence géographique."
+related: ["core-web-vitals-2026", "hebergement-vercel-vs-netlify-vs-ovh", "migrer-wordpress-vers-next-js"]
 ---
 
 Marc dirige une boutique en ligne de produits artisanaux dans le Beaujolais. Site WordPress fait par une agence en 2020. Black Friday 2025 : il prépare une campagne ads à 8 000 EUR. Trois jours après le lancement, son taux de conversion est à 0,8 % au lieu des 3 % habituels. Quand il regarde les analytics, il voit un détail qui le glace : le bounce rate mobile est passé de 35 % à 72 %. Son site charge en 6,4 secondes sur mobile.
@@ -56,7 +57,7 @@ Le plus simple et le plus utilisé. Tapez `https://pagespeed.web.dev/`, entrez v
 **Comment lire le résultat :**
 - Score 90+ : excellent, pas d'action urgente
 - Score 50-89 : à améliorer, gains possibles
-- Score sous 50 : critique, refonte ou optimisation lourde nécessaire
+- Score sous 50 : critique, [refonte](/blog/refonte-site-web) ou optimisation lourde nécessaire
 
 ### Lighthouse (pour le détail technique)
 
@@ -104,7 +105,7 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 
 **Symptôme :** TTFB (Time to First Byte) supérieur à 1 seconde, latence visible dès la première requête.
 
-**Pourquoi :** un hébergement mutualisé bas de gamme partage les ressources serveur entre des centaines de sites. Aux heures de pointe, le serveur est saturé.
+**Pourquoi :** un [hébergement](/blog/hebergement-vercel-vs-netlify-vs-ovh) mutualisé bas de gamme partage les ressources serveur entre des centaines de sites. Aux heures de pointe, le serveur est saturé.
 
 **Solution :**
 - Migration vers Vercel (gratuit pour les petits sites Next.js)
@@ -199,7 +200,7 @@ Les optimisations ciblées ont des limites. Voici la matrice de décision que j'
 - Budget contraint
 - Pas de refonte design en parallèle
 
-**Investissement : 1 000 à 3 000 EUR**. Gain attendu : passer en zone verte sur Core Web Vitals dans 80 % des cas.
+**Investissement : 1 000 à 3 000 EUR**. Gain attendu : passer en zone verte sur [Core Web Vitals](/blog/core-web-vitals-2026) dans 80 % des cas.
 
 ### Cas 2 : refondre
 
