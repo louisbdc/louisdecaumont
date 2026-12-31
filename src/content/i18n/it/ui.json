@@ -190,6 +190,87 @@
       { "question": "Che cosa comprende il prezzo?", "answer": "Design, sviluppo, test, pubblicazione, SEO tecnica e formazione. La manutenzione è facoltativa." }
     ]
   },
+  "brief": {
+    "title": "Capitolato",
+    "kindLegend": "Tipo di progetto",
+    "kinds": [
+      {
+        "label": "Sito vetrina",
+        "question": "Contenuti del sito",
+        "placeholder": "Chi scrive i testi? Ha già delle foto?"
+      },
+      {
+        "label": "Negozio online",
+        "question": "Prodotti, pagamento e consegna",
+        "placeholder": "Numero di prodotti, varianti, Paesi di consegna, magazzino"
+      },
+      {
+        "label": "Restyling",
+        "question": "Sito attuale",
+        "placeholder": "Indirizzo, che cosa non va, pagine da conservare"
+      },
+      {
+        "label": "Web app",
+        "question": "Utenti e permessi",
+        "placeholder": "Chi accede e che cosa può fare ciascuno?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Impresa e attività",
+        "placeholder": "Che cosa vende, a chi, in quale città"
+      },
+      {
+        "label": "Obiettivo",
+        "placeholder": "Esempio: ricevere 10 richieste di preventivo al mese"
+      },
+      {
+        "label": "Visitatori",
+        "placeholder": "Chi visita il sito e per fare che cosa?"
+      },
+      {
+        "label": "Pagine o schermate",
+        "placeholder": "Pagina iniziale, servizi, lavori, contatti"
+      },
+      {
+        "label": "Design",
+        "placeholder": "Logo e colori esistenti, tre siti che le piacciono e perché"
+      },
+      {
+        "label": "Strumenti da collegare",
+        "placeholder": "Cassa, calendario, fatturazione, newsletter"
+      },
+      {
+        "label": "Budget",
+        "placeholder": "Una fascia, per esempio da 3.000 a 8.000 €"
+      },
+      {
+        "label": "Data di pubblicazione",
+        "placeholder": "Data desiderata e margine accettabile"
+      }
+    ],
+    "featuresLegend": "Funzioni indispensabili",
+    "features": [
+      "Modulo di contatto",
+      "Prenotazione appuntamenti",
+      "Pagamento online",
+      "Area clienti",
+      "Blog",
+      "Più lingue",
+      "Ricerca e filtri",
+      "Newsletter",
+      "Modifiche in autonomia"
+    ],
+    "missing": "Da precisare",
+    "preview": "Il suo documento",
+    "download": "Scarica per Word",
+    "copy": "Copia il testo",
+    "copied": "Testo copiato.",
+    "copyFailed": "Il browser ha rifiutato la copia. Usi il download.",
+    "downloaded": "Documento scaricato.",
+    "privacy": "Non viene inviato nulla: le risposte restano nel suo browser.",
+    "fileName": "capitolato"
+  },
   "notFound": {
     "title": "Questa pagina non esiste",
     "text": "L’indirizzo potrebbe essere cambiato.",

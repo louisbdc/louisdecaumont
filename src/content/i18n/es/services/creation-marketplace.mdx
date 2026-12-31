@@ -1,0 +1,67 @@
+---
+slug: "crear-marketplace"
+title: "Crear un marketplace a medida: por dónde empezar"
+heading: "Crear un marketplace"
+description: "Crear un marketplace a medida: pagos a vendedores, comisiones, disputas, obligaciones fiscales y primera versión. Qué decidir antes del presupuesto."
+intro: "Crear un marketplace es convencer a dos públicos y manejar dinero que no es tuyo. El código viene después de resolver esas dos cosas."
+image: "freelance"
+related: ["services/application-web-sur-mesure", "services/creation-site-e-commerce", "services/connexion-api", "services/generateur-cahier-des-charges"]
+contactTitle: "¿Quién vende y quién compra?"
+contactText: "Responde en dos frases y dime cómo piensas ganar dinero. Contesto en 48 horas."
+faq:
+  - question: "¿Cuánto cuesta crear un marketplace?"
+    answer: "Una aplicación web a medida cuesta entre 10.000 € y 40.000 €. Dónde quedes en ese rango depende de los pagos, del número de perfiles y de lo que incluya la primera versión. El presupuesto es gratis y su precio es cerrado."
+  - question: "¿Cuánto se tarda?"
+    answer: "De 3 a 6 meses una aplicación web completa. Una primera versión reducida a un solo recorrido de compra puede salir antes."
+  - question: "¿Se puede empezar con Shopify?"
+    answer: "Para probar una oferta con pocos vendedores, a veces basta una tienda normal: compras y revendes, o les pagas a mano. El desarrollo a medida compensa cuando los vendedores tienen que gestionar ellos mismos sus ofertas y sus cobros."
+  - question: "¿Quién paga a los vendedores?"
+    answer: "Un proveedor de pagos autorizado, que cobra al comprador, retiene tu comisión y entrega el resto al vendedor. El dinero no pasa por tu cuenta."
+---
+
+## El dinero de los vendedores
+
+En la UE, cobrar por cuenta de otros es una actividad regulada. Guardar el dinero en tu cuenta y repartirlo después exige una autorización específica.
+
+Lo habitual es apoyarse en un proveedor autorizado que ofrezca pagos repartidos, como [Stripe Connect](https://stripe.com/es/connect). Verifica la identidad de los vendedores y les ingresa su parte. Pide a un abogado que valide el sistema antes de abrir.
+
+## Lo que además exige la normativa en la UE
+
+- Recoger datos de tus vendedores y declararlos cada año a Hacienda (directiva DAC7), salvo excepciones.
+- Decir al comprador si compra a un profesional o a un particular: sus derechos no son los mismos.
+- Explicar cómo se ordenan las ofertas.
+
+Todo esto se prevé en la base de datos desde el principio. Añadirlo más tarde obliga a volver a pedir papeles a cada vendedor.
+
+## La primera versión
+
+<Columns>
+<Column title="Se queda">
+- Una sola categoría, en una sola zona.
+- El alta del vendedor y su primera oferta.
+- La búsqueda, el pago y el ingreso al vendedor.
+- Una forma de avisarte de un problema.
+</Column>
+<Column title="Para más adelante">
+- La app móvil.
+- Las opiniones, mientras no haya ventas.
+- Las suscripciones y las opciones para destacar.
+- La mensajería, si basta con el correo.
+</Column>
+</Columns>
+
+## Las preguntas que cambian el presupuesto
+
+1. ¿Se vende un objeto, un servicio o una hora reservada?
+2. ¿Quién devuelve el dinero si el comprador reclama?
+3. ¿El vendedor tiene stock en otro sitio, que haya que [sincronizar mediante una API](/services/connexion-api)?
+4. ¿Tu comisión es fija, un porcentaje o la paga el comprador?
+5. ¿Quién trae a los veinte primeros vendedores?
+
+La última no es técnica, y a menudo es la que decide lo que viene después.
+
+## Plataformas con varios perfiles
+
+Estos dos proyectos no son marketplaces, pero comparten sus piezas. Stips cobra donativos para varias parroquias, con un espacio e informes para cada una. Le Carnet en Ligne gestiona cuentas verificadas, anuncios y mensajería.
+
+<Projects names="stips, le-carnet-en-ligne" />

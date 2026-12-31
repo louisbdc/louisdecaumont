@@ -262,6 +262,87 @@
       }
     ]
   },
+  "brief": {
+    "title": "Lastenheft",
+    "kindLegend": "Art des Projekts",
+    "kinds": [
+      {
+        "label": "Unternehmenswebsite",
+        "question": "Inhalte der Website",
+        "placeholder": "Wer schreibt die Texte? Haben Sie Fotos?"
+      },
+      {
+        "label": "Onlineshop",
+        "question": "Produkte, Zahlung und Versand",
+        "placeholder": "Zahl der Produkte, Varianten, Lieferländer, Lagerverwaltung"
+      },
+      {
+        "label": "Relaunch",
+        "question": "Aktuelle Website",
+        "placeholder": "Adresse, was stört, Seiten, die unbedingt bleiben"
+      },
+      {
+        "label": "Webanwendung",
+        "question": "Nutzer und Rechte",
+        "placeholder": "Wer meldet sich an, und wer darf was?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Unternehmen und Tätigkeit",
+        "placeholder": "Was Sie verkaufen, an wen, in welcher Stadt"
+      },
+      {
+        "label": "Ziel",
+        "placeholder": "Beispiel: 10 Angebotsanfragen pro Monat erhalten"
+      },
+      {
+        "label": "Zielgruppe",
+        "placeholder": "Wer besucht die Seite, und um was zu tun?"
+      },
+      {
+        "label": "Seiten oder Ansichten",
+        "placeholder": "Startseite, Leistungen, Referenzen, Kontakt"
+      },
+      {
+        "label": "Design",
+        "placeholder": "Vorhandenes Logo und Farben, drei Websites, die Ihnen gefallen, und warum"
+      },
+      {
+        "label": "Anzubindende Programme",
+        "placeholder": "Kassensoftware, Kalender, Rechnungen, Newsletter"
+      },
+      {
+        "label": "Budget",
+        "placeholder": "Eine Spanne, zum Beispiel 3.000 bis 8.000 €"
+      },
+      {
+        "label": "Starttermin",
+        "placeholder": "Wunschdatum und Spielraum"
+      }
+    ],
+    "featuresLegend": "Unverzichtbare Funktionen",
+    "features": [
+      "Kontaktformular",
+      "Terminbuchung",
+      "Online-Zahlung",
+      "Kundenbereich",
+      "Blog",
+      "Mehrere Sprachen",
+      "Suche und Filter",
+      "Newsletter",
+      "Selbst bearbeiten"
+    ],
+    "missing": "Noch offen",
+    "preview": "Ihr Dokument",
+    "download": "Für Word herunterladen",
+    "copy": "Text kopieren",
+    "copied": "Text kopiert.",
+    "copyFailed": "Der Browser hat das Kopieren abgelehnt. Bitte laden Sie das Dokument herunter.",
+    "downloaded": "Dokument heruntergeladen.",
+    "privacy": "Nichts wird gesendet: Ihre Antworten bleiben in Ihrem Browser.",
+    "fileName": "lastenheft"
+  },
   "notFound": {
     "title": "Diese Seite gibt es nicht",
     "text": "Vielleicht hat sich die Adresse geändert.",

@@ -1,0 +1,69 @@
+---
+slug: "marketplace-development"
+title: "Marketplace development: where to start"
+heading: "Marketplace development"
+description: "Marketplace development: paying sellers, commission, disputes, tax reporting and the first version. What to decide before you ask a developer for a quote."
+intro: "Marketplace development means winning over two audiences and handling money that is not yours. The code comes after those two subjects."
+image: "freelance"
+related: ["services/application-web-sur-mesure", "services/creation-site-e-commerce", "services/connexion-api", "services/generateur-cahier-des-charges"]
+contactTitle: "Who sells, and who buys?"
+contactText: "Answer that in two sentences, and tell me how you plan to make money. I reply within 48 hours."
+faq:
+  - question: "How much does it cost to build a marketplace?"
+    answer: "A custom web application costs between €10,000 and €40,000. Where you fall in that range depends on payments, the number of user roles and what the first version contains. The quote is free and its price is fixed."
+  - question: "How long does it take?"
+    answer: "3 to 6 months for a complete web application. A first version cut down to a single buying journey can be released sooner."
+  - question: "Can we start with Shopify?"
+    answer: "To test an offer with a few sellers, an ordinary shop is sometimes enough: you buy and resell, or you pay sellers by hand. Custom work becomes useful when sellers need to manage their own listings and payments."
+  - question: "Who pays the sellers?"
+    answer: "An authorised payment provider, which takes the buyer’s money, keeps your commission and pays the rest to the seller. The money does not go through your account."
+---
+
+## The sellers’ money
+
+In the EU, collecting money on behalf of others is a regulated activity. Holding it in your account and then passing it on requires a specific status. The UK has its own rules.
+
+The usual route is to rely on an authorised provider that offers split payments, such as [Stripe Connect](https://stripe.com/connect). It checks the sellers’ identity and pays them their share. Have a lawyer approve the setup before you open.
+
+## What the law also asks of you
+
+In the EU:
+
+- Collect information about your sellers and report them to the tax authorities (DAC7 directive), with some exceptions.
+- Tell buyers whether they are buying from a business or a private individual, because their rights differ.
+- Explain how listings are ranked.
+
+The UK has its own rules. Plan these points into the database from the start. Adding them later means asking every seller for paperwork again.
+
+## The first version
+
+<Columns>
+<Column title="Keep">
+- A single category, in a single area.
+- Seller sign-up and a first listing.
+- Search, payment and payout.
+- A way to report a problem to you.
+</Column>
+<Column title="Leave for later">
+- The mobile app.
+- Reviews, while there are no sales.
+- Subscriptions and paid promotion of listings.
+- Built-in messaging, if email will do.
+</Column>
+</Columns>
+
+## Questions that change the quote
+
+1. Are people selling an item, a service or a time slot?
+2. Who refunds when a buyer complains?
+3. Does the seller keep stock elsewhere that needs [syncing through an API](/services/connexion-api)?
+4. Is your commission a flat fee, a percentage or paid by the buyer?
+5. Who will bring the first twenty sellers?
+
+The last one is not technical, and it often decides what happens next.
+
+## Platforms with several user roles
+
+These two projects are not marketplaces, but they share the building blocks. Stips takes donations for several parishes, each with its own area and reports. Le Carnet en Ligne manages verified accounts, announcements and messaging.
+
+<Projects names="stips, le-carnet-en-ligne" />

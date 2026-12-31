@@ -190,6 +190,87 @@
       { "question": "Wat zit er in de prijs?", "answer": "Ontwerp, ontwikkeling, tests, livegang, technische SEO en uitleg. Onderhoud is niet verplicht." }
     ]
   },
+  "brief": {
+    "title": "Programma van eisen",
+    "kindLegend": "Soort project",
+    "kinds": [
+      {
+        "label": "Bedrijfswebsite",
+        "question": "Inhoud van de site",
+        "placeholder": "Wie schrijft de teksten? Heb je foto’s?"
+      },
+      {
+        "label": "Webshop",
+        "question": "Producten, betalen en verzenden",
+        "placeholder": "Aantal producten, varianten, landen, voorraadbeheer"
+      },
+      {
+        "label": "Vernieuwing",
+        "question": "Huidige site",
+        "placeholder": "Adres, wat niet werkt, pagina’s die moeten blijven"
+      },
+      {
+        "label": "Webapplicatie",
+        "question": "Gebruikers en rechten",
+        "placeholder": "Wie logt in, en wat mag ieder doen?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Bedrijf en activiteit",
+        "placeholder": "Wat je verkoopt, aan wie, in welke plaats"
+      },
+      {
+        "label": "Doel",
+        "placeholder": "Bijvoorbeeld: 10 offerteaanvragen per maand"
+      },
+      {
+        "label": "Doelgroep",
+        "placeholder": "Wie komt op de site, en om wat te doen?"
+      },
+      {
+        "label": "Pagina’s of schermen",
+        "placeholder": "Home, diensten, projecten, contact"
+      },
+      {
+        "label": "Ontwerp",
+        "placeholder": "Bestaand logo en kleuren, drie sites die je mooi vindt en waarom"
+      },
+      {
+        "label": "Te koppelen programma’s",
+        "placeholder": "Kassa, agenda, facturatie, nieuwsbrief"
+      },
+      {
+        "label": "Budget",
+        "placeholder": "Een bandbreedte, bijvoorbeeld € 3.000 tot € 8.000"
+      },
+      {
+        "label": "Datum livegang",
+        "placeholder": "Gewenste datum en speling"
+      }
+    ],
+    "featuresLegend": "Onmisbare functies",
+    "features": [
+      "Contactformulier",
+      "Afspraken boeken",
+      "Online betalen",
+      "Klantomgeving",
+      "Blog",
+      "Meerdere talen",
+      "Zoeken en filteren",
+      "Nieuwsbrief",
+      "Zelf aanpassen"
+    ],
+    "missing": "Nog in te vullen",
+    "preview": "Je document",
+    "download": "Downloaden voor Word",
+    "copy": "Tekst kopiëren",
+    "copied": "Tekst gekopieerd.",
+    "copyFailed": "De browser weigert te kopiëren. Gebruik de download.",
+    "downloaded": "Document gedownload.",
+    "privacy": "Er wordt niets verstuurd: je antwoorden blijven in je browser.",
+    "fileName": "programma-van-eisen"
+  },
   "notFound": {
     "title": "Deze pagina bestaat niet",
     "text": "Misschien is het adres veranderd.",

@@ -1,0 +1,66 @@
+---
+title: "Création de marketplace sur mesure : par où commencer"
+heading: "Création de marketplace"
+description: "Création de marketplace sur mesure : paiement des vendeurs, commissions, litiges, obligations fiscales et première version. Quoi décider avant le devis."
+intro: "Une marketplace, c'est deux publics à convaincre et de l'argent qui ne vous appartient pas. Le code vient après ces deux sujets."
+image: "freelance"
+related: ["services/application-web-sur-mesure", "services/creation-site-e-commerce", "services/connexion-api", "services/generateur-cahier-des-charges"]
+contactTitle: "Qui vend, qui achète ?"
+contactText: "Répondez à cette question en deux phrases, et dites-moi comment vous comptez vous rémunérer. Je réponds sous 48 heures."
+faq:
+  - question: "Combien coûte la création d'une marketplace ?"
+    answer: "Une application web sur mesure coûte entre 10 000 et 40 000 €. Votre place dans cette fourchette dépend du paiement, du nombre de rôles et de ce que contient la première version. Le devis est gratuit et son prix est fixe."
+  - question: "Combien de temps faut-il ?"
+    answer: "3 à 6 mois pour une application web complète. Une première version réduite à un seul parcours d'achat peut sortir plus tôt."
+  - question: "Peut-on commencer avec Shopify ?"
+    answer: "Pour tester une offre avec quelques vendeurs, une boutique classique suffit parfois : vous achetez et revendez, ou vous reversez à la main. Le sur mesure devient utile quand les vendeurs doivent gérer eux-mêmes leurs offres et leurs paiements."
+  - question: "Qui paie les vendeurs ?"
+    answer: "Un prestataire de paiement agréé, qui encaisse l'acheteur, retient votre commission et verse le reste au vendeur. L'argent ne passe pas par votre compte."
+---
+
+## L'argent des vendeurs
+
+Encaisser pour le compte d'autrui est une activité réglementée. Garder l'argent sur votre compte puis le reverser demande un statut particulier.
+
+La voie habituelle est de s'appuyer sur un prestataire agréé qui propose le paiement partagé, comme [Stripe Connect](https://stripe.com/fr/connect). Il vérifie l'identité des vendeurs et leur verse leur part. Faites valider le montage par un avocat avant l'ouverture.
+
+## Ce que la loi vous demande aussi
+
+- Collecter des informations sur vos vendeurs et les [déclarer chaque année à l'administration fiscale](https://www.impots.gouv.fr/transfert-dinformations-en-application-des-dispositifs-dpi-dac7-plateformes-deconomie-collaborative), sauf exceptions.
+- Dire à l'acheteur s'il achète à un professionnel ou à un particulier : ses droits ne sont pas les mêmes.
+- Expliquer comment les offres sont classées.
+
+Ces points se prévoient dans la base de données dès le départ. Les ajouter plus tard oblige à redemander des papiers à chaque vendeur.
+
+## La première version
+
+<Columns>
+<Column title="À garder">
+- Une seule catégorie, dans une seule zone.
+- L'inscription du vendeur et sa première offre.
+- La recherche, le paiement, le reversement.
+- Un moyen de vous signaler un problème.
+</Column>
+<Column title="À remettre à plus tard">
+- L'application mobile.
+- Les avis, tant qu'il n'y a pas de ventes.
+- Les abonnements et les options de mise en avant.
+- La messagerie, si un e-mail suffit.
+</Column>
+</Columns>
+
+## Les questions qui changent le devis
+
+1. Vend-on un objet, un service ou un créneau ?
+2. Qui rembourse quand l'acheteur se plaint ?
+3. Le vendeur a-t-il un stock ailleurs, à [synchroniser par une API](/services/connexion-api) ?
+4. Votre commission est-elle fixe, en pourcentage ou payée par l'acheteur ?
+5. Qui apporte les vingt premiers vendeurs ?
+
+La dernière n'est pas technique, et c'est souvent elle qui décide de la suite.
+
+## Des plateformes à plusieurs rôles
+
+Ces deux projets ne sont pas des marketplaces, mais ils en partagent les briques. Stips encaisse des dons pour plusieurs paroisses, avec un espace et des rapports pour chacune. Le Carnet en Ligne gère des comptes vérifiés, des annonces et une messagerie.
+
+<Projects names="stips, le-carnet-en-ligne" />

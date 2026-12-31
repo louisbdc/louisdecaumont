@@ -190,6 +190,87 @@
       { "question": "¿Qué incluye el precio?", "answer": "Diseño, desarrollo, pruebas, publicación, SEO técnico y formación. El mantenimiento es opcional." }
     ]
   },
+  "brief": {
+    "title": "Briefing web",
+    "kindLegend": "Tipo de proyecto",
+    "kinds": [
+      {
+        "label": "Web corporativa",
+        "question": "Contenido de la web",
+        "placeholder": "¿Quién escribe los textos? ¿Tienes fotos?"
+      },
+      {
+        "label": "Tienda online",
+        "question": "Productos, pago y envío",
+        "placeholder": "Número de productos, variantes, países de envío, gestión del stock"
+      },
+      {
+        "label": "Rediseño",
+        "question": "Web actual",
+        "placeholder": "Dirección, qué falla, páginas que hay que conservar"
+      },
+      {
+        "label": "Aplicación web",
+        "question": "Usuarios y permisos",
+        "placeholder": "¿Quién inicia sesión y qué puede hacer cada uno?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Empresa y actividad",
+        "placeholder": "Qué vendes, a quién y en qué ciudad"
+      },
+      {
+        "label": "Objetivo",
+        "placeholder": "Ejemplo: recibir 10 solicitudes de presupuesto al mes"
+      },
+      {
+        "label": "Visitantes",
+        "placeholder": "¿Quién entra en la web y para hacer qué?"
+      },
+      {
+        "label": "Páginas o pantallas",
+        "placeholder": "Inicio, servicios, trabajos, contacto"
+      },
+      {
+        "label": "Diseño",
+        "placeholder": "Logo y colores actuales, tres webs que te gustan y por qué"
+      },
+      {
+        "label": "Herramientas que conectar",
+        "placeholder": "TPV, agenda, facturación, newsletter"
+      },
+      {
+        "label": "Presupuesto",
+        "placeholder": "Un rango, por ejemplo de 3.000 a 8.000 €"
+      },
+      {
+        "label": "Fecha de publicación",
+        "placeholder": "Fecha deseada y margen aceptable"
+      }
+    ],
+    "featuresLegend": "Funciones imprescindibles",
+    "features": [
+      "Formulario de contacto",
+      "Reserva de citas",
+      "Pago online",
+      "Zona de clientes",
+      "Blog",
+      "Varios idiomas",
+      "Búsqueda y filtros",
+      "Newsletter",
+      "Poder editarla yo"
+    ],
+    "missing": "Por concretar",
+    "preview": "Tu documento",
+    "download": "Descargar para Word",
+    "copy": "Copiar el texto",
+    "copied": "Texto copiado.",
+    "copyFailed": "El navegador no ha permitido copiar. Usa la descarga.",
+    "downloaded": "Documento descargado.",
+    "privacy": "No se envía nada: tus respuestas se quedan en tu navegador.",
+    "fileName": "briefing-web"
+  },
   "notFound": {
     "title": "Esta página no existe",
     "text": "Puede que la dirección haya cambiado.",

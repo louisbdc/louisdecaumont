@@ -190,6 +190,87 @@
       { "question": "What does the price include?", "answer": "Design, development, testing, launch, technical SEO and training. Maintenance is optional." }
     ]
   },
+  "brief": {
+    "title": "Website brief",
+    "kindLegend": "Type of project",
+    "kinds": [
+      {
+        "label": "Business website",
+        "question": "Site content",
+        "placeholder": "Who writes the text? Do you have photos?"
+      },
+      {
+        "label": "Online shop",
+        "question": "Products, payment and delivery",
+        "placeholder": "Number of products, variants, countries you ship to, stock control"
+      },
+      {
+        "label": "Redesign",
+        "question": "Current website",
+        "placeholder": "Address, what is not working, pages you must keep"
+      },
+      {
+        "label": "Web application",
+        "question": "Users and access rights",
+        "placeholder": "Who signs in, and what can each of them do?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Business and activity",
+        "placeholder": "What you sell, to whom, in which town"
+      },
+      {
+        "label": "Objective",
+        "placeholder": "Example: receive 10 quote requests a month"
+      },
+      {
+        "label": "Target visitors",
+        "placeholder": "Who visits the site, and to do what?"
+      },
+      {
+        "label": "Pages or screens",
+        "placeholder": "Home, services, work, contact"
+      },
+      {
+        "label": "Design",
+        "placeholder": "Existing logo and colours, three sites you like and why"
+      },
+      {
+        "label": "Tools to connect",
+        "placeholder": "Till software, calendar, invoicing, newsletter"
+      },
+      {
+        "label": "Budget",
+        "placeholder": "A range, for example €3,000 to €8,000"
+      },
+      {
+        "label": "Launch date",
+        "placeholder": "Preferred date and acceptable leeway"
+      }
+    ],
+    "featuresLegend": "Essential features",
+    "features": [
+      "Contact form",
+      "Appointment booking",
+      "Online payment",
+      "Customer area",
+      "Blog",
+      "Several languages",
+      "Search and filters",
+      "Newsletter",
+      "I can edit it myself"
+    ],
+    "missing": "To be confirmed",
+    "preview": "Your document",
+    "download": "Download for Word",
+    "copy": "Copy the text",
+    "copied": "Text copied.",
+    "copyFailed": "Your browser blocked the copy. Use the download instead.",
+    "downloaded": "Document downloaded.",
+    "privacy": "Nothing is sent: your answers stay in your browser.",
+    "fileName": "website-brief"
+  },
   "notFound": {
     "title": "This page does not exist",
     "text": "The address may have changed.",

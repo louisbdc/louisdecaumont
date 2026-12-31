@@ -3,6 +3,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { MDXRemote } from "next-mdx-remote/rsc"
 import remarkGfm from "remark-gfm"
+import { BriefBuilder } from "@/components/brief-builder"
 import { ImageCompare } from "@/components/image-compare"
 import { ImagePicker } from "@/components/image-picker"
 import { articleComponents } from "@/components/mdx-components"
@@ -80,7 +81,7 @@ function PriceList({ locale, offers }: { readonly locale: Locale; readonly offer
 
 /** Balises utilisables dans les fichiers MDX des pages de service. */
 function contentComponents(locale: Locale, offers: readonly Offer[]) {
-  const { floors, objects, service } = getUi(locale)
+  const { brief, floors, objects, service } = getUi(locale)
   return {
     ...articleComponents(locale),
     h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
@@ -105,6 +106,7 @@ function contentComponents(locale: Locale, offers: readonly Offer[]) {
         {children}
       </div>
     ),
+    BriefBuilder: () => <BriefBuilder text={brief} />,
     Prices: () => <PriceList locale={locale} offers={offers} />,
     Projects: ({ names }: { readonly names: string }) => {
       const wanted = names.split(",").map((name) => name.trim())

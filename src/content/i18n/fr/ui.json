@@ -190,6 +190,87 @@
       { "question": "Que comprend le tarif ?", "answer": "Conception, développement, tests, mise en ligne, SEO technique et formation. Maintenance en option." }
     ]
   },
+  "brief": {
+    "title": "Cahier des charges",
+    "kindLegend": "Type de projet",
+    "kinds": [
+      {
+        "label": "Site vitrine",
+        "question": "Contenu du site",
+        "placeholder": "Qui écrit les textes ? Avez-vous des photos ?"
+      },
+      {
+        "label": "Boutique en ligne",
+        "question": "Produits, paiement et livraison",
+        "placeholder": "Nombre de produits, variantes, pays livrés, gestion du stock"
+      },
+      {
+        "label": "Refonte",
+        "question": "Site actuel",
+        "placeholder": "Adresse, ce qui bloque, pages à garder absolument"
+      },
+      {
+        "label": "Application web",
+        "question": "Utilisateurs et droits",
+        "placeholder": "Qui se connecte, et que peut faire chacun ?"
+      }
+    ],
+    "fields": [
+      {
+        "label": "Entreprise et activité",
+        "placeholder": "Ce que vous vendez, à qui, dans quelle ville"
+      },
+      {
+        "label": "Objectif",
+        "placeholder": "Exemple : recevoir 10 demandes de devis par mois"
+      },
+      {
+        "label": "Visiteurs visés",
+        "placeholder": "Qui vient sur le site, et pour faire quoi ?"
+      },
+      {
+        "label": "Pages ou écrans",
+        "placeholder": "Accueil, services, réalisations, contact"
+      },
+      {
+        "label": "Design",
+        "placeholder": "Logo et couleurs existants, trois sites que vous aimez et pourquoi"
+      },
+      {
+        "label": "Outils à relier",
+        "placeholder": "Logiciel de caisse, agenda, facturation, newsletter"
+      },
+      {
+        "label": "Budget",
+        "placeholder": "Une fourchette, par exemple de 3 000 à 8 000 €"
+      },
+      {
+        "label": "Date de mise en ligne",
+        "placeholder": "Date souhaitée et marge acceptable"
+      }
+    ],
+    "featuresLegend": "Fonctions indispensables",
+    "features": [
+      "Formulaire de contact",
+      "Prise de rendez-vous",
+      "Paiement en ligne",
+      "Espace client",
+      "Blog",
+      "Plusieurs langues",
+      "Recherche et filtres",
+      "Newsletter",
+      "Modification par mes soins"
+    ],
+    "missing": "À préciser",
+    "preview": "Votre document",
+    "download": "Télécharger pour Word",
+    "copy": "Copier le texte",
+    "copied": "Texte copié.",
+    "copyFailed": "Copie refusée par le navigateur. Utilisez le téléchargement.",
+    "downloaded": "Document téléchargé.",
+    "privacy": "Rien n'est envoyé : vos réponses restent dans votre navigateur.",
+    "fileName": "cahier-des-charges"
+  },
   "notFound": {
     "title": "Cette page n'existe pas",
     "text": "L'adresse a peut-être changé.",

@@ -1,0 +1,67 @@
+---
+slug: "marktplatz-erstellen-lassen"
+title: "Marktplatz erstellen lassen: womit anfangen?"
+heading: "Marktplatz erstellen lassen"
+description: "Marktplatz erstellen lassen: Zahlung an Verkäufer, Provisionen, Streitfälle, Meldepflichten und erste Version. Was vor dem Angebot zu entscheiden ist."
+intro: "Wer einen Marktplatz erstellen lassen will, muss zwei Seiten überzeugen und verwaltet Geld, das ihm nicht gehört. Der Code kommt nach diesen beiden Themen."
+image: "freelance"
+related: ["services/application-web-sur-mesure", "services/creation-site-e-commerce", "services/connexion-api", "services/generateur-cahier-des-charges"]
+contactTitle: "Wer verkauft, wer kauft?"
+contactText: "Beantworten Sie das in zwei Sätzen und sagen Sie mir, womit Sie verdienen wollen. Ich antworte innerhalb von 48 Stunden."
+faq:
+  - question: "Was kostet es, einen Marktplatz erstellen zu lassen?"
+    answer: "Eine individuelle Webanwendung kostet zwischen 10.000 € und 40.000 €. Wo Sie in dieser Spanne liegen, hängt von der Zahlung, der Zahl der Rollen und dem Umfang der ersten Version ab. Das Angebot ist kostenlos und der Preis darin ist fest."
+  - question: "Wie lange dauert es?"
+    answer: "3 bis 6 Monate für eine vollständige Webanwendung. Eine erste Version mit nur einem Kaufablauf kann früher starten."
+  - question: "Kann man mit Shopify anfangen?"
+    answer: "Um ein Angebot mit wenigen Verkäufern zu testen, reicht manchmal ein gewöhnlicher Shop: Sie kaufen ein und verkaufen weiter, oder Sie zahlen von Hand aus. Die Einzelanfertigung lohnt sich, wenn die Verkäufer ihre Angebote und Zahlungen selbst verwalten müssen."
+  - question: "Wer bezahlt die Verkäufer?"
+    answer: "Ein zugelassener Zahlungsdienstleister. Er zieht das Geld beim Käufer ein, behält Ihre Provision und zahlt den Rest an den Verkäufer aus. Das Geld läuft nicht über Ihr Konto."
+---
+
+## Das Geld der Verkäufer
+
+Zahlungen für andere entgegenzunehmen ist in der EU eine regulierte Tätigkeit. Wer das Geld auf dem eigenen Konto sammelt und dann weiterleitet, braucht dafür eine besondere Erlaubnis.
+
+Üblich ist, mit einem zugelassenen Anbieter zu arbeiten, der geteilte Zahlungen ermöglicht, etwa [Stripe Connect](https://stripe.com/de/connect). Er prüft die Identität der Verkäufer und zahlt ihnen ihren Anteil aus. Lassen Sie den Aufbau vor dem Start anwaltlich prüfen.
+
+## Was das Gesetz außerdem verlangt
+
+- Angaben zu Ihren Verkäufern erfassen und jährlich an die Steuerbehörde melden. In der EU regelt das die Richtlinie DAC7, mit Ausnahmen.
+- Dem Käufer sagen, ob er bei einem Unternehmen oder bei einer Privatperson kauft: Seine Rechte sind nicht dieselben.
+- Erklären, wie die Angebote sortiert werden.
+
+Diese Punkte gehören von Anfang an in die Datenbank. Wer sie später ergänzt, muss bei jedem Verkäufer erneut Unterlagen anfordern.
+
+## Die erste Version
+
+<Columns>
+<Column title="Behalten">
+- Eine einzige Kategorie in einem einzigen Gebiet.
+- Die Anmeldung des Verkäufers und sein erstes Angebot.
+- Suche, Zahlung, Auszahlung.
+- Eine Möglichkeit, Ihnen ein Problem zu melden.
+</Column>
+<Column title="Auf später verschieben">
+- Die mobile App.
+- Bewertungen, solange es keine Verkäufe gibt.
+- Abonnements und bezahlte Hervorhebungen.
+- Das Nachrichtensystem, wenn eine E-Mail reicht.
+</Column>
+</Columns>
+
+## Fragen, die das Angebot verändern
+
+1. Wird eine Ware, eine Dienstleistung oder ein Termin verkauft?
+2. Wer erstattet das Geld, wenn der Käufer reklamiert?
+3. Führt der Verkäufer seinen Bestand woanders, sodass man ihn [über eine API-Schnittstelle abgleichen](/services/connexion-api) muss?
+4. Ist Ihre Provision ein fester Betrag, ein Prozentsatz, oder zahlt sie der Käufer?
+5. Wer bringt die ersten zwanzig Verkäufer?
+
+Die letzte Frage ist keine technische, und oft entscheidet gerade sie, wie es weitergeht.
+
+## Plattformen mit mehreren Rollen
+
+Diese beiden Projekte sind keine Marktplätze, nutzen aber dieselben Bausteine. Stips nimmt Spenden für mehrere Pfarreien an, mit eigenem Bereich und eigenen Berichten für jede. Le Carnet en Ligne verwaltet geprüfte Konten, Anzeigen und Nachrichten.
+
+<Projects names="stips, le-carnet-en-ligne" />
