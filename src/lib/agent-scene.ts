@@ -1,6 +1,6 @@
 import * as THREE from "three"
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js"
-import { createAgent, createRigMaterials, type Agent, type Pose } from "@/lib/agent-rig"
+import { castShadows, createAgent, createRigMaterials, type Agent, type Pose } from "@/lib/agent-rig"
 import { createCodeSlab } from "@/lib/code-slab"
 import { createStudio, disposeMeshes } from "@/lib/device-scene"
 
@@ -27,7 +27,9 @@ function follow(points: readonly THREE.Vector3[], progress: number) {
 /** Trois relecteurs autour d'une plaque de code : réveil, un tour chacun, puis ils attendent votre décision. */
 export async function createAgentScene(canvas: HTMLCanvasElement) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" })
+  renderer.debug.checkShaderErrors = false // la vérification bloque la page
   renderer.toneMapping = THREE.ACESFilmicToneMapping
+  renderer.shadowMap.enabled = true
   renderer.setClearColor(0x050505)
 
   const scene = new THREE.Scene()
@@ -56,11 +58,12 @@ export async function createAgentScene(canvas: HTMLCanvasElement) {
     createAgent("pair", vec(3.05, 0, -0.55), 2.15, materials),
   ]
   for (const agent of agents) scene.add(agent.root)
+  castShadows(scene, key, 6)
+  slab.body.receiveShadow = false // le code reste lisible
 
   const row = (index: number) => slab.rowHeight(index)
   const [first, second, third] = slab.defectRows
-  // Un peu au-dessus de la ligne : la tache de lumière, en biais, s'étire vers le bas.
-  const targets = [slab.at(0.3, row(first - 0.8)), slab.at(0.36, row(second - 0.8)), slab.at(0.3, row(third - 1.2))]
+  const targets = [slab.at(0.3, row(first)), slab.at(0.36, row(second)), slab.at(0.3, row(third))]
   const asleep: readonly Pose[] = [
     { head: vec(-3.3, 1.5, 0.75), look: vec(-3.2, -0.4, 1.8) },
     { head: vec(0, 3.75, 0.7), look: vec(0, 3.75, 6) },
@@ -77,17 +80,17 @@ export async function createAgentScene(canvas: HTMLCanvasElement) {
   const work: readonly ((p: number) => Pose)[] = [
     // Le critique lit ligne à ligne et s'arrête sur le défaut.
     (p) => ({
-      head: vec(-2.75, 3, 1.75).lerp(vec(-2.35, 2.75, 1.9), smooth(0, 0.5, p)),
+      head: vec(-2.6, 3, 2.4).lerp(vec(-2.2, 2.7, 2.6), smooth(0, 0.5, p)),
       look: follow([slab.at(0.2, row(0)), slab.at(0.6, row(0)), slab.at(0.2, row(1)), slab.at(0.6, row(1)), targets[0]], p / 0.5),
     }),
     // Le casseur frappe trois fois au même endroit.
     (p) => {
       const push = knock(p)
-      return { head: vec(0.35, 3.72 - push * 0.3, 1.75 - push * 0.32), look: targets[1] }
+      return { head: vec(1, 3.85 - push * 0.3, 2.1 - push * 0.35), look: targets[1] }
     },
     // Le testeur suit le parcours, du début à la fin.
     (p) => ({
-      head: vec(2.85, 3, 1.75).lerp(vec(2.35, 2.2, 1.95), smooth(0.1, 0.55, p)),
+      head: vec(2.7, 3, 2.3).lerp(vec(2.1, 2.1, 2.6), smooth(0.1, 0.55, p)),
       look: follow([slab.at(0.45, row(0)), slab.at(0.4, row(5)), slab.at(0.45, row(9)), targets[2]], p / 0.55),
     }),
   ]
@@ -174,5 +177,6 @@ export async function createAgentScene(canvas: HTMLCanvasElement) {
     renderer.dispose()
   }
 
+  await renderer.compileAsync(scene, camera) // hors du fil principal, avant la première image
   return { resize, render, dispose }
 }

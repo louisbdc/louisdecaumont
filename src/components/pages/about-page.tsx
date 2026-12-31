@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import { buttonClass } from "@/components/page-hero"
 import { Breadcrumb } from "@/components/breadcrumb"
 
 const timeline = [
@@ -122,7 +123,7 @@ export function AboutPage() {
         </p>
         <Link
           href="/contact"
-          className="mt-6 inline-flex min-h-12 items-center rounded-lg bg-primary px-6 font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+          className={`mt-8 ${buttonClass}`}
         >
           Me décrire votre projet
         </Link>

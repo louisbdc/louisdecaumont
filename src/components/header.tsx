@@ -10,7 +10,7 @@ const navLinks = [
   { href: "/methode", label: "Méthode" },
   { href: "/a-propos", label: "À propos" },
   { href: "/creation-site-internet-lyon", label: "Création de site" },
-  { href: "/modelisation-3d-maison", label: "Maquettes 3D" },
+  { href: "/modelisation-3d", label: "Modélisation 3D" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ] as const

@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { MotionProvider } from "@/components/motion-provider"
 import { DiskoveryPage } from "@/components/pages/diskovery-page"
 import { getDownloads } from "@/lib/download-counter"
 
@@ -68,7 +69,9 @@ export default async function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <DiskoveryPage downloadCount={downloadCount} />
+      <MotionProvider>
+        <DiskoveryPage downloadCount={downloadCount} />
+      </MotionProvider>
     </>
   )
 }

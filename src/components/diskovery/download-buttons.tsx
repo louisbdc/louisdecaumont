@@ -31,7 +31,7 @@ export function DownloadButton({ className }: { readonly className?: string }) {
   return (
     <a
       href={DOWNLOAD_URL}
-      className={`group inline-flex items-center justify-center gap-2 rounded-2xl bg-primary px-6 py-3.5 text-sm font-medium text-primary-foreground transition-all duration-300 hover:bg-primary/90 hover:shadow-lg ${className ?? ""}`}
+      className={`group inline-flex items-center justify-center gap-2 rounded-2xl bg-primary min-h-16 px-8 text-lg font-semibold text-primary-foreground transition-all duration-300 hover:bg-primary/90 hover:shadow-lg ${className ?? ""}`}
     >
       <Download size={17} className="transition-transform duration-300 group-hover:translate-y-0.5" />
       Télécharger pour macOS
@@ -45,7 +45,7 @@ export function SourceButton({ className }: { readonly className?: string }) {
       href={SOURCE_URL}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center gap-2 rounded-2xl border border-border bg-background px-6 py-3.5 text-sm font-medium text-foreground transition-all duration-300 hover:border-foreground/20 hover:shadow-md ${className ?? ""}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-2xl border border-border bg-background min-h-16 px-8 text-lg font-semibold text-foreground transition-all duration-300 hover:border-foreground/20 hover:shadow-md ${className ?? ""}`}
     >
       <GithubMark className="h-[17px] w-[17px]" />
       Voir le code source

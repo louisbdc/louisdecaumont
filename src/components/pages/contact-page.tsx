@@ -1,8 +1,7 @@
 "use client"
 
-import { PageHero } from "@/components/page-hero"
+import { buttonClass, PageHero } from "@/components/page-hero"
 import { useState, useRef, type ComponentType, type SVGProps, type FormEvent } from "react"
-import { motion } from "framer-motion"
 import { Mail, ArrowUpRight, MapPin, Clock, Loader2, CheckCircle, AlertCircle } from "lucide-react"
 import emailjs from "@emailjs/browser"
 
@@ -117,36 +116,13 @@ export function ContactPage() {
   return (
     <>
       <PageHero image="contact" title="Travaillons ensemble" breadcrumb={[{ label: "Contact" }]}>
-        <p>
-          Un projet en tête ? Une question ? Je suis disponible pour en discuter et trouver la meilleure solution
-          pour vos besoins.
-        </p>
+        <p>Réponse sous 48 h, devis gratuit.</p>
       </PageHero>
       <div className="px-6 py-20 sm:py-28">
       <div className="mx-auto max-w-7xl">
-        <div className="mb-16">
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            Décrivez votre projet en quelques lignes : site vitrine, application
-            web, plateforme SaaS ou refonte de site existant. Je reviens vers
-            vous sous 48h avec une première analyse et une estimation
-            personnalisée. Premier échange gratuit et sans engagement.
-          </p>
-          <p className="mt-3 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            Basé à Lyon, je travaille avec des clients dans toute la France et
-            en Belgique. Que votre projet soit simple ou complexe, chaque
-            demande reçoit une réponse détaillée et adaptée à vos objectifs
-            business, votre budget et vos contraintes techniques. Mes
-            spécialités : Next.js, React, TypeScript, Flutter et le SEO
-            technique.
-          </p>
-        </div>
-
         <div className="grid gap-12 lg:grid-cols-2">
           {/* Contact form */}
-          <motion.form
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+          <form
             ref={formRef}
             onSubmit={handleSubmit}
             className="glass flex flex-col gap-5 rounded-2xl p-8"
@@ -165,7 +141,7 @@ export function ContactPage() {
                   type="text"
                   required
                   placeholder="Votre nom"
-                  className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
+                  className="neu-inset w-full rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
                 />
               </div>
               <div>
@@ -181,7 +157,7 @@ export function ContactPage() {
                   type="email"
                   required
                   placeholder="votre@email.com"
-                  className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
+                  className="neu-inset w-full rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
                 />
               </div>
             </div>
@@ -199,7 +175,7 @@ export function ContactPage() {
                 type="text"
                 required
                 placeholder="De quoi s'agit-il ?"
-                className="neu-inset w-full rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
+                className="neu-inset w-full rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
               />
             </div>
 
@@ -216,14 +192,14 @@ export function ContactPage() {
                 required
                 rows={5}
                 placeholder="Décrivez votre projet, vos besoins, vos délais..."
-                className="neu-inset w-full resize-none rounded-xl bg-transparent px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/80 outline-none transition-shadow duration-200 focus:ring-2 focus:ring-primary"
+                className="neu-inset w-full resize-none rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
               />
             </div>
 
             <button
               type="submit"
               disabled={status === "loading"}
-              className="mt-2 cursor-pointer rounded-2xl bg-primary px-7 py-3.5 text-sm font-medium text-primary-foreground transition-all duration-300 hover:bg-primary/90 hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60"
+              className={`mt-2 cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 ${buttonClass}`}
             >
               {status === "loading" ? (
                 <span className="flex items-center justify-center gap-2">
@@ -236,33 +212,26 @@ export function ContactPage() {
             </button>
 
             {status === "success" && (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
+              <div
                 className="flex items-center gap-2 rounded-xl bg-secondary px-4 py-3 text-base text-foreground"
               >
                 <CheckCircle size={16} />
                 Message envoyé avec succès ! Je reviens vers vous sous 48h.
-              </motion.div>
+              </div>
             )}
 
             {status === "error" && (
-              <motion.div
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
+              <div
                 className="flex items-center gap-2 rounded-xl bg-secondary px-4 py-3 text-base text-destructive"
               >
                 <AlertCircle size={16} />
                 {errorMessage}
-              </motion.div>
+              </div>
             )}
-          </motion.form>
+          </form>
 
           {/* Sidebar */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
+          <div
             className="flex flex-col gap-6"
           >
             {/* Direct links */}
@@ -319,15 +288,11 @@ export function ContactPage() {
                 </div>
               ))}
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* FAQ */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+        <div
           className="mt-20"
         >
           <h2 className="titre-section mb-10">
@@ -338,41 +303,28 @@ export function ContactPage() {
               <h3 className="mb-2 text-base font-semibold text-foreground">
                 Comment se déroule un premier échange ?
               </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">
-                Après réception de votre message, je vous propose un appel de 30
-                minutes pour comprendre votre projet en détail. Nous discutons
-                de vos objectifs, de vos contraintes techniques et de votre
-                budget. Cet échange est gratuit et sans engagement, il me permet
-                de vous proposer une solution adaptée.
+              <p className="text-base leading-relaxed text-muted-foreground">
+                Un appel de 30 minutes, gratuit et sans engagement.
               </p>
             </div>
             <div className="glass rounded-2xl p-6">
               <h3 className="mb-2 text-base font-semibold text-foreground">
                 Quels sont les délais habituels ?
               </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">
-                Un site vitrine est généralement livré en 2 à 4 semaines. Pour
-                une application web ou mobile plus complexe, comptez 4 à 8
-                semaines selon les fonctionnalités. Je fournis un planning
-                détaillé dès le devis, avec des points d&apos;étape réguliers
-                pour suivre l&apos;avancement du projet.
+              <p className="text-base leading-relaxed text-muted-foreground">
+                2 à 4 semaines pour un site vitrine, 4 à 8 pour une application.
               </p>
             </div>
             <div className="glass rounded-2xl p-6">
               <h3 className="mb-2 text-base font-semibold text-foreground">
                 Que comprend le tarif ?
               </h3>
-              <p className="text-sm leading-relaxed text-muted-foreground">
-                Le devis inclut la conception, le développement, les tests,
-                le déploiement et une formation à la prise en main. Le SEO
-                technique de base et l&apos;optimisation des performances sont
-                inclus dans chaque projet. La maintenance et les évolutions
-                futures sont proposées en option avec un forfait mensuel adapté
-                à vos besoins.
+              <p className="text-base leading-relaxed text-muted-foreground">
+                Conception, développement, tests, mise en ligne, SEO technique et formation. Maintenance en option.
               </p>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
       </div>
     </>

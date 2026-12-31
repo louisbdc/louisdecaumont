@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react"
 import Link from "next/link"
 import type { TIMELINE as Timeline } from "@/lib/agent-scene"
+import { buttonClass } from "@/components/page-hero"
 import { reviewers } from "@/lib/reviewers"
 import { mountScrollScene } from "@/lib/scroll-scene"
 
@@ -132,9 +133,9 @@ export function MethodSection() {
           </p>
           <Link
             href="/methode"
-            className="mt-3 inline-flex min-h-12 items-center text-lg font-medium text-foreground underline decoration-foreground/40 underline-offset-4 hover:decoration-foreground"
+            className={`mt-7 ${buttonClass}`}
           >
-            Comment je travaille
+            Voir ma méthode
           </Link>
         </div>
       </div>

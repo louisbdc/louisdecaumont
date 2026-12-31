@@ -117,6 +117,12 @@ body {
   outline-offset: 3px;
 }
 
+/* Un champ actif s'éclaircit, sans cadre blanc autour. */
+.neu-inset:focus {
+  background: #242428;
+  outline: none;
+}
+
 /* Hide scrollbar but keep scroll functionality */
 .scrollbar-hide {
   -ms-overflow-style: none;
@@ -369,8 +375,8 @@ body {
     .lenses-stage::after {
       content: "";
       position: absolute;
-      inset: 55% 0 0;
-      background: linear-gradient(to top, var(--color-background) 40%, transparent);
+      inset: 42% 0 0;
+      background: linear-gradient(to top, var(--color-background) 58%, transparent);
       opacity: var(--ending, 0);
       pointer-events: none;
     }

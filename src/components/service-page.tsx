@@ -16,6 +16,8 @@ export interface ServiceInfo {
   readonly heading: string
   readonly description: string
   readonly image: HeroImage
+  /** Objet 3D qui remplace l'image en tête ; l'image sert encore au partage. */
+  readonly visual?: ReactNode
 }
 
 export interface PriceRange {
@@ -112,7 +114,7 @@ export function ServicePage({
         }}
       />
 
-      <PageHero image={info.image} title={info.heading} breadcrumb={[{ label: info.heading }]}>
+      <PageHero image={info.visual ? undefined : info.image} visual={info.visual} title={info.heading} spacious={Boolean(info.visual)} breadcrumb={[{ label: info.heading }]}>
         <p>{intro}</p>
         <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
           <Link href="/contact" className={buttonClass}>

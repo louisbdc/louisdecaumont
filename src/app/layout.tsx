@@ -4,7 +4,6 @@ import Script from "next/script"
 import "./globals.css"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { MotionProvider } from "@/components/motion-provider"
 import { CookieConsent } from "@/components/cookie-consent"
 
 const schibsted = Schibsted_Grotesk({
@@ -115,6 +114,8 @@ export default function RootLayout({
                 "Three.js",
                 "Modélisation 3D",
                 "Référencement naturel",
+                "Développement avec des agents IA",
+                "Claude Code",
                 "TypeScript",
                 "Node.js",
                 "C",
@@ -192,6 +193,8 @@ export default function RootLayout({
                 "Application web SaaS",
                 "Développement Next.js",
                 "Développement React",
+                "Modélisation 3D",
+                "Animation 3D pour site web",
                 "Modélisation 3D de maison",
                 "Visite virtuelle immobilière",
                 "Configurateur 3D",
@@ -235,11 +238,9 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col">
-        <MotionProvider>
           <Header />
           <main id="main-content" className="relative z-10 flex-1">{children}</main>
           <Footer />
-        </MotionProvider>
         <CookieConsent />
       </body>
     </html>

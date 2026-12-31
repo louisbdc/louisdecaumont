@@ -132,6 +132,7 @@ export async function createDeviceScene(canvas: HTMLCanvasElement, device: Devic
   const config = DEVICES[device]
   const gltf = await loadDevices()
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" })
+  renderer.debug.checkShaderErrors = false // la vérification bloque la page
   renderer.toneMapping = THREE.ACESFilmicToneMapping
   renderer.shadowMap.enabled = true
   renderer.setClearColor(BACKDROP)
@@ -286,5 +287,6 @@ export async function createDeviceScene(canvas: HTMLCanvasElement, device: Devic
     renderer.dispose()
   }
 
+  await renderer.compileAsync(scene, camera) // hors du fil principal, avant la première image
   return { resize, render, dispose }
 }

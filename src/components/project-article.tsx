@@ -1,6 +1,7 @@
 import type { ReactNode } from "react"
 import Image from "next/image"
 import Link from "next/link"
+import { buttonClass } from "@/components/page-hero"
 import { MDXRemote } from "next-mdx-remote/rsc"
 import remarkGfm from "remark-gfm"
 import { Breadcrumb } from "@/components/breadcrumb"
@@ -81,7 +82,7 @@ export function ProjectArticle({
             href={project.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex min-h-12 items-center rounded-lg bg-primary px-6 font-medium text-primary-foreground transition-colors hover:bg-primary/85"
+            className={`mt-8 ${buttonClass}`}
           >
             {project.urlLabel ?? "Voir le site"}
           </a>

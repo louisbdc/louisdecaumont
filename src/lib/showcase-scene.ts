@@ -30,6 +30,7 @@ export async function createShowcase(canvas: HTMLCanvasElement, images: readonly
   const loader = new THREE.TextureLoader()
   const [gltf, ...textures] = await Promise.all([loadDevices(), ...images.map((src) => loader.loadAsync(src))])
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true })
+  renderer.debug.checkShaderErrors = false // la vérification bloque la page
   renderer.toneMapping = THREE.ACESFilmicToneMapping
   renderer.toneMappingExposure = 1
 
@@ -99,5 +100,6 @@ export async function createShowcase(canvas: HTMLCanvasElement, images: readonly
     renderer.dispose()
   }
 
+  await renderer.compileAsync(scene, camera) // hors du fil principal, avant la première image
   return { resize, render, dispose }
 }

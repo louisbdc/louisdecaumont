@@ -1,9 +1,9 @@
 import type { Metadata } from "next"
 import { MethodPage } from "@/components/pages/method-page"
 
-const TITLE = "Comment je travaille | Louis de Caumont"
+const TITLE = "Développer avec des agents IA : ma méthode | Louis de Caumont"
 const DESCRIPTION =
-  "Ma façon de développer avec des agents IA : des règles écrites, une branche par tâche, trois relectures selon le risque et des tests faits pour casser."
+  "Comment je développe des sites et des applications avec des agents IA : six étapes, trois relecteurs, des tests pour casser le code et une décision humaine."
 
 export const metadata: Metadata = {
   title: TITLE,

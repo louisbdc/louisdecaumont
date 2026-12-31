@@ -51,7 +51,7 @@ export function createCodeSlab(environment: THREE.Texture) {
   const body = new THREE.Mesh(
     new RoundedBoxGeometry(WIDTH, HEIGHT, DEPTH, 6, 0.045),
     new THREE.MeshPhysicalMaterial({
-      color: 0x2c2f35, roughness: 0.55, metalness: 0, clearcoat: 0.5, clearcoatRoughness: 0.35, envMap: environment, envMapIntensity: 0.12,
+      color: 0x302f2f, roughness: 0.55, metalness: 0, clearcoat: 0.15, clearcoatRoughness: 0.5, envMap: environment, envMapIntensity: 0.12,
     }),
   )
   body.position.y = HEIGHT / 2

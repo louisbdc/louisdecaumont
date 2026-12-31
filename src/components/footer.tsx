@@ -1,155 +1,100 @@
+import type { ReactNode } from "react"
 import Link from "next/link"
 import { CookieSettingsButton } from "@/components/cookie-settings-button"
 import { getAllPosts } from "@/lib/blog"
 
-const footerLinkClass =
-  "text-sm text-muted-foreground transition-colors duration-200 hover:text-foreground"
+const pages = [
+  { href: "/projets", label: "Projets" },
+  { href: "/methode", label: "Méthode" },
+  { href: "/a-propos", label: "À propos" },
+  { href: "/blog", label: "Blog" },
+  { href: "/projets/diskovery", label: "Diskovery pour macOS" },
+  { href: "/contact", label: "Contact" },
+] as const
 
-const Separator = () => <span className="text-muted-foreground/30">|</span>
+const services = [
+  { href: "/creation-site-internet-lyon", label: "Création de site à Lyon" },
+  { href: "/modelisation-3d", label: "Modélisation et animation 3D" },
+  { href: "/modelisation-3d-maison", label: "Modélisation 3D de maison" },
+  { href: "/visite-virtuelle-immobilier", label: "Visite virtuelle immobilière" },
+  { href: "/site-internet-architecte", label: "Site internet d'architecte" },
+  { href: "/configurateur-3d", label: "Configurateur 3D" },
+] as const
+
+const profiles = [
+  { href: "https://github.com/louisbdc", label: "GitHub" },
+  { href: "https://linkedin.com/in/louis-de-caumont", label: "LinkedIn" },
+] as const
+
+const RECENT_POSTS = 4
+const linkClass = "inline-block py-2 text-muted-foreground transition-colors hover:text-foreground"
+
+function Column({ title, children }: { readonly title: string; readonly children: ReactNode }) {
+  return (
+    <div>
+      <h2 className="mb-3 font-semibold text-foreground">{title}</h2>
+      <ul>{children}</ul>
+    </div>
+  )
+}
+
+function LinkItems({ links }: { readonly links: readonly { readonly href: string; readonly label: string }[] }) {
+  return links.map(({ href, label }) => (
+    <li key={href}>
+      <Link href={href} className={linkClass}>
+        {label}
+      </Link>
+    </li>
+  ))
+}
 
 export function Footer() {
-  const currentYear = new Date().getFullYear()
-  const recentPosts = getAllPosts().slice(0, 3)
+  const posts = getAllPosts()
+    .slice(0, RECENT_POSTS)
+    .map((post) => ({ href: `/blog/${post.slug}`, label: post.seoTitle ?? post.title }))
 
   return (
-    <footer className="relative z-10 py-14">
-      <div className="mx-auto flex max-w-7xl flex-col px-6 gap-8">
-        <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
+    <footer className="relative z-10 bg-card">
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="grid gap-x-12 gap-y-12 py-16 sm:grid-cols-2 sm:py-20 lg:grid-cols-[1.5fr_0.8fr_1.1fr_1.4fr]">
           <div>
-            <p className="mb-3 text-sm font-semibold text-foreground">
-              Louis de Caumont
+            <p className="text-xl font-semibold tracking-tight text-foreground">Louis de Caumont</p>
+            <p className="mt-3 max-w-64 leading-relaxed text-muted-foreground">
+              Développeur web et mobile freelance à Lyon.
             </p>
-            <p className="text-sm text-muted-foreground">
-              Développeur web freelance à Lyon.
-              <br />
-              Sites, boutiques et applications.
-            </p>
-          </div>
-          <div>
-            <p className="mb-3 text-sm font-semibold text-foreground">Site</p>
-            <ul className="flex flex-col gap-2">
-              <li>
-                <Link href="/projets" className={footerLinkClass}>
-                  Projets
-                </Link>
-              </li>
-              <li>
-                <Link href="/projets/diskovery" className={footerLinkClass}>
-                  Diskovery pour macOS
-                </Link>
-              </li>
-              <li>
-                <Link href="/methode" className={footerLinkClass}>
-                  Méthode
-                </Link>
-              </li>
-              <li>
-                <Link href="/a-propos" className={footerLinkClass}>
-                  À propos
-                </Link>
-              </li>
-              <li>
-                <Link href="/creation-site-internet-lyon" className={footerLinkClass}>
-                  Création de site à Lyon
-                </Link>
-              </li>
-              <li>
-                <Link href="/modelisation-3d-maison" className={footerLinkClass}>
-                  Modélisation 3D de maison
-                </Link>
-              </li>
-              <li>
-                <Link href="/visite-virtuelle-immobilier" className={footerLinkClass}>
-                  Visite virtuelle immobilier
-                </Link>
-              </li>
-              <li>
-                <Link href="/site-internet-architecte" className={footerLinkClass}>
-                  Site internet d&apos;architecte
-                </Link>
-              </li>
-              <li>
-                <Link href="/configurateur-3d" className={footerLinkClass}>
-                  Configurateur 3D
-                </Link>
-              </li>
-              <li>
-                <Link href="/blog" className={footerLinkClass}>
-                  Blog
-                </Link>
-              </li>
-              <li>
-                <Link href="/contact" className={footerLinkClass}>
-                  Contact
-                </Link>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p className="mb-3 text-sm font-semibold text-foreground">
-              Derniers articles
-            </p>
-            <ul className="flex flex-col gap-2">
-              {recentPosts.map((post) => (
-                <li key={post.slug}>
-                  <Link
-                    href={`/blog/${post.slug}`}
-                    className={footerLinkClass}
-                  >
-                    {post.seoTitle ?? post.title}
-                  </Link>
+            <a
+              href="mailto:l2caumont@gmail.com"
+              className="mt-4 inline-block py-2 text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground"
+            >
+              l2caumont@gmail.com
+            </a>
+            <ul className="mt-1 flex gap-6">
+              {profiles.map(({ href, label }) => (
+                <li key={href}>
+                  <a href={href} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                    {label}
+                  </a>
                 </li>
               ))}
             </ul>
           </div>
-          <div>
-            <p className="mb-3 text-sm font-semibold text-foreground">Contact</p>
-            <ul className="flex flex-col gap-2">
-              <li>
-                <a
-                  href="mailto:l2caumont@gmail.com"
-                  className={footerLinkClass}
-                >
-                  l2caumont@gmail.com
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://github.com/louisbdc"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={footerLinkClass}
-                >
-                  GitHub
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://linkedin.com/in/louis-de-caumont"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={footerLinkClass}
-                >
-                  LinkedIn
-                </a>
-              </li>
-            </ul>
-          </div>
+          <Column title="Site">
+            <LinkItems links={pages} />
+          </Column>
+          <Column title="Services">
+            <LinkItems links={services} />
+          </Column>
+          <Column title="Derniers articles">
+            <LinkItems links={posts} />
+          </Column>
         </div>
-        <div className="flex flex-col items-center justify-between gap-4 pt-6 sm:flex-row">
-          <p className="text-sm text-muted-foreground">
-            &copy; {currentYear} Louis de Caumont. Tous droits réservés.
-          </p>
-          <div className="flex flex-wrap items-center gap-4">
-            <Link href="/mentions-legales" className={footerLinkClass}>
-              Mentions légales & Privacy Policy
+        <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-2 pb-8 text-sm text-muted-foreground">
+          <p>&copy; {new Date().getFullYear()} Louis de Caumont</p>
+          <div className="flex flex-wrap items-center gap-x-6">
+            <Link href="/mentions-legales" className={linkClass}>
+              Mentions légales
             </Link>
-            <Separator />
             <CookieSettingsButton />
-            <Separator />
-            <p className="text-sm text-muted-foreground">
-              Fait avec Next.js & Tailwind CSS
-            </p>
           </div>
         </div>
       </div>

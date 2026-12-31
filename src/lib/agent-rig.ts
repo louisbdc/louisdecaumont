@@ -12,9 +12,26 @@ export interface Pose {
 }
 
 const UP = new THREE.Vector3(0, 1, 0)
-const WARM = new THREE.Color(0xfff0dc)
+const WARM = new THREE.Color(0xfff4e6)
 const FRONT = 0.52 // face avant de la tête, depuis son axe
-const BEAM_SPREAD = 0.27 // rayon du faisceau pour une longueur de 1
+const BEAM_SPREAD = 0.19 // rayon du faisceau pour une longueur de 1
+const EXPOSURE = 5.5
+const BEAM_OVERSHOOT = 1.7 // le cône traverse la plaque : c'est elle qui le coupe, au bord exact de la tache
+
+const smoothFacing = (facing: number) => THREE.MathUtils.smoothstep(facing, 0.15, 0.8)
+
+/** Une lumière principale qui porte une ombre douce sur tout ce qui est opaque. */
+export function castShadows(root: THREE.Object3D, light: THREE.DirectionalLight, extent: number) {
+  light.castShadow = true
+  light.shadow.mapSize.set(2048, 2048)
+  light.shadow.radius = 5
+  light.shadow.normalBias = 0.03
+  Object.assign(light.shadow.camera, { left: -extent, right: extent, top: extent, bottom: -extent, near: 0.5, far: 30 })
+  root.traverse((node) => {
+    if (!(node instanceof THREE.Mesh) || !(node.material instanceof THREE.MeshStandardMaterial)) return
+    node.castShadow = node.receiveShadow = !node.material.transparent
+  })
+}
 
 /** Position du coude d'un bras à deux segments, toujours plié vers le haut. */
 export function solveElbow(shoulder: THREE.Vector3, wrist: THREE.Vector3, lower: number, upper: number) {
@@ -148,7 +165,7 @@ function createBeam() {
   geometry.translate(0, -0.5, 0)
   geometry.rotateX(-Math.PI / 2) // pointe à l'origine, ouverture vers +Z
   const material = new THREE.ShaderMaterial({
-    uniforms: { power: { value: 0 }, tint: { value: WARM } },
+    uniforms: { power: { value: 0 }, surface: { value: 1 / BEAM_OVERSHOOT }, tint: { value: WARM } },
     vertexShader: `
       varying float along; varying vec3 vNormal; varying vec3 toEye;
       void main() {
@@ -159,12 +176,16 @@ function createBeam() {
         gl_Position = projectionMatrix * view;
       }`,
     fragmentShader: `
-      uniform float power; uniform vec3 tint;
+      uniform float power; uniform float surface; uniform vec3 tint;
       varying float along; varying vec3 vNormal; varying vec3 toEye;
       void main() {
         float edge = pow(abs(dot(normalize(vNormal), normalize(toEye))), 1.6);
-        float fade = smoothstep(0.02, 0.16, along) * pow(1.0 - along, 1.3);
-        gl_FragColor = vec4(tint * edge * fade * power, 1.0);
+        float reach = along / surface;
+        float fade = smoothstep(0.0, 0.06, reach) * mix(1.0, 0.02, smoothstep(0.0, 0.8, reach)) * (1.0 - smoothstep(0.9, 1.3, reach));
+        // Un grain léger évite les bandes dans le dégradé.
+        float grain = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898, 78.233))) * 43758.5453) - 0.5;
+        gl_FragColor = vec4(max(vec3(0.0), tint * edge * fade * power + grain / 255.0), 1.0);
+        #include <colorspace_fragment>
       }`,
     transparent: true,
     blending: THREE.AdditiveBlending,
@@ -222,11 +243,20 @@ export function createAgent(face: Face, base: THREE.Vector3, reach: number, mate
     new THREE.SpriteMaterial({ map: createHalo(), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }),
   )
   halo.position.z = FRONT + 0.12
+  // Le halo n'existe que vu de face : de dos, la tête cache son regard.
+  let glow = 0
+  const forward = new THREE.Vector3()
+  const toViewer = new THREE.Vector3()
+  halo.onBeforeRender = (_renderer, _scene, camera) => {
+    head.getWorldDirection(forward)
+    toViewer.setFromMatrixPosition(camera.matrixWorld).sub(halo.getWorldPosition(new THREE.Vector3())).normalize()
+    halo.material.opacity = glow * smoothFacing(forward.dot(toViewer))
+  }
   halo.scale.setScalar(face === "slit" ? 1.5 : 1.25)
   const beam = createBeam()
   beam.mesh.position.z = FRONT
-  const spot = new THREE.SpotLight(WARM, 0, 12, Math.atan(BEAM_SPREAD), 0.55, 1.2)
-  spot.position.z = FRONT
+  const spot = new THREE.SpotLight(WARM, 0, 12, Math.atan(BEAM_SPREAD), 0.7, 1.2)
+  spot.position.set(0, 0, FRONT) // une SpotLight naît en y = 1
   spot.target.position.z = 2
   head.add(eyes, halo, beam.mesh, spot, spot.target)
   yoke.add(head)
@@ -255,12 +285,12 @@ export function createAgent(face: Face, base: THREE.Vector3, reach: number, mate
       joint.rotation.y = turret.rotation.y
     })
     light.color.copy(WARM).multiplyScalar(0.02 + eye * 2.4)
-    halo.material.opacity = eye
-    spot.intensity = power * 60
-    beam.material.uniforms.power.value = power * 0.34
+    glow = eye
+    beam.material.uniforms.power.value = power * 0.2
     beam.mesh.visible = power > 0.01
     const length = Math.max(0.1, at.distanceTo(look) - FRONT)
-    beam.mesh.scale.set(length * BEAM_SPREAD, length * BEAM_SPREAD, length)
+    spot.intensity = power * EXPOSURE * length ** spot.decay // même éclairement à toute distance
+    beam.mesh.scale.set(length * BEAM_SPREAD, length * BEAM_SPREAD, length).multiplyScalar(BEAM_OVERSHOOT)
   }
 
   return { root, pose }

@@ -1,7 +1,4 @@
-"use client"
-
 import Link from "next/link"
-import { motion } from "framer-motion"
 import { ArrowLeft, Calendar, Clock } from "lucide-react"
 import type { BlogPostMeta } from "@/lib/blog"
 
@@ -18,10 +15,7 @@ export function BlogArticleHeader({
 }: Readonly<{ post: BlogPostMeta }>) {
   return (
     <>
-      <motion.div
-        initial={{ opacity: 0, x: -10 }}
-        animate={{ opacity: 1, x: 0 }}
-        transition={{ duration: 0.3 }}
+      <div
       >
         <Link
           href="/blog"
@@ -30,13 +24,10 @@ export function BlogArticleHeader({
           <ArrowLeft size={14} />
           Retour au blog
         </Link>
-      </motion.div>
+      </div>
 
-      <motion.header
+      <header
         className="mb-12"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, delay: 0.1 }}
       >
         <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
           <address className="not-italic">
@@ -74,7 +65,7 @@ export function BlogArticleHeader({
             </span>
           ))}
         </div>
-      </motion.header>
+      </header>
     </>
   )
 }

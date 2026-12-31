@@ -1,7 +1,6 @@
 "use client"
 
 import { useEffect, useState, useCallback } from "react"
-import { motion, AnimatePresence } from "framer-motion"
 import Link from "next/link"
 
 const STORAGE_KEY = "cookie-consent"
@@ -48,15 +47,10 @@ export function CookieConsent() {
       window.removeEventListener("open-cookie-settings", onOpenSettings)
   }, [])
 
+  if (!visible) return null
   return (
-    <AnimatePresence>
-      {visible && (
-        <motion.div
-          initial={{ y: 100, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          exit={{ y: 100, opacity: 0 }}
-          transition={{ type: "spring", damping: 25, stiffness: 300 }}
-          className="fixed bottom-0 left-0 right-0 z-50 border-t border-border bg-background/95 px-6 py-4 backdrop-blur-sm"
+        <div
+          className="fixed bottom-0 left-0 right-0 z-50 border-t border-border bg-background/95 px-6 py-4 backdrop-blur-sm transition-[translate,opacity] duration-300 starting:translate-y-full starting:opacity-0 motion-reduce:transition-none"
         >
           <div className="mx-auto flex max-w-4xl flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm leading-relaxed text-muted-foreground">
@@ -72,20 +66,18 @@ export function CookieConsent() {
             <div className="flex shrink-0 gap-3">
               <button
                 onClick={() => handleChoice(false)}
-                className="rounded-md border border-border px-4 py-2 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+                className="rounded-md border border-border min-h-11 px-5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
               >
                 Refuser
               </button>
               <button
                 onClick={() => handleChoice(true)}
-                className="rounded-md bg-foreground px-4 py-2 text-sm text-background transition-colors hover:bg-foreground/90"
+                className="rounded-md bg-foreground min-h-11 px-5 text-sm text-background transition-colors hover:bg-foreground/90"
               >
                 Accepter
               </button>
             </div>
           </div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+        </div>
   )
 }

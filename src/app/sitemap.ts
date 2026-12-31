@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: BASE_URL, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 1 },
     { url: `${BASE_URL}/creation-site-internet-lyon`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.95 },
+    { url: `${BASE_URL}/modelisation-3d`, lastModified: new Date("2026-12-31"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/modelisation-3d-maison`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/visite-virtuelle-immobilier`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/site-internet-architecte`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },

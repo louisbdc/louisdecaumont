@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import { buttonClass } from "@/components/page-hero"
 
 export function Hero() {
   return (
@@ -15,7 +16,7 @@ export function Hero() {
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
           <Link
             href="/projets"
-            className="inline-flex min-h-14 items-center rounded-lg bg-primary px-8 text-lg font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+            className={buttonClass}
           >
             Voir mes projets
           </Link>
