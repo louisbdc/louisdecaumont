@@ -67,6 +67,7 @@ function foreignPaths(locale: Locale): ReadonlyMap<PageKey, string> {
     ["contact", `/${locale}/${slugs.contact}`],
     ["projets", `/${locale}/${slugs.projects}`],
     ["blog", `/${locale}/blog`],
+    ["services", `/${locale}/${slugs.services}`],
     ...inFolder("", `/${locale}`),
     ...inFolder("services", `/${locale}`),
     ...inFolder("blog", `/${locale}/blog`),

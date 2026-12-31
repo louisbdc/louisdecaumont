@@ -1,5 +1,5 @@
 {
-  "slugs": { "projects": "projets", "contact": "contact" },
+  "slugs": { "projects": "projets", "contact": "contact", "services": "services" },
   "nav": {
     "projects": "Projets",
     "method": "Méthode",
@@ -129,6 +129,26 @@
     "newer": "Projet plus récent",
     "older": "Projet précédent",
     "others": "Autres projets"
+  },
+  "servicesPage": {
+    "metaTitle": "Services : sites, applications et 3D | Louis de Caumont",
+    "metaDescription": "Création et refonte de site, boutique Shopify, application web et mobile, modélisation 3D : tous les services d'un développeur freelance à Lyon.",
+    "title": "Sites, applications et 3D",
+    "text": "Chaque page dit ce qui est compris, combien ça coûte et ce que j'ai déjà fait dans ce domaine.",
+    "needs": "Pour votre métier ou un besoin précis",
+    "summaries": {
+      "creation-site-internet-lyon": "Un site vitrine de 5 à 15 pages, à partir de 3 000 €.",
+      "services/refonte-site-internet": "Un site reconstruit, avec chaque ancienne adresse redirigée.",
+      "services/developpeur-shopify": "Une boutique dessinée pour votre marque, avec le paiement de Shopify.",
+      "services/application-web-sur-mesure": "Un outil métier, un MVP ou un SaaS, dans le navigateur.",
+      "services/application-mobile": "Une application pour iPhone et Android, jusqu'à sa publication.",
+      "modelisation-3d": "Un produit, un mécanisme ou une idée, modélisés et animés.",
+      "services/site-web-3d": "Un site où la 3D répond au défilement et au doigt.",
+      "configurateur-3d": "Vos clients choisissent les options et voient le résultat.",
+      "modelisation-3d-maison": "Une maison et son terrain, à explorer avec un lien.",
+      "visite-virtuelle-immobilier": "Un bien montré tel qu'il est, et tel qu'il pourrait être.",
+      "site-internet-architecte": "Vos projets en grand, et des maquettes dans lesquelles on entre."
+    }
   },
   "projectsPage": {
     "metaTitle": "Projets et parcours | Louis de Caumont",

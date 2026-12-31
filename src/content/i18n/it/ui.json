@@ -1,5 +1,5 @@
 {
-  "slugs": { "projects": "progetti", "contact": "contatti" },
+  "slugs": { "projects": "progetti", "contact": "contatti", "services": "servizi" },
   "nav": {
     "projects": "Progetti",
     "method": "Metodo",
@@ -129,6 +129,26 @@
     "newer": "Progetto più recente",
     "older": "Progetto precedente",
     "others": "Altri progetti"
+  },
+  "servicesPage": {
+    "metaTitle": "Servizi: siti, applicazioni e 3D | Louis de Caumont",
+    "metaDescription": "Creazione e restyling di siti, negozi Shopify, applicazioni web e mobili, modellazione 3D: tutti i servizi di uno sviluppatore freelance a Lione, Francia.",
+    "title": "Siti, applicazioni e 3D",
+    "text": "Ogni pagina dice che cosa è compreso, quanto costa e che cosa ho già fatto in quel campo.",
+    "needs": "Per il suo mestiere o un’esigenza precisa",
+    "summaries": {
+      "creation-site-internet-lyon": "Un sito vetrina da 5 a 15 pagine, a partire da 3.000 €.",
+      "services/refonte-site-internet": "Un sito ricostruito, con ogni vecchio indirizzo reindirizzato.",
+      "services/developpeur-shopify": "Un negozio disegnato per il suo marchio, con il pagamento di Shopify.",
+      "services/application-web-sur-mesure": "Uno strumento gestionale, un MVP o un SaaS, nel browser.",
+      "services/application-mobile": "Un’app per iPhone e Android, fino alla pubblicazione.",
+      "modelisation-3d": "Un prodotto, un meccanismo o un’idea, modellati e animati.",
+      "services/site-web-3d": "Un sito in cui il 3D risponde allo scorrimento e al dito.",
+      "configurateur-3d": "I suoi clienti scelgono le opzioni e vedono il risultato.",
+      "modelisation-3d-maison": "Una casa e il suo terreno, da esplorare con un link.",
+      "visite-virtuelle-immobilier": "Un immobile com’è, e come potrebbe essere.",
+      "site-internet-architecte": "I suoi progetti in grande, e modelli in cui si entra."
+    }
   },
   "projectsPage": {
     "metaTitle": "Progetti, anno per anno | Louis de Caumont",

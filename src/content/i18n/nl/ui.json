@@ -1,5 +1,5 @@
 {
-  "slugs": { "projects": "projecten", "contact": "contact" },
+  "slugs": { "projects": "projecten", "contact": "contact", "services": "diensten" },
   "nav": {
     "projects": "Projecten",
     "method": "Werkwijze",
@@ -129,6 +129,26 @@
     "newer": "Nieuwer project",
     "older": "Ouder project",
     "others": "Andere projecten"
+  },
+  "servicesPage": {
+    "metaTitle": "Diensten: websites, apps en 3D | Louis de Caumont",
+    "metaDescription": "Website laten maken of vernieuwen, Shopify-webshop, webapplicatie, mobiele app en 3D-modellen: alle diensten van een freelance developer in Lyon, Frankrijk.",
+    "title": "Websites, apps en 3D",
+    "text": "Op elke pagina staat wat erbij hoort, wat het kost en wat ik op dat gebied al heb gemaakt.",
+    "needs": "Voor jouw vak of een specifieke behoefte",
+    "summaries": {
+      "creation-site-internet-lyon": "Een bedrijfswebsite van 5 tot 15 pagina’s, vanaf € 3.000.",
+      "services/refonte-site-internet": "Een herbouwde website, met een redirect voor elk oud adres.",
+      "services/developpeur-shopify": "Een webshop ontworpen voor jouw merk, met de betaling van Shopify.",
+      "services/application-web-sur-mesure": "Een bedrijfstool, een MVP of een SaaS, in de browser.",
+      "services/application-mobile": "Een app voor iPhone en Android, tot en met de publicatie.",
+      "modelisation-3d": "Een product, een mechanisme of een idee, gemodelleerd en geanimeerd.",
+      "services/site-web-3d": "Een website waar 3D reageert op scrollen en aanraken.",
+      "configurateur-3d": "Je klanten kiezen de opties en zien het resultaat.",
+      "modelisation-3d-maison": "Een huis met de grond eromheen, te verkennen via een link.",
+      "visite-virtuelle-immobilier": "Een woning zoals ze is, en zoals ze zou kunnen zijn.",
+      "site-internet-architecte": "Je projecten groot in beeld, en maquettes waar je in loopt."
+    }
   },
   "projectsPage": {
     "metaTitle": "Projecten, jaar na jaar | Louis de Caumont",

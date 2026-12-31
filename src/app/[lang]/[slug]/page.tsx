@@ -4,6 +4,7 @@ import { BlogPage } from "@/components/pages/blog-page"
 import { ContactScreen } from "@/components/pages/contact-screen"
 import { ContentPage } from "@/components/pages/content-page"
 import { ProjectsPage } from "@/components/pages/projects-page"
+import { ServicesPage } from "@/components/pages/services-page"
 import { FOREIGN_LOCALES, isForeignLocale, type Locale } from "@/i18n/config"
 import { pageMetadata } from "@/i18n/metadata"
 import { getPaths, type PageKey } from "@/i18n/paths"
@@ -34,7 +35,7 @@ async function resolve({ params }: PageProps): Promise<{ locale: Locale; key: Pa
 }
 
 /** Pages dont les textes viennent du dictionnaire. */
-const LISTS = { projets: "projectsPage", blog: "blogPage", contact: "contactPage" } as const
+const LISTS = { projets: "projectsPage", blog: "blogPage", contact: "contactPage", services: "servicesPage" } as const
 const isList = (key: PageKey): key is keyof typeof LISTS => key in LISTS
 
 export async function generateMetadata(props: PageProps): Promise<Metadata> {
@@ -52,6 +53,7 @@ export default async function LocalizedPage(props: PageProps) {
   const { locale, key } = await resolve(props)
   if (key === "projets") return <ProjectsPage locale={locale} />
   if (key === "blog") return <BlogPage locale={locale} />
+  if (key === "services") return <ServicesPage locale={locale} />
   if (key === "contact") return <ContactScreen locale={locale} />
   const page = getServiceContent(locale, key)
   if (!page) notFound()

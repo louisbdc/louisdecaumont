@@ -1,8 +1,5 @@
 {
-  "slugs": {
-    "projects": "projekte",
-    "contact": "kontakt"
-  },
+  "slugs": { "projects": "projekte", "contact": "kontakt", "services": "leistungen" },
   "nav": {
     "projects": "Projekte",
     "method": "Arbeitsweise",
@@ -192,6 +189,26 @@
     "newer": "Neueres Projekt",
     "older": "Älteres Projekt",
     "others": "Weitere Projekte"
+  },
+  "servicesPage": {
+    "metaTitle": "Leistungen: Websites, Apps und 3D | Louis de Caumont",
+    "metaDescription": "Website und Relaunch, Shopify-Shop, Web-App und mobile App, 3D-Modellierung: alle Leistungen eines freiberuflichen Entwicklers in Lyon, Frankreich.",
+    "title": "Websites, Apps und 3D",
+    "text": "Jede Seite sagt, was enthalten ist, was es kostet und was ich in diesem Bereich schon gebaut habe.",
+    "needs": "Für Ihre Branche oder einen bestimmten Bedarf",
+    "summaries": {
+      "creation-site-internet-lyon": "Eine Unternehmenswebsite mit 5 bis 15 Seiten, ab 3.000 €.",
+      "services/refonte-site-internet": "Eine neu gebaute Website, jede alte Adresse wird weitergeleitet.",
+      "services/developpeur-shopify": "Ein Shop im Design Ihrer Marke, mit der Zahlung von Shopify.",
+      "services/application-web-sur-mesure": "Ein internes Werkzeug, ein MVP oder ein SaaS, im Browser.",
+      "services/application-mobile": "Eine App für iPhone und Android, bis zur Veröffentlichung.",
+      "modelisation-3d": "Ein Produkt, ein Mechanismus oder eine Idee, modelliert und animiert.",
+      "services/site-web-3d": "Eine Website, auf der 3D auf Scrollen und Finger reagiert.",
+      "configurateur-3d": "Ihre Kunden wählen die Optionen und sehen das Ergebnis.",
+      "modelisation-3d-maison": "Ein Haus mit Grundstück, per Link zu erkunden.",
+      "visite-virtuelle-immobilier": "Eine Immobilie, wie sie ist und wie sie sein könnte.",
+      "site-internet-architecte": "Ihre Projekte in groß, und Modelle, die man betreten kann."
+    }
   },
   "projectsPage": {
     "metaTitle": "Projekte nach Jahren | Louis de Caumont",
