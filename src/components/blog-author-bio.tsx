@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
+import { IDENTITY } from "@/lib/identity"
 
 export function BlogAuthorBio() {
   return (
@@ -20,8 +21,7 @@ export function BlogAuthorBio() {
           Louis de Caumont
         </p>
         <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-          Développeur web freelance à Lyon, formé à Epitech. Je fais des sites,
-          des boutiques en ligne et des applications mobiles.
+          {IDENTITY}
         </p>
         <Link
           href="/a-propos"

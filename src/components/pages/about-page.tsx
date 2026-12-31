@@ -4,6 +4,7 @@ import type { FAQ } from "@/lib/blog"
 import { buttonClass } from "@/components/page-hero"
 import { Portrait } from "@/components/portrait"
 import { Breadcrumb } from "@/components/breadcrumb"
+import { IDENTITY } from "@/lib/identity"
 import { getAllProjects } from "@/lib/projects"
 
 const timeline = [
@@ -161,6 +162,7 @@ export function AboutPage() {
 
       <section className="mt-28">
         <h2 className="titre-section">Vérifiez par vous-même</h2>
+        <p className="mt-6 max-w-3xl text-lg leading-relaxed text-foreground/80">{IDENTITY}</p>
         <dl className="mt-8 space-y-4">
           {proofs.map(({ label, links }) => (
             <div key={label} className="grid gap-1 text-lg md:grid-cols-[5fr_7fr] md:gap-12">

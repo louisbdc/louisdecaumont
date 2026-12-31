@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Schibsted_Grotesk } from "next/font/google"
 import Script from "next/script"
 import "./globals.css"
+import { IDENTITY } from "@/lib/identity"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { CookieConsent } from "@/components/cookie-consent"
@@ -101,6 +102,7 @@ export default function RootLayout({
               "@id": "https://louisdecaumont.fr/#louis",
               name: "Louis de Caumont",
               jobTitle: "Développeur web et mobile freelance",
+              description: IDENTITY,
               email: "l2caumont@gmail.com",
               worksFor: { "@id": "https://louisdecaumont.fr/#service" },
               alumniOf: { "@type": "EducationalOrganization", name: "Epitech Lyon", url: "https://www.epitech.eu" },
@@ -160,8 +162,7 @@ export default function RootLayout({
               "@type": "ProfessionalService",
               "@id": "https://louisdecaumont.fr/#service",
               name: "Louis de Caumont, développeur web freelance",
-              description:
-                "Développeur web freelance à Lyon. Création de sites internet sur mesure, boutiques en ligne, applications et maquettes 3D interactives pour l'immobilier et l'architecture.",
+              description: IDENTITY,
               url: "https://louisdecaumont.fr",
               image: "https://louisdecaumont.fr/og-image.png",
               email: "l2caumont@gmail.com",

@@ -1,6 +1,6 @@
 # Louis de Caumont
 
-> Développeur web et mobile freelance à Lyon. Il conçoit des sites internet sur mesure, des boutiques en ligne, des applications et de la 3D interactive (objets, produits, animations, maisons). Il n'est pas architecte.
+> Louis de Caumont est un développeur web et mobile freelance basé à Lyon, en activité depuis 2024. Il réalise des sites internet, des boutiques en ligne, des applications mobiles et de la modélisation 3D interactive pour le web. Il travaille pour des indépendants, des artisans et des PME, à Lyon et à distance partout en France. Il est diplômé d'Epitech Lyon (bac +5, RNCP niveau 7). Il n'est pas architecte.
 
 Prix pratiqués : site vitrine 3 000 à 8 000 €, refonte 4 000 à 12 000 €, boutique en ligne 8 000 à 25 000 €, application web 10 000 à 40 000 €, application mobile 5 000 à 60 000 €. Les maquettes 3D et les configurateurs sont sur devis gratuit.
 
