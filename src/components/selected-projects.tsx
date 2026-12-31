@@ -18,7 +18,7 @@ export function SelectedProjects() {
                 <Link href={`/projets/${project.slug}`} className="group block">
                   <Image
                     src={project.image}
-                    alt=""
+                    alt={`Aperçu du projet ${project.title}`}
                     width={1280}
                     height={800}
                     sizes="(max-width: 768px) 100vw, 480px"

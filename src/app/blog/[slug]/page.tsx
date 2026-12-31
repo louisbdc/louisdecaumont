@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { metaTitle } from "@/lib/meta-title"
 import { notFound } from "next/navigation"
 import { getAllSlugs, getPostBySlug } from "@/lib/blog"
 import { BlogArticle } from "@/components/blog-article"
@@ -16,13 +17,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const post = getPostBySlug(slug)
   if (!post) return {}
 
-  const metaTitle = post.seoTitle ?? post.title
+  const title = post.seoTitle ?? post.title
   return {
-    title: `${metaTitle} | Louis de Caumont`,
+    title: metaTitle(title),
     description: post.description,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
-      title: metaTitle,
+      title,
       description: post.description,
       type: "article",
       locale: "fr_FR",
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     twitter: {
       card: "summary_large_image",
-      title: metaTitle,
+      title,
       description: post.description,
       images: [post.cover ?? "/og-image.png"],
     },

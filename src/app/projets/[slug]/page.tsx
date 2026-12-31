@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { metaTitle } from "@/lib/meta-title"
 import { notFound } from "next/navigation"
 import { ProjectArticle } from "@/components/project-article"
 import { getAllProjects, getArticleProjects } from "@/lib/projects"
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!project) return {}
 
   return {
-    title: `${project.title} : ${project.kind.charAt(0).toLowerCase()}${project.kind.slice(1)} | Louis de Caumont`,
+    title: metaTitle(`${project.title} : ${project.kind.charAt(0).toLowerCase()}${project.kind.slice(1)}`),
     description: project.description,
     alternates: { canonical: `/projets/${slug}` },
     openGraph: {

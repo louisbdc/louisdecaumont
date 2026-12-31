@@ -17,6 +17,10 @@ export interface VignetteScene {
   readonly size: readonly [number, number]
   readonly yaw: number
   readonly update: (frame: Frame) => void
+  /** Image à charger avant le premier dessin. */
+  readonly loaded?: Promise<unknown>
+  /** Laisse voir la page derrière l'objet, au lieu du fond noir. */
+  readonly transparent?: boolean
 }
 
 type Materials = ReturnType<typeof createRigMaterials>
@@ -413,7 +417,63 @@ const padlock: Build = (materials) => {
   }
 }
 
+const PHOTO = { url: "/portrait-detoure.webp", ratio: 981 / 840, width: 2.26 } as const
+const FRAME = { width: 2.5, height: 2.5, bar: 0.2, depth: 0.42, y: -0.28 } as const
+
+function roundedRectangle<T extends THREE.Path>(path: T, x: number, y: number, radius: number): T {
+  path.moveTo(-x + radius, -y)
+  path.absarc(x - radius, -y + radius, radius, -Math.PI / 2, 0)
+  path.absarc(x - radius, y - radius, radius, 0, Math.PI / 2)
+  path.absarc(-x + radius, y - radius, radius, Math.PI / 2, Math.PI)
+  path.absarc(-x + radius, -y + radius, radius, Math.PI, Math.PI * 1.5)
+  return path
+}
+
+/** Le portrait sort de son cadre : buste derrière la traverse du bas, tête devant celle du haut. */
+const framedPortrait: Build = () => {
+  const root = new THREE.Group()
+  const { width, height, bar: side, depth, y } = FRAME
+  const outline = roundedRectangle(new THREE.Shape(), width / 2, height / 2, 0.2)
+  outline.holes.push(roundedRectangle(new THREE.Path(), width / 2 - side, height / 2 - side, 0.09))
+  const bevel = 0.025
+  const frame = new THREE.Mesh(
+    new THREE.ExtrudeGeometry(outline, { depth: depth - bevel * 2, bevelSize: bevel, bevelThickness: bevel, bevelSegments: 5, curveSegments: 20 }),
+    new THREE.MeshStandardMaterial({ color: 0xc4c6ca, metalness: 0.75, roughness: 0.38 }),
+  )
+  frame.position.set(0, y, -depth / 2 + bevel)
+  root.add(frame)
+  const back = new THREE.Mesh(
+    new THREE.PlaneGeometry(width - side, height - side),
+    new THREE.MeshStandardMaterial({ color: 0x8d8d92, roughness: 0.9 }),
+  )
+  back.position.set(0, y, -depth / 2 + 0.03)
+
+  const map = new THREE.Texture()
+  map.colorSpace = THREE.SRGBColorSpace
+  map.anisotropy = 8
+  const loaded = new THREE.ImageLoader().loadAsync(PHOTO.url).then((image) => {
+    map.image = image
+    map.needsUpdate = true
+  })
+  const photoHeight = PHOTO.width * PHOTO.ratio
+  const photo = new THREE.Mesh(
+    new THREE.PlaneGeometry(PHOTO.width, photoHeight).translate(0, photoHeight / 2, 0),
+    new THREE.MeshBasicMaterial({ map, transparent: true, toneMapped: false }), // les couleurs de la photo restent exactes
+  )
+  photo.position.set(0, y - height / 2 + side * 0.6, -0.02)
+  photo.rotation.x = 0.17
+  root.add(back, photo)
+  return {
+    root, size: [2.95, 3.3], yaw: -0.34, loaded, transparent: true,
+    update: ({ progress, pointer }) => {
+      root.rotation.y = lerp(-0.75, 0, smootherstep(progress, 0, 1)) + pointer.x * 0.12
+      root.rotation.x = pointer.y * 0.05
+    },
+  }
+}
+
 export const vignettes = {
+  portrait: framedPortrait,
   team,
   frame: frameTheRequest,
   split: splitTheWork,

@@ -8,7 +8,7 @@ export function ProjectCard({ project, large = false }: { readonly project: Proj
       <div className="overflow-hidden rounded-xl bg-muted">
         <Image
           src={project.image}
-          alt=""
+          alt={`Aperçu du projet ${project.title}`}
           width={1280}
           height={800}
           sizes={large ? "(max-width: 1280px) 100vw, 960px" : "(max-width: 640px) 100vw, 480px"}

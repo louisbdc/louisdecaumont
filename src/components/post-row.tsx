@@ -21,7 +21,7 @@ export function PostRow({ post, heading: Heading = "h2" }: { readonly post: Blog
       {post.cover && (
         <Image
           src={post.cover}
-          alt=""
+          alt={post.coverAlt ?? post.title}
           width={1080}
           height={720}
           sizes="(max-width: 768px) 100vw, 300px"

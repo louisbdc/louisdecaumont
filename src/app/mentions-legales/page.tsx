@@ -1,8 +1,9 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { Breadcrumb } from "@/components/breadcrumb"
 
 export const metadata: Metadata = {
-  title: "Mentions légales & Confidentialité — Louis de Caumont",
+  title: "Mentions légales & Confidentialité | Louis de Caumont",
   description:
     "Mentions légales et politique de confidentialité du site louisdecaumont.fr. Informations sur la collecte et le traitement des données personnelles.",
   alternates: { canonical: "/mentions-legales" },
@@ -23,7 +24,10 @@ export default function MentionsLegales() {
               Éditeur du site
             </h2>
             <p>
-              Louis de Caumont — Développeur web freelance
+              <Link href="/a-propos" className="text-foreground underline underline-offset-4">
+                Louis de Caumont
+              </Link>
+              , développeur web freelance
               <br />
               Email : l2caumont@gmail.com
               <br />

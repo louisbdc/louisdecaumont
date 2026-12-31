@@ -300,7 +300,7 @@ export function MethodPage() {
               <Link href={`/projets/${slug}`} className="group block">
                 <Image
                   src={projectImages.get(slug) ?? "/og-image.png"}
-                  alt=""
+                  alt={`Aperçu du projet ${title}`}
                   width={1280}
                   height={800}
                   sizes="(max-width: 640px) 100vw, 600px"

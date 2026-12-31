@@ -22,7 +22,7 @@ export function JourneySection() {
                     <Link href={`/projets/${project.slug}`} className="group block text-muted-foreground hover:text-foreground">
                       <Image
                         src={project.image}
-                        alt=""
+                        alt={`Aperçu du projet ${project.title}`}
                         width={1280}
                         height={800}
                         sizes="(max-width: 640px) 50vw, 200px"

@@ -100,7 +100,7 @@ export default function ModelisationPage() {
                 <Link href={href} className="group block">
                   <Image
                     src={image}
-                    alt=""
+                    alt={`Aperçu : ${title}`}
                     width={1280}
                     height={800}
                     sizes="(max-width: 640px) 100vw, 600px"

@@ -5,12 +5,12 @@ import { PageHero } from "@/components/page-hero"
 import { PostRow } from "@/components/post-row"
 
 export const metadata: Metadata = {
-  title: "Blog Dev Web, SEO & Performance — Louis de Caumont",
+  title: "Blog : développement web, Next.js et SEO | Louis de Caumont",
   description:
     "Articles sur le développement web, Next.js, React, SEO et la création de sites performants. Guides pratiques pour entrepreneurs et décideurs.",
   alternates: { canonical: "/blog" },
   openGraph: {
-    title: "Blog Dev Web, SEO & Performance — Louis de Caumont",
+    title: "Blog : développement web, Next.js et SEO | Louis de Caumont",
     description:
       "Articles sur le développement web, Next.js, React, SEO et la création de sites performants.",
     type: "website",
