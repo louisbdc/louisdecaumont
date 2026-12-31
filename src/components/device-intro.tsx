@@ -160,7 +160,9 @@ export function DeviceIntro({ children }: Readonly<{ children: React.ReactNode }
     intro.addEventListener("change", restart)
     phone.addEventListener("change", restart)
 
-    const reveal = () => {
+    // Au clavier seulement : à la souris, la page bougerait sous le clic, qui serait perdu.
+    const reveal = ({ target }: FocusEvent) => {
+      if (!(target as Element).matches(":focus-visible")) return
       if (!intro.matches || track.dataset.phase === "in" || track.dataset.phase === "off") return
       window.scrollTo({ top: trackEnd(track, stage), behavior: "instant" })
     }

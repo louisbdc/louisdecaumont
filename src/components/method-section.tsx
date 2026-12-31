@@ -36,7 +36,7 @@ export function MethodSection() {
     const setPart = (part: HTMLElement, opacity: number) => {
       part.style.opacity = String(opacity)
       // Invisible mais atteignable au clavier : le focus fait défiler jusqu'au texte.
-      part.style.pointerEvents = opacity > 0.5 ? "auto" : "none"
+      part.style.pointerEvents = opacity > 0.1 ? "auto" : "none"
     }
     const placeTexts = (t: number, timeline: typeof Timeline, spots: readonly { x: number; y: number }[]) => {
       setPart(title, t < 0.02 ? 1 : window01(t, -1, 0.1))
@@ -93,9 +93,9 @@ export function MethodSection() {
       },
     })
 
-    // Au clavier, le lien n'est visible qu'à la fin : on y va.
-    const reveal = () => {
-      if (root.dataset.mode !== "3d") return
+    // Au clavier, le lien n'est visible qu'à la fin : on y va. Pas à la souris : la page bougerait sous le clic, qui serait perdu.
+    const reveal = ({ target }: FocusEvent) => {
+      if (root.dataset.mode !== "3d" || !(target as Element).matches(":focus-visible")) return
       window.scrollTo({ top: root.offsetTop + root.offsetHeight - canvas.clientHeight, behavior: "instant" })
     }
     root.addEventListener("focusin", reveal)
