@@ -32,8 +32,7 @@ export default function ProjectsPage() {
     <>
       <PageHero compact image="projets" title="Mes projets, année par année" breadcrumb={[{ label: "Projets" }]}>
         <p>
-          Des sites pour des clients, des boutiques, des applications et des outils que j&apos;ai faits pour
-          moi. Chaque page raconte pourquoi le projet existe et ce que j&apos;y ai fait.
+          Des sites, des boutiques, des applications et des outils. Chaque page raconte pourquoi le projet existe et ce que j&apos;y ai fait.
         </p>
         <nav aria-label="Aller à une année" className="mt-8 flex gap-3">
           {years.map(({ year }) => (

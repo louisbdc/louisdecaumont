@@ -40,7 +40,7 @@ const YEAR_SUMMARIES: Readonly<Record<string, string>> = {
   "2026":
     "Je lance davantage de choses par moi-même : des applications natives, des outils pour mon propre usage, des boutiques en ligne. Le Carnet en Ligne et les sites déjà livrés continuent en parallèle.",
   "2025":
-    "Fin d'Epitech et premiers sites pour des clients. Je découvre que mettre un site en ligne ne suffit pas : il faut aussi qu'on le trouve. Le Carnet en Ligne devient mon projet principal.",
+    "Fin d'Epitech et premiers sites en ligne. Je découvre que mettre un site en ligne ne suffit pas : il faut aussi qu'on le trouve. Le Carnet en Ligne devient mon projet principal.",
   "2024":
     "Encore étudiant, j'apprends Flutter sur une vraie application, avec de vrais utilisateurs.",
 }

@@ -63,8 +63,14 @@ export function Footer() {
               Développeur web et mobile freelance à Lyon.
             </p>
             <a
+              href="tel:+33769836782"
+              className="mt-4 block w-fit py-2 text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground"
+            >
+              07 69 83 67 82
+            </a>
+            <a
               href="mailto:l2caumont@gmail.com"
-              className="mt-4 inline-block py-2 text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground"
+              className="block w-fit py-2 text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground"
             >
               l2caumont@gmail.com
             </a>

@@ -166,11 +166,13 @@ export default function RootLayout({
               url: "https://louisdecaumont.fr",
               image: "https://louisdecaumont.fr/og-image.png",
               email: "l2caumont@gmail.com",
+              telephone: "+33769836782",
               logo: "https://louisdecaumont.fr/logo.png",
               identifier: { "@type": "PropertyValue", propertyID: "SIRET", value: "92985203600011" },
               contactPoint: {
                 "@type": "ContactPoint",
                 contactType: "Demande de devis",
+                telephone: "+33769836782",
                 email: "l2caumont@gmail.com",
                 url: "https://louisdecaumont.fr/contact",
                 availableLanguage: "French",

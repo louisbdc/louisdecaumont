@@ -104,7 +104,7 @@ const examples: readonly { readonly slug: string; readonly title: string; readon
   {
     slug: "sparkhub",
     title: "SparkHub",
-    text: "L'outil de suivi que j'ai construit pour mes clients. Claude y lit les demandes et leurs captures, et une demande ne passe en relecture qu'une fois la correction prouvée.",
+    text: "L'outil de suivi que j'ai construit pour mes projets. Claude y lit les demandes et leurs captures, et une demande ne passe en relecture qu'une fois la correction prouvée.",
   },
   {
     slug: "multi-gmail",

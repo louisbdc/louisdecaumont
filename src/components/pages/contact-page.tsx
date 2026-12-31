@@ -2,7 +2,7 @@
 
 import { buttonClass, PageHero } from "@/components/page-hero"
 import { useState, useRef, type ComponentType, type SVGProps, type FormEvent } from "react"
-import { Mail, ArrowUpRight, MapPin, Clock, Loader2, CheckCircle, AlertCircle } from "lucide-react"
+import { Mail, Phone, ArrowUpRight, MapPin, Clock, Loader2, CheckCircle, AlertCircle } from "lucide-react"
 import emailjs from "@emailjs/browser"
 
 function GithubIcon(props: SVGProps<SVGSVGElement>) {
@@ -31,6 +31,12 @@ interface ContactLink {
 }
 
 const contactLinks: readonly ContactLink[] = [
+  {
+    icon: Phone,
+    label: "Téléphone",
+    value: "07 69 83 67 82",
+    href: "tel:+33769836782",
+  },
   {
     icon: Mail,
     label: "Email",

@@ -10,7 +10,7 @@ export function Hero() {
           Louis de Caumont, développeur web et mobile à Lyon
         </h1>
         <p className="mt-6 max-w-xl text-xl leading-relaxed text-foreground/80">
-          Je construis des sites, des boutiques et des applications, pour des clients et pour moi.
+          Je construis des sites, des boutiques et des applications.
           Ici, je raconte pourquoi chacun existe et ce qu&apos;il a fallu résoudre.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">

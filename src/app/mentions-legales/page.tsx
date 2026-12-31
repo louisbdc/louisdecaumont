@@ -29,6 +29,10 @@ export default function MentionsLegales() {
               </Link>
               , développeur web freelance
               <br />
+              6 allée du Ruisseau de Ribbes, 69160 Tassin-la-Demi-Lune
+              <br />
+              Téléphone : 07 69 83 67 82
+              <br />
               Email : l2caumont@gmail.com
               <br />
               SIRET : 92985203600011
@@ -78,7 +82,7 @@ export default function MentionsLegales() {
               Liens externes
             </h2>
             <p>
-              Ce site contient des liens vers des sites tiers (projets clients,
+              Ce site contient des liens vers des sites tiers (projets,
               réseaux sociaux, outils). Louis de Caumont ne peut être tenu
               responsable du contenu de ces sites externes ni de leurs
               pratiques en matière de protection des données personnelles.

@@ -67,7 +67,7 @@ const questions: readonly FAQ[] = [
   {
     question: "Travaillez-vous seulement avec des clients de Lyon ?",
     answer:
-      "Non. Je travaille à distance partout en France, avec un point chaque semaine en visio. J'ai aussi travaillé pour des clients à Paris, en Belgique et en Suisse. Dans la région lyonnaise, on peut se rencontrer.",
+      "Non. Je travaille à distance partout en France, avec un point chaque semaine en visio. Dans la région lyonnaise, on peut se rencontrer.",
   },
   {
     question: "Travaillez-vous au tarif journalier ou au forfait ?",
@@ -105,7 +105,7 @@ export function AboutPage() {
           <div className="mt-6 max-w-2xl space-y-4 text-lg leading-relaxed text-foreground/80">
             <p>
               J&apos;ai étudié à Epitech, et j&apos;ai commencé à travailler sur de vraies applications avant
-              d&apos;avoir fini. Depuis 2024, j&apos;ai mené {projects.length} projets, pour des clients et pour moi.
+              d&apos;avoir fini. Depuis 2024, j&apos;ai mené {projects.length} projets.
             </p>
             <p>
               Un site doit charger vite, se trouver sur Google et dire clairement ce que vous faites. Avant de

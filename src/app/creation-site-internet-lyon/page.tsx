@@ -133,7 +133,7 @@ const faq = [
   {
     question: "Peut-on se rencontrer à Lyon ?",
     answer:
-      "Oui, un rendez-vous dans la région lyonnaise est possible. Le reste du projet se passe à distance, avec un point chaque semaine en visio. J'ai aussi travaillé pour des clients à Paris, en Belgique et en Suisse.",
+      "Oui, un rendez-vous dans la région lyonnaise est possible. Le reste du projet se passe à distance, avec un point chaque semaine en visio.",
   },
   {
     question: "Comment se passe le paiement ?",

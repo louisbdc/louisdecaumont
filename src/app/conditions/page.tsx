@@ -42,7 +42,7 @@ export default function Conditions() {
   return (
     <TextPage
       title="Conditions"
-      intro="Les règles sont les mêmes pour tous mes clients. Le devis signé précise celles de votre projet et fait foi."
+      intro="Les règles sont les mêmes pour tous les projets. Le devis signé précise celles de votre projet et fait foi."
       sections={sections}
     />
   )
