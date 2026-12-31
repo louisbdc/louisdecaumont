@@ -24,7 +24,7 @@ const clamp = (value: number, min: number, max: number) => Math.min(max, Math.ma
 
 /** Un seul moteur 3D pour tous les petits objets de la page : chaque image est recopiée dans son canvas. */
 function createStage() {
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" })
+  const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" })
   renderer.debug.checkShaderErrors = false // la vérification bloque la page
   renderer.toneMapping = THREE.ACESFilmicToneMapping
   renderer.setClearColor(0x050505)
@@ -77,11 +77,8 @@ function createStage() {
 
     renderer.setViewport(0, 0, width, height)
     renderer.setScissor(0, 0, width, height)
-    renderer.setClearAlpha(vignette.transparent ? 0 : 1)
     renderer.render(item.scene, camera)
-    if (vignette.transparent) context.clearRect(0, 0, width, height)
     context.drawImage(renderer.domElement, 0, buffer.height - height, width, height, 0, 0, width, height)
-    canvas.dataset.drawn = ""
   }
 
   const tick = (now: number) => {
@@ -117,9 +114,9 @@ function createStage() {
   renderer.domElement.addEventListener("webglcontextlost", onLost)
 
   const add = (canvas: HTMLCanvasElement, name: VignetteName) => {
-    const vignette = vignettes[name](materials)
-    const context = canvas.getContext("2d", { alpha: vignette.transparent ?? false })
+    const context = canvas.getContext("2d", { alpha: false })
     if (!context) throw new Error("Canvas 2D indisponible")
+    const vignette = vignettes[name](materials)
     const scene = new THREE.Scene()
     scene.environment = studio.texture
     scene.add(vignette.root)
@@ -132,7 +129,7 @@ function createStage() {
     castShadows(vignette.root, key, 4)
     const item: Item = { canvas, context, vignette, scene, visible: false, ready: false, progress: null, actedAt: null, pointer: { x: 0, y: 0 } }
     items.set(canvas, item)
-    Promise.all([renderer.compileAsync(scene, camera), vignette.loaded])
+    renderer.compileAsync(scene, camera)
       .then(() => {
         item.ready = true
         if (items.has(canvas)) wake()

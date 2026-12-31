@@ -1,5 +1,5 @@
+import Image from "next/image"
 import Link from "next/link"
-import { Portrait } from "@/components/portrait"
 import { buttonClass } from "@/components/page-hero"
 import { Breadcrumb } from "@/components/breadcrumb"
 
@@ -79,7 +79,15 @@ export function AboutPage() {
             </p>
           </div>
         </div>
-        <Portrait className="w-full max-w-80 md:max-w-none" />
+        <Image
+          src="/louis-de-caumont-2026.webp"
+          alt="Louis de Caumont"
+          width={800}
+          height={934}
+          preload
+          sizes="(max-width: 768px) 60vw, 400px"
+          className="w-60 md:w-full"
+        />
       </header>
       </div>
       <div className="mx-auto max-w-7xl px-6 pb-28">

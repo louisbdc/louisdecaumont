@@ -1,10 +1,10 @@
+import Image from "next/image"
 import Link from "next/link"
 import { buttonClass } from "@/components/page-hero"
-import { Portrait } from "@/components/portrait"
 
 export function Hero() {
   return (
-    <section className="mx-auto grid max-w-7xl items-center gap-10 px-6 pt-32 pb-20 md:grid-cols-[1fr_340px] md:gap-12 lg:grid-cols-[1fr_440px] md:pt-44 md:pb-28">
+    <section className="mx-auto grid max-w-7xl items-center gap-10 px-6 pt-32 pb-20 md:grid-cols-[1fr_300px] md:gap-16 md:pt-44 md:pb-28">
       <div>
         <h1 className="max-w-3xl text-4xl font-bold leading-[1.02] tracking-[-0.035em] text-foreground sm:text-6xl lg:text-7xl">
           Louis de Caumont, développeur web et mobile à Lyon
@@ -28,7 +28,14 @@ export function Hero() {
           </Link>
         </div>
       </div>
-      <Portrait className="w-full max-w-72 md:max-w-none" />
+      <Image
+        src="/louis-de-caumont-2026.webp"
+        alt="Louis de Caumont"
+        width={280}
+        height={327}
+        preload
+        className="w-44 rounded-lg md:w-full"
+      />
     </section>
   )
 }
