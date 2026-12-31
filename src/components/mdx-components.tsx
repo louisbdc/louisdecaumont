@@ -29,6 +29,17 @@ export const mdxComponents = {
         />
       )
     }
+    // Un fichier n'est pas une page : Link essaierait de le précharger.
+    if (href?.startsWith("/downloads/")) {
+      return (
+        <a
+          href={href}
+          download
+          className="font-medium text-foreground underline decoration-foreground/30 underline-offset-4 transition-colors duration-200 hover:decoration-foreground"
+          {...props}
+        />
+      )
+    }
     return (
       <Link
         href={href ?? "#"}
