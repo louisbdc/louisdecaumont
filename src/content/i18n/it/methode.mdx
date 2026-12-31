@@ -1,0 +1,88 @@
+---
+slug: "metodo"
+title: "Sviluppare con agenti IA: il mio metodo"
+heading: "Sviluppare con agenti IA"
+description: "Come sviluppo siti e app con agenti IA: sei fasi, tre revisori, test scritti per rompere il codice e regole scritte. Nulla va online senza decisione umana."
+intro: "Un agente IA sbaglia con la stessa sicurezza con cui ha ragione. Per questo ho costruito intorno un metodo."
+image: "freelance"
+vignette: "team"
+related: ["a-propos", "services/application-web-sur-mesure", "services/application-mobile", "creation-site-internet-lyon"]
+contactTitle: "Che cosa cambia per il suo sito"
+contactText: "Il ritmo di una piccola squadra, una sola persona con cui parlare e un codice che resta suo. Mi descriva il progetto."
+faq:
+  - question: "Come si svolge uno sviluppo con agenti IA?"
+    answer: "In sei fasi: definire la richiesta, dividerla in compiti, scrivere e testare il codice, farlo rileggere, verificare sullo schermo e pubblicare dopo una decisione umana."
+  - question: "Chi rilegge il codice generato da un’IA?"
+    answer: "Altri agenti che non l’hanno scritto: un critico, un guastatore e un collaudatore, secondo il tipo di modifica. Ogni difetto segnalato viene verificato prima di essere corretto."
+  - question: "Come si testa il codice generato da un’IA?"
+    answer: "Con test scritti per farlo fallire. Un test che passa al primo colpo non prova nulla: allora si rovina il codice di proposito e si controlla che il test fallisca."
+  - question: "Quali limiti ha un agente IA?"
+    answer: "Nessuna email parte da un computer di sviluppo, nulla si scrive nei dati di produzione senza richiesta esplicita, i comandi distruttivi sono bloccati e le password restano fuori dal codice."
+---
+
+## Sei fasi, dalla richiesta alla pubblicazione
+
+1. **Definire la richiesta.** Che cosa deve cambiare, per chi, e da che cosa si vedrà che è riuscito.
+2. **Dividere in compiti.** Una richiesta diventa più compiti piccoli, ognuno con il suo agente, il suo ramo e la sua copia del progetto. Due agenti non toccano mai gli stessi file nello stesso momento.
+3. **Scrivere e testare.** L’agente scrive il codice e i test, poi li esegue.
+4. **Rileggere il codice.** Altri agenti, che non l’hanno scritto, cercano che cosa non va. Ogni difetto viene verificato prima di essere corretto.
+5. **Verificare sullo schermo.** Il percorso reale viene eseguito nell’app, su computer e telefono, compresi schermata vuota e accesso negato: una pagina può rispondere senza errori e non mostrare nulla.
+6. **Pubblicare.** Nulla parte senza una decisione umana. Ciò che è approvato passa prima da una versione di prova.
+
+## Tre agenti rileggono il codice scritto dall’IA
+
+Chi ha scritto il codice ne vede male i difetti. Vale anche per un’IA.
+
+<Columns>
+<Column title="Il critico">
+Legge senza modificare nulla. Per ogni difetto deve indicare uno scenario concreto in cui qualcosa si rompe.
+</Column>
+<Column title="Il guastatore">
+Scrive test ostili e fa la parte dell’utente frettoloso, maldestro o malintenzionato.
+</Column>
+<Column title="Il collaudatore">
+Apre l’applicazione, segue il percorso, controlla il database e riferisce ciò che ha visto.
+</Column>
+</Columns>
+
+| Modifica | Revisione |
+|---|---|
+| Diritti di accesso, pagamenti, dati personali, email, cancellazioni | Tutti e tre |
+| Una schermata o un comportamento che cambia | Critico e collaudatore |
+| Un testo o uno stile | Una semplice rilettura |
+
+## Test scritti per rompere il codice
+
+- **Doppio clic.** Su «Salva», o il tasto indietro a metà di un modulo.
+- **Accenti.** Accenti, legature come «Œ» e i due tipi di apostrofo.
+- **Mezzanotte.** Mezzanotte a Parigi, mentre il server vive in tempo universale.
+- **Zero risultati.** Oppure una divisione per zero che mostra un numero falso senza errore.
+- **Due schede.** Due schede del browser aperte sullo stesso record.
+- **Curiosi.** L’identificativo di un altro cliente digitato a mano nell’indirizzo.
+
+Il repository di Le Carnet en Ligne conta oltre 4.000 file di test. Più di 1.200 sono stati scritti solo per far fallire il codice.
+
+## Che cosa gli agenti IA non possono fare
+
+- Nessuna email parte da un computer di sviluppo, nemmeno «solo per provare».
+- Lì le operazioni pianificate sono disattivate.
+- Nulla si scrive nei dati di produzione senza richiesta esplicita.
+- Uno script blocca i comandi distruttivi prima che vengano eseguiti.
+- Password e chiavi restano fuori dal codice.
+
+## Regole di codice scritte in ogni progetto
+
+Ogni repository contiene un file di regole che l’agente legge prima di cominciare. Quando un bug arriva in produzione diventa una regola, per non ripresentarsi.
+
+- **Pensare prima di scrivere codice.** Dichiarare le ipotesi. Se la richiesta si può intendere in due modi, chiedere invece di decidere in silenzio.
+- **Il minimo che risolve il problema.** Nessuna opzione o funzione non richiesta. Se esiste una soluzione più semplice, proporla.
+- **Modifiche chirurgiche.** Toccare solo il necessario e seguire lo stile esistente. Un difetto incontrato per strada si segnala, non si corregge di nascosto.
+- **Un successo verificabile.** Un bug si riproduce prima con un test che fallisce. Quando il test passa, il bug è corretto.
+
+Su [Le Carnet en Ligne](/projets/le-carnet-en-ligne) una ventina di documenti descrive inoltre ogni funzione: dove sta il codice, come funziona, quali trappole evitare. Se la funzione cambia, il documento cambia lo stesso giorno.
+
+## Quattro progetti sviluppati così
+
+<Projects names="vauvel, oya, sparkhub, multi-gmail" />
+
+Su Vauvel una pagina punta a una sola ricerca Google, e se un titolo supera la lunghezza prevista il sito si rifiuta di compilare. In OYA il negozio e lo strumento di spedizione condividono alcuni file: alla minima differenza la pubblicazione si ferma. In SparkHub Claude legge richieste e schermate, e una richiesta passa in revisione solo dopo che la correzione è provata. Multi-Gmail è lo strumento che mi mancava e che mi sono costruito.

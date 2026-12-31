@@ -1,0 +1,169 @@
+---
+slug: "why-is-my-website-slow"
+title: "Why is your website slow? Website speed optimisation in 2026"
+seoTitle: "Why is my website so slow? Causes and fixes"
+description: "Seven common causes of a slow website, how to find them with PageSpeed and Lighthouse, and what website speed optimisation costs."
+keywords: ["website speed optimisation", "why is my website slow", "slow website", "how to speed up a website", "page speed"]
+coverAlt: "Bright white wall with a dark open door, a picture of a way through to a fix for a slow website"
+faq:
+  - question: "What loading time is acceptable in 2026?"
+    answer: "Under 2.5 seconds for Largest Contentful Paint on mobile, which is Google's threshold. Under 1.5 seconds is excellent. Beyond 4 seconds, many visitors leave before they see your content."
+  - question: "How do I know if my website is slow?"
+    answer: "Three free tools: PageSpeed Insights, Lighthouse in Chrome DevTools and the Core Web Vitals report in Search Console. The most reliable for real experience is the last, based on actual visitors over 28 days."
+  - question: "Why is my WordPress site still slow with caching plugins?"
+    answer: "Caching plugins help but do not fix the root cause. A site with 25 plugins, a bloated database, poor queries and a badly coded theme stays slower than a static Next.js site."
+  - question: "Should I optimise or rebuild?"
+    answer: "If LCP is between 2.5 and 4 seconds and the site is under five years old, optimising pays off (€1,000 to €3,000). Beyond 5 seconds, or with outdated technology (PHP 7, jQuery, an ageing theme), a rebuild is quicker and lasts longer."
+  - question: "How does speed affect my sales?"
+    answer: "In online retail, a slower page usually means fewer sales. The longer the wait, the more buyers give up."
+  - question: "How does Google measure speed?"
+    answer: "With Core Web Vitals: LCP (perceived speed), INP (responsiveness, which replaced FID) and CLS (visual stability). They have been ranking factors since 2021."
+  - question: "Is my host to blame?"
+    answer: "Partly. Cheap shared hosting can easily add 1 to 2 seconds of server response time. Moving to Vercel, Netlify or a dedicated server can cut it sharply. But a host cannot fix badly written code."
+  - question: "What does speed optimisation cost?"
+    answer: "Between €1,000 and €5,000 for targeted work (images, CSS and JavaScript, caching, hosting). Beyond that, a rebuild (€4,000 to €15,000) brings longer-lasting results."
+  - question: "Which tools do you use?"
+    answer: "PageSpeed Insights and Lighthouse for diagnosis, WebPageTest for deeper analysis. On Next.js projects I use the built-in image optimisation, code splitting, link prefetching and Vercel's edge network."
+---
+
+A slow website almost always has one of three causes: images that are too heavy, too many scripts or plugins, or weak hosting. Website speed optimisation starts with a free measurement in PageSpeed Insights: if the main content takes over 2.5 seconds on mobile, something needs fixing.
+
+Slowness creeps in. A plugin here, a tracking tool there, a large photo, and two years later visitors leave before seeing the page.
+
+In this article:
+
+- **How to measure** your speed
+- **Seven common causes** in 2026
+- **Fixes** for each, with costs
+- **Whether to optimise or rebuild**
+
+## How to measure your speed
+
+### PageSpeed Insights
+
+Go to `https://pagespeed.web.dev/`, enter your address and wait 30 seconds. You get a score out of 100 for mobile and desktop, plus Core Web Vitals.
+
+- 90 or more: excellent
+- 50 to 89: room to improve
+- Under 50: serious, a [redesign](/blog/refonte-site-web) or heavy optimisation is needed
+
+### Lighthouse
+
+Built into Chrome: right-click, Inspect, Lighthouse tab, generate report. It shows exactly which files slow the page and by how many milliseconds.
+
+### Google Search Console
+
+The most reliable of the three. The Core Web Vitals report shows the share of good, needs improvement and poor pages over 28 days, from real Chrome data. This is what Google uses for ranking. If over 25% of mobile pages are poor, you have an SEO problem.
+
+## Seven common causes
+
+In rough order of frequency.
+
+### 1. Unoptimised images
+
+**Sign:** LCP over 4 seconds, images appearing in stages. A 4,000 by 3,000 pixel JPEG weighs 2 to 4MB and takes 2 to 4 seconds on 4G.
+
+**Fix:** compress (TinyPNG, Squoosh), convert to WebP or AVIF (much lighter), serve responsive sizes, lazy load anything off screen.
+
+**Cost:** €200 to €800 for 50 to 200 images.
+
+### 2. Too many WordPress plugins
+
+**Sign:** the site gets slower over time despite caching. With many plugins, a visit can load a great many files.
+
+**Fix:** check which are really used, remove the rest, replace heavy ones with light custom code, switch off their files where not needed (Asset CleanUp).
+
+**Cost:** €800 to €2,000 for audit and clean-up.
+
+### 3. Weak hosting
+
+**Sign:** server response (TTFB) over 1 second. Cheap shared [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh) splits one server between hundreds of sites.
+
+**Fix:** move to Vercel (Pro plan at US$20 a month for a business site), to tuned hosting such as OVHcloud Performance or Cloudways (€50 to €200 a month), or for large sites to a dedicated server or Kubernetes (€200 to €1,000 a month). Check the current rate with the host.
+
+### 4. Heavy JavaScript
+
+**Sign:** INP over 200ms, the page freezing on the first click. Loading 500KB of JavaScript per page is painful on cheap phones.
+
+**Fix:** code splitting, removing dead code, lazy loading, dropping unused libraries (jQuery, Underscore, Moment.js).
+
+**Cost:** €1,500 to €4,000. Next.js does much of this by default.
+
+### 5. Render-blocking CSS
+
+**Sign:** a blank page for 1 to 2 seconds.
+
+**Fix:** inline the CSS for the first screen, defer the rest, remove unused plugin styles, minify and use Brotli compression.
+
+**Cost:** €500 to €1,500.
+
+### 6. Badly loaded fonts
+
+**Sign:** text shows in a system font, then visibly switches.
+
+**Fix:** host fonts yourself (`next/font` in Next.js), preload the main one, use `font-display: swap`, use fewer fonts.
+
+**Cost:** €200 to €500.
+
+### 7. Too many third-party scripts
+
+**Sign:** the site slows after each new marketing tool. Each one adds to the wait.
+
+**Fix:** keep only the useful ones, delay the rest, use server-side Google Tag Manager, swap heavy chat tools (Intercom, Zendesk) for light ones (Crisp, Tawk).
+
+**Cost:** €500 to €1,500.
+
+**Recognise several signs?** [Let's talk, free of charge](/contact), before you pay to fix the wrong problem.
+
+## WordPress and Next.js
+
+| Measure | Average WordPress | Static Next.js |
+|---|---|---|
+| Server response (TTFB) | Often slow | Usually fast |
+| Mobile LCP | Often slow | Usually fast |
+| INP | Often average | Usually good |
+| Mobile PageSpeed score | Often low | Often high |
+| Technical maintenance | €500 to €2,000 a year | €0 to €240 a year |
+
+WordPress builds each page on request from a database, while Next.js serves ready-made HTML. More in [Next.js vs WordPress](/blog/next-js-vs-wordpress).
+
+## Optimise or rebuild?
+
+### Optimise if
+
+- LCP is between 2.5 and 4 seconds
+- PageSpeed score is 50 to 80
+- The technology is current (PHP 8, little jQuery)
+- Budget is tight and no redesign is planned
+
+**Investment: €1,000 to €3,000.** This is often enough to get [Core Web Vitals](/blog/core-web-vitals-2026) into the green.
+
+### Rebuild if
+
+- LCP is over 4 seconds
+- PageSpeed score is under 50
+- The technology is outdated (PHP 7, a five-year-old theme, lots of jQuery)
+- You also want a new design
+
+**Investment: €4,000 to €15,000.** The aim is to stay in the green for the next five years.
+
+The procedure is set out in [how to migrate from WordPress to Next.js](/blog/migrer-wordpress-vers-next-js).
+
+## What a slow site costs
+
+Visitors who wait leave more often, and those who leave do not buy. To measure the effect on your site, compare sales before and after.
+
+## What I offer
+
+Speed is part of every project I deliver. These are my targets:
+
+- A mobile PageSpeed score above 90
+- LCP under 1.5 seconds on 4G
+- Green Core Web Vitals on every page
+- A documented Lighthouse audit at handover
+
+To improve an existing site, or compare that with a rebuild, see [website design and development in Lyon](/creation-site-internet-lyon).
+
+---
+
+**Slow site, falling sales?** A free 30-minute call to find the cause and estimate what optimisation would bring. [Get in touch](/contact).

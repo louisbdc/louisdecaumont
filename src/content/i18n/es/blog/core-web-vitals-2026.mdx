@@ -1,0 +1,167 @@
+---
+slug: "core-web-vitals"
+title: "Core Web Vitals en 2026: guía completa para estar en verde"
+seoTitle: "Core Web Vitals 2026: guía completa"
+description: "Core Web Vitals en 2026: LCP, INP y CLS. Cómo medirlos, entenderlos y mantenerlos en verde en PageSpeed Insights y en Google Search Console."
+keywords: ["core web vitals", "métricas web principales", "optimizar LCP", "optimizar velocidad web", "INP y CLS"]
+coverAlt: "Arquitectura moderna de curvas blancas, imagen de la fluidez de una web optimizada"
+faq:
+  - question: "¿Qué son las Core Web Vitals?"
+    answer: "Son tres métricas de Google sobre la experiencia real de los usuarios: LCP (velocidad de carga percibida), INP (respuesta a las interacciones) y CLS (estabilidad visual). Desde 2021 influyen en el posicionamiento."
+  - question: "¿Qué valores hay que alcanzar?"
+    answer: "LCP de menos de 2,5 segundos, INP de menos de 200 milisegundos y CLS por debajo de 0,1, en el 75 % de las cargas. Si solo la mitad de tus visitas tiene buen LCP, Search Console marca la página como «Necesita mejorar»."
+  - question: "¿Por qué Lighthouse sale bien y Search Console mal?"
+    answer: "Lighthouse mide en laboratorio, con red y procesador simulados. Search Console usa datos de usuarios reales de los últimos 28 días. Una web rápida en pruebas puede ser lenta en un móvil modesto con mala cobertura. Mandan los datos reales."
+  - question: "¿Qué cambió al sustituir FID por INP en 2024?"
+    answer: "INP mide el retraso de todas las interacciones, no solo de la primera. Representa mejor la experiencia y suele exigir optimizar más el JavaScript."
+  - question: "¿Cómo optimizo el LCP?"
+    answer: "Optimiza la imagen o el bloque principal, responde desde el servidor en menos de 200 ms y precarga los recursos críticos. En Next.js, el componente <Image priority> y el renderizado estático hacen casi todo el trabajo."
+  - question: "¿Cómo optimizo el INP?"
+    answer: "Reduce el JavaScript innecesario, retrasa los scripts de terceros (Google Tag Manager, chats, analítica) y usa useDeferredValue o startTransition en las interacciones pesadas de React."
+  - question: "¿Cómo optimizo el CLS?"
+    answer: "Declara siempre las dimensiones de imágenes e iframes, reserva espacio para avisos y anuncios y no insertes contenido encima del que ya se ve. Suele ser la métrica más fácil de corregir."
+  - question: "¿Puede WordPress aprobar las Core Web Vitals?"
+    answer: "Sí, con buen alojamiento, tema ligero, pocos plugins y caché bien ajustada, aunque cada actualización puede estropearlo. Con Next.js estático en Vercel suelen estar en verde de serie."
+  - question: "¿Cuánto se tarda en ponerse en verde?"
+    answer: "En una web moderna mal ajustada, de 1 a 3 días de trabajo suelen dar una mejora clara. En un WordPress antiguo con problemas de fondo, de 1 a 2 semanas como mínimo, o un rediseño completo."
+---
+
+Las Core Web Vitals son tres medidas de Google: cuánto tarda en verse el contenido principal (LCP), cuánto tarda en responder la página (INP) y cuánto se mueve al cargar (CLS). Para estar en verde: menos de 2,5 segundos, menos de 200 milisegundos y menos de 0,1.
+
+Cuentan para el posicionamiento desde 2021. INP sustituyó a FID en marzo de 2024.
+
+## Las tres métricas
+
+### LCP (Largest Contentful Paint)
+
+**Qué mide:** cuánto tarda en aparecer el elemento principal (imagen, título, vídeo).
+
+- Bueno: menos de 2,5 segundos
+- Mejorable: de 2,5 a 4 segundos
+- Malo: más de 4 segundos
+
+Es la velocidad que percibe el usuario. Si ve el contenido en 1 segundo, la web le parece rápida.
+
+### INP (Interaction to Next Paint)
+
+**Qué mide:** el tiempo entre un clic, toque o pulsación y la respuesta en pantalla.
+
+- Bueno: menos de 200 milisegundos
+- Mejorable: de 200 a 500 ms
+- Malo: más de 500 ms
+
+Una web que tarda 600 ms en reaccionar parece rota. FID solo medía la primera interacción; INP las mide todas.
+
+### CLS (Cumulative Layout Shift)
+
+**Qué mide:** cuánto se desplazan los elementos sin que lo pidas.
+
+- Bueno: menos de 0,1
+- Mejorable: de 0,1 a 0,25
+- Malo: más de 0,25
+
+Un texto que salta o un botón que se mueve justo al pulsarlo molestan mucho.
+
+## Laboratorio frente a datos reales
+
+El error más común es creer que Lighthouse muestra las métricas reales.
+
+**Las pruebas de laboratorio** simulan un móvil de gama media con 4G estable. Se pueden repetir, pero no representan a tus visitantes.
+
+**Los datos reales** (Search Console, CrUX) vienen de usuarios de los últimos 28 días. Son los que Google usa para posicionar.
+
+| Herramienta | Tipo | Uso |
+|---|---|---|
+| Lighthouse en Chrome | Laboratorio | Diagnóstico puntual |
+| PageSpeed Insights | Ambos | Visión general |
+| Search Console, Métricas web principales | Reales | Referencia oficial |
+| Chrome User Experience Report | Reales | Datos en bruto |
+
+Nunca des una web por aprobada sin mirar los datos reales. Un 100 en Lighthouse no garantiza nada.
+
+**¿Muchas páginas en «Malo»?** [Hablémoslo sin coste](/contact). En media hora buscamos juntos la causa.
+
+## Cinco mejoras para el LCP
+
+### 1. Optimizar la imagen principal
+
+Muy a menudo, el LCP es una imagen. Conviértela a WebP o AVIF (pesa bastante menos), sirve varios tamaños con `srcset` y usa `<Image priority>` en Next.js.
+
+### 2. Acelerar la respuesta del servidor
+
+Más de 600 ms arruinan el LCP. Usa un [alojamiento](/blog/hebergement-vercel-vs-netlify-vs-ovh) rápido, genera las páginas de forma estática y pon una CDN delante de las dinámicas.
+
+### 3. Precargar lo crítico
+
+```html
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+```
+
+En Next.js, `next/font` lo hace solo.
+
+### 4. Incluir el CSS crítico en la página
+
+Poner en el `<head>` el CSS de lo primero que se ve adelanta la primera pintura.
+
+### 5. Retrasar el JavaScript no esencial
+
+Lo que no sirve para pintar la página puede esperar.
+
+## Cinco mejoras para el INP
+
+1. **Aligera el JavaScript.** Menos de 100 KB comprimidos al inicio y menos de 200 KB de terceros.
+2. **Retrasa los scripts externos.** Etiquetas, chats y pruebas A/B, en `async` o al hacer scroll.
+3. **Usa la planificación de React.** `useDeferredValue` para valores derivados y `startTransition` para lo que no es urgente.
+4. **Divide las tareas largas.** Más de 50 ms bloquean el navegador: usa `requestIdleCallback`, `setTimeout` o Web Workers.
+5. **Revisa los eventos.** Un clic que lanza un cálculo de 200 ms ya suspende. Mídelo con Performance Observer.
+
+## Tres mejoras para el CLS
+
+### 1. Declarar dimensiones
+
+```html
+<img src="..." width="800" height="600" alt="..." />
+```
+
+El componente `<Image>` de Next.js lo exige.
+
+### 2. Reservar espacio
+
+Para avisos de cookies, anuncios e incrustaciones, usa `min-height` o `aspect-ratio`.
+
+### 3. No insertar contenido por encima
+
+Si tiene que salir una ventana, que flote con `position: fixed` en lugar de empujar lo que ya se ve.
+
+## Plan en cinco pasos
+
+1. **Mide** con Search Console y PageSpeed Insights y guarda una captura
+2. **Localiza** la peor métrica, a menudo el LCP en móvil
+3. **Anota** las tres mejoras con más efecto, normalmente imágenes, servidor y JavaScript
+4. **Aplica** una cada vez
+5. **Vuelve a medir** a los 7 días
+
+Los datos reales tardan 28 días en renovarse del todo. Ten paciencia.
+
+## Relación con el SEO
+
+Son un factor entre cientos. Con contenido igual, la página rápida tiene una ligera ventaja. Con contenido flojo, no. El efecto más claro es otro: quien espera demasiado se va.
+
+Más causas de lentitud en [por qué tu web es lenta](/blog/pourquoi-mon-site-est-lent).
+
+## WordPress frente a Next.js
+
+La diferencia viene de la arquitectura. Sin caché, WordPress genera cada página al pedirla y cada plugin añade sus scripts. Next.js puede servirlas ya preparadas. Un WordPress sobrio también puede estar en verde: mide antes de decidir. La comparativa está en [Next.js vs WordPress](/blog/next-js-vs-wordpress).
+
+## Lo que me propongo en cada entrega
+
+- LCP móvil de menos de 1,5 segundos en 4G
+- INP de menos de 100 ms incluso con interacciones complejas
+- CLS por debajo de 0,05
+- Más de 90 en PageSpeed móvil en todas las páginas
+
+Más detalles en la página de [creación de páginas web](/creation-site-internet-lyon).
+
+---
+
+**¿Métricas en rojo?** Conversación gratuita de 30 minutos para encontrar la causa y estimar el coste. [Contacta conmigo](/contact).

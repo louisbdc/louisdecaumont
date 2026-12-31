@@ -1,11 +1,11 @@
 import type { FAQ } from "@/lib/blog"
 
-export function BlogFAQ({ faqs }: Readonly<{ faqs: readonly FAQ[] }>) {
+export function BlogFAQ({ faqs, title }: Readonly<{ faqs: readonly FAQ[]; title: string }>) {
   if (faqs.length === 0) return null
 
   return (
     <section className="mt-12">
-      <h2 className="mb-6 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">Questions fréquentes</h2>
+      <h2 className="mb-6 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">{title}</h2>
       <div className="space-y-3">
         {faqs.map((faq) => (
           <details key={faq.question} className="group rounded-xl bg-card [&_summary::-webkit-details-marker]:hidden">

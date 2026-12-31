@@ -1,0 +1,197 @@
+{
+  "slugs": { "projects": "progetti", "contact": "contatti" },
+  "nav": {
+    "projects": "Progetti",
+    "method": "Metodo",
+    "about": "Chi sono",
+    "website": "Siti web",
+    "modelling": "Modellazione 3D",
+    "blog": "Blog",
+    "contact": "Contatti",
+    "main": "Menu principale",
+    "open": "Apri il menu",
+    "close": "Chiudi il menu",
+    "skip": "Vai al contenuto principale",
+    "home": "Home",
+    "breadcrumb": "Percorso di navigazione"
+  },
+  "footer": {
+    "tagline": "Sviluppatore web e mobile freelance a Lione, Francia.",
+    "site": "Sito",
+    "services": "Servizi",
+    "posts": "Ultimi articoli",
+    "legal": "Note legali",
+    "privacy": "Privacy",
+    "terms": "Condizioni",
+    "cookies": "Gestisci i cookie",
+    "languages": "Lingue"
+  },
+  "services": {
+    "creation-site-internet-lyon": "Siti web su misura",
+    "modelisation-3d": "Modellazione e animazione 3D",
+    "configurateur-3d": "Configuratore 3D di prodotto",
+    "modelisation-3d-maison": "Modellazione 3D di case",
+    "visite-virtuelle-immobilier": "Virtual tour immobiliare 3D",
+    "site-internet-architecte": "Siti web per architetti",
+    "services/site-web-3d": "Siti web 3D",
+    "services/developpeur-shopify": "Sviluppatore Shopify",
+    "services/application-mobile": "Sviluppo di app mobile",
+    "services/application-web-sur-mesure": "Web app e MVP",
+    "services/refonte-site-internet": "Restyling sito web"
+  },
+  "cookies": {
+    "text": "Questo sito usa Google Analytics per misurare le visite. Non installa cookie pubblicitari.",
+    "more": "Informativa sulla privacy",
+    "refuse": "Rifiuta",
+    "accept": "Accetta"
+  },
+  "identity": "Louis de Caumont è uno sviluppatore web e mobile freelance di Lione, Francia, in attività dal 2024. Realizza siti web, negozi online, app mobile e 3D interattivo per il web. Lavora per professionisti, artigiani e piccole imprese, a Lione e a distanza. È diplomato a Epitech Lyon (percorso di cinque anni, livello RNCP 7).",
+  "jobTitle": "Sviluppatore web e mobile freelance",
+  "home": {
+    "metaTitle": "Louis de Caumont, sviluppatore web e mobile freelance",
+    "metaDescription": "Sviluppatore web e mobile freelance a Lione. Siti, negozi online, app e 3D interattivo: perché esiste ogni progetto e che cosa ho fatto.",
+    "title": "Louis de Caumont, sviluppatore freelance",
+    "text": "Realizzo siti, negozi online e app. Qui spiego perché ognuno esiste e che cosa ha richiesto.",
+    "seeProjects": "Guardi i miei progetti",
+    "contactMe": "Mi scriva",
+    "portraitAlt": "Ritratto di Louis de Caumont sullo schermo di un iPhone",
+    "introLabel": "Introduzione",
+    "enter": "Entra nel sito",
+    "orScroll": "oppure scorra in basso",
+    "selectedTitle": "Alcuni progetti da leggere per primi",
+    "allProjects": "Tutti i progetti, anno per anno",
+    "servicesTitle": "Che cosa posso realizzare per lei",
+    "allServices": "Tutti i servizi",
+    "journeyTitle": "Il mio percorso",
+    "projectsOf": "Progetti del {year}",
+    "methodTitle": "L’IA scrive in fretta. Il mio compito è controllare che sia giusto.",
+    "methodText": "Sviluppo con agenti IA che seguono regole scritte. Il codice delicato passa da tre revisori.",
+    "methodEnd": "E nulla va online senza una decisione umana.",
+    "methodButton": "Legga il mio metodo",
+    "blogTitle": "Ultimi articoli",
+    "allPosts": "Tutti gli articoli",
+    "contactTitle": "Ha un progetto in mente?",
+    "contactText": "Mi racconti che cosa vuole costruire, anche se non è ancora chiaro. Rispondo entro 48 ore.",
+    "contactButton": "Descriva il suo progetto",
+    "faq": [
+      { "question": "Quanto costa uno sviluppatore web freelance?", "answer": "Con me un sito aziendale su misura costa da 3.000 a 8.000 €, un negozio online da 8.000 a 25.000 € e un’applicazione web da 10.000 a 40.000 €. Il preventivo è gratuito e il prezzo è fisso." },
+      { "question": "Quanto costa creare un’app?", "answer": "Da 5.000 a 12.000 € per un’app semplice, da 12.000 a 30.000 € con account e dati condivisi, fino a 60.000 € con pagamenti e area di amministrazione." },
+      { "question": "Quanto tempo serve per realizzare un sito web?", "answer": "Da 3 a 6 settimane per un sito aziendale, da 4 a 8 per un negozio online, da 3 a 6 mesi per un’applicazione web." },
+      { "question": "Freelance o web agency?", "answer": "Un’agenzia è adatta a un grande progetto che richiede più mestieri insieme. Con un freelance parla con chi scrive il codice, e il budget finisce nel sito." },
+      { "question": "Sito su misura o WordPress?", "answer": "WordPress va bene per molti siti e si impara in fretta. Un sito su misura si apre più velocemente, richiede meno aggiornamenti e si adatta a esigenze particolari. Se per lei WordPress è la scelta migliore, glielo dirò." },
+      { "question": "Possiamo lavorare a distanza?", "answer": "Sì. Ho sede a Lione, in Francia, e lavoro a distanza, con una videochiamata ogni settimana. Segue l’avanzamento a un indirizzo privato, aggiornato di continuo." },
+      { "question": "Che cosa succede dopo la pubblicazione?", "answer": "Sono comprese un’ora di formazione e 30 giorni di garanzia sui difetti. Dopo è disponibile un piano di manutenzione mensile, facoltativo." }
+    ]
+  },
+  "reviewers": [
+    { "title": "Il critico", "text": "Legge senza modificare nulla. Per ogni difetto deve indicare uno scenario concreto in cui qualcosa si rompe." },
+    { "title": "Il guastatore", "text": "Scrive test ostili e fa la parte dell’utente frettoloso, maldestro o malintenzionato." },
+    { "title": "Il collaudatore", "text": "Apre l’applicazione, segue il percorso, controlla il database e riferisce ciò che ha visto." }
+  ],
+  "years": {
+    "2024": "Ancora studente, imparo Flutter su un’applicazione reale con utenti veri.",
+    "2025": "Finisco Epitech e metto online i primi siti. Capisco che essere online non basta: bisogna anche farsi trovare. Le Carnet en Ligne diventa il mio progetto principale.",
+    "2026": "Lancio altri progetti miei: app native, strumenti per me, negozi online. Le Carnet en Ligne e i siti già consegnati vanno avanti in parallelo."
+  },
+  "service": {
+    "quote": "Richieda un preventivo gratuito",
+    "faqTitle": "Le sue domande",
+    "priceRange": "da {min} a {max} €",
+    "examples": "Esempi: ",
+    "related": "Pagine collegate",
+    "before": "Prima",
+    "after": "Dopo"
+  },
+  "offers": [
+    { "title": "Sito aziendale", "description": "Da 5 a 15 pagine per presentare il suo lavoro e ricevere richieste.", "delay": "da 3 a 6 settimane" },
+    { "title": "Negozio online", "description": "Un negozio con catalogo, carrello e pagamento, collegato a Shopify o Stripe.", "delay": "da 4 a 8 settimane" },
+    { "title": "Restyling del sito", "description": "Il sito viene ricostruito e ogni vecchio indirizzo reindirizzato, per conservare il posizionamento acquisito.", "delay": "" },
+    { "title": "Applicazione web", "description": "Account, pannello di controllo, database: uno strumento per i suoi clienti o per il suo team.", "delay": "da 3 a 6 mesi" }
+  ],
+  "appOffers": [
+    { "title": "App semplice", "description": "Poche schermate, senza account né dati condivisi." },
+    { "title": "App con account", "description": "Utenti, dati condivisi e notifiche." },
+    { "title": "App completa", "description": "Pagamenti, area di amministrazione e regole specifiche della sua attività." }
+  ],
+  "floors": {
+    "legend": "Scelga un materiale",
+    "tile": "Vecchie piastrelle",
+    "concrete": "Calcestruzzo gettato",
+    "gravel": "Ghiaia lavata",
+    "alt": "Terrazza in un modello 3D, materiale: {name}"
+  },
+  "objects": { "padlock": "Un meccanismo", "release": "Un pulsante", "critic": "Un robot", "press": "Prema il pulsante" },
+  "project": {
+    "alt": "Anteprima: {name}",
+    "visit": "Visita il sito",
+    "beforeAlt": "Versione precedente del sito {name}",
+    "beforeCaption": "Il sito prima dell’ultimo restyling.",
+    "newer": "Progetto più recente",
+    "older": "Progetto precedente",
+    "others": "Altri progetti"
+  },
+  "projectsPage": {
+    "metaTitle": "Progetti, anno per anno | Louis de Caumont",
+    "metaDescription": "Tutti i progetti dal 2024, anno per anno: siti, negozi online, app e 3D. Perché esiste ognuno, che cosa ho fatto e che cosa è stato difficile.",
+    "title": "I miei progetti, anno per anno",
+    "text": "Siti, negozi online, app e strumenti. Ogni pagina racconta perché il progetto esiste e che cosa ho fatto.",
+    "jump": "Vai a un anno"
+  },
+  "blogPage": {
+    "metaTitle": "Blog: sviluppo web, prezzi e SEO | Louis de Caumont",
+    "metaDescription": "Guide pratiche su costi dei siti, restyling, Next.js, velocità e SEO, scritte da uno sviluppatore freelance per chi dirige un’impresa.",
+    "title": "Blog: sviluppo web, prezzi e SEO",
+    "text": "Guide pratiche per imprenditori che vogliono fare buone scelte tecniche."
+  },
+  "post": {
+    "back": "Torna al blog",
+    "by": "Di",
+    "minutes": "{n} min di lettura",
+    "next": "Da leggere dopo",
+    "faqTitle": "Domande frequenti",
+    "photoBy": "Foto di",
+    "photoOn": "su",
+    "ctaTitle": "Ha un progetto in mente?",
+    "ctaText": "Realizzo siti su misura che si caricano in fretta e che si fanno trovare.",
+    "ctaButton": "Mi parli del suo progetto",
+    "authorLabel": "L’autore",
+    "authorAlt": "Louis de Caumont, sviluppatore web freelance a Lione",
+    "authorLink": "Il mio percorso e il mio metodo",
+    "table": "Tabella di confronto"
+  },
+  "contactPage": {
+    "metaTitle": "Contatti: Louis de Caumont, sviluppatore freelance",
+    "metaDescription": "Descriva il suo progetto di sito, negozio online o app. Risposta entro 48 ore, preventivo gratuito.",
+    "title": "Lavoriamo insieme",
+    "text": "Risposta entro 48 ore, preventivo gratuito.",
+    "name": "Nome",
+    "namePlaceholder": "Il suo nome",
+    "email": "Email",
+    "emailPlaceholder": "lei@esempio.it",
+    "subject": "Oggetto",
+    "subjectPlaceholder": "Di che cosa si tratta?",
+    "message": "Messaggio",
+    "messagePlaceholder": "Descriva il progetto, le esigenze, i tempi...",
+    "send": "Invia il messaggio",
+    "sending": "Invio in corso...",
+    "success": "Messaggio inviato. Le risponderò entro 48 ore.",
+    "missing": "Compili tutti i campi.",
+    "failure": "Qualcosa è andato storto. Riprovi.",
+    "unavailable": "Il modulo non è configurato.",
+    "phone": "Telefono",
+    "location": "Sede",
+    "availability": "Tempo di risposta",
+    "delay": "Entro 48 ore",
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      { "question": "Come si svolge il primo contatto?", "answer": "Una chiamata di 30 minuti, gratuita e senza impegno." },
+      { "question": "Quanto dura un progetto?", "answer": "Da 3 a 6 settimane per un sito aziendale, da 4 a 8 per un negozio online, da 3 a 6 mesi per un’applicazione web." },
+      { "question": "Che cosa comprende il prezzo?", "answer": "Design, sviluppo, test, pubblicazione, SEO tecnica e formazione. La manutenzione è facoltativa." }
+    ]
+  },
+  "notFound": {
+    "title": "Questa pagina non esiste",
+    "text": "L’indirizzo potrebbe essere cambiato.",
+    "home": "Torna alla home"
+  }
+}

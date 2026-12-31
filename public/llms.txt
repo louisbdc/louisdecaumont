@@ -4,6 +4,15 @@
 
 Prix pratiqués : site vitrine 3 000 à 8 000 €, refonte 4 000 à 12 000 €, boutique en ligne 8 000 à 25 000 €, application web 10 000 à 40 000 €, application mobile 5 000 à 60 000 €. Les maquettes 3D et les configurateurs sont sur devis gratuit.
 
+## Langues
+
+- [Français](https://louisdecaumont.fr/)
+- [English](https://louisdecaumont.fr/en)
+- [Español](https://louisdecaumont.fr/es)
+- [Deutsch](https://louisdecaumont.fr/de)
+- [Italiano](https://louisdecaumont.fr/it)
+- [Nederlands](https://louisdecaumont.fr/nl)
+
 ## Services
 
 - [Création de site internet à Lyon](https://louisdecaumont.fr/creation-site-internet-lyon): prix, délais, déroulement et réalisations
@@ -12,6 +21,21 @@ Prix pratiqués : site vitrine 3 000 à 8 000 €, refonte 4 000 à 12 000 €, 
 - [Visite virtuelle immobilière en 3D](https://louisdecaumont.fr/visite-virtuelle-immobilier): comparaison entre photo 360°, home staging virtuel et maquette 3D
 - [Site internet pour architecte](https://louisdecaumont.fr/site-internet-architecte): contenu d'un site d'architecte, prix, maquettes intégrées
 - [Configurateur 3D](https://louisdecaumont.fr/configurateur-3d): configurateurs sur mesure, compatibles Shopify
+- [Refonte de site internet](https://louisdecaumont.fr/services/refonte-site-internet): Refonte de site internet par un développeur freelance : WordPress, Wix ou PHP repris sans perdre vos positions Google. De 4 000 à 12 000 €, devis gratuit.
+- [Développeur Shopify](https://louisdecaumont.fr/services/developpeur-shopify): Développeur Shopify freelance : boutique sur mesure reliée à Shopify, vues 3D, plusieurs langues, SEO. De 8 000 à 25 000 €, en 4 à 8 semaines. Devis gratuit.
+- [Application web sur mesure](https://louisdecaumont.fr/services/application-web-sur-mesure): Développement d'application web et de logiciel sur mesure par un freelance : MVP, SaaS, outil interne. Next.js et Node.js, de 10 000 à 40 000 €. Devis gratuit.
+- [Création d'application mobile](https://louisdecaumont.fr/services/application-mobile): Développeur d'applications mobiles freelance à Lyon : iPhone et Android, en Flutter, Swift ou Kotlin. De 5 000 à 60 000 € selon les fonctions. Devis gratuit.
+- [Site web 3D](https://louisdecaumont.fr/services/site-web-3d): Création de site web 3D par un développeur Three.js : objets animés au défilement, produits à tourner, lieux à explorer. Rapide sur mobile, devis gratuit.
+- [Création de landing page](https://louisdecaumont.fr/services/landing-page): Création de landing page et de site one page sur mesure : une seule promesse, un seul bouton, une page rapide sur téléphone. Développeur freelance, devis gratuit.
+- [Audit SEO](https://louisdecaumont.fr/services/audit-seo): Audit SEO par un développeur freelance : indexation, vitesse, contenu et liens de votre site, avec une liste de corrections dans l'ordre. Devis gratuit.
+- [Référencement IA](https://louisdecaumont.fr/services/referencement-ia): Référencement IA, ou GEO : rendre votre entreprise lisible et citable par ChatGPT, Gemini, Perplexity et les réponses de Google. Ce qui marche, sans promesse.
+- [Maintenance de site internet](https://louisdecaumont.fr/services/maintenance-site-internet): Maintenance de site internet par un développeur freelance : mises à jour, sauvegardes, corrections et petites évolutions. Forfait mensuel facultatif, sur devis.
+- [Site internet pour artisan](https://louisdecaumont.fr/services/site-internet-artisan): Création de site internet pour artisan : photos de chantiers, pages par métier et par commune, demande de devis simple. De 3 000 à 8 000 €, devis gratuit.
+- [Site internet pour avocat](https://louisdecaumont.fr/services/site-internet-avocat): Création de site internet pour avocat : une page par domaine, honoraires expliqués, règles de la profession prises en compte. De 3 000 à 8 000 €, devis gratuit.
+- [Site internet pour restaurant](https://louisdecaumont.fr/services/site-internet-restaurant): Création de site internet pour restaurant : carte lisible sur téléphone, horaires justes, réservation en deux gestes. Développeur freelance, devis gratuit.
+- [Site internet pour photographe](https://louisdecaumont.fr/services/site-internet-photographe): Création de site internet pour photographe : portfolio en grand format, images légères, galeries par spécialité et textes que Google peut lire. Devis gratuit.
+- [Site internet pour association](https://louisdecaumont.fr/services/site-internet-association): Création de site internet pour association : présenter l'action, recevoir des dons et des adhésions, et rester simple pour les bénévoles. Devis gratuit.
+- [Tous les services](https://louisdecaumont.fr/services)
 
 ## Réalisations
 

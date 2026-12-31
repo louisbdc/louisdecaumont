@@ -1,0 +1,188 @@
+---
+slug: "wordpress-zu-nextjs-migrieren"
+title: "WordPress zu Next.js migrieren: die vollständige Methode"
+seoTitle: "WordPress zu Next.js migrieren: die Methode"
+description: "Schritt für Schritt von WordPress zu Next.js migrieren und Google-Platzierungen möglichst erhalten: Ablauf, typische Fehler, Dauer und echte Kosten."
+keywords: ["wordpress zu next.js migrieren", "wordpress migration", "website relaunch", "wordpress alternative", "headless wordpress"]
+coverAlt: "Modernes Gebäude in Schwarzweiß von unten, Sinnbild für den Umbau eines Webprojekts"
+faq:
+  - question: "Wie lange dauert die Migration?"
+    answer: "Vier bis acht Wochen für 10 bis 30 Seiten, drei Wochen für eine gut strukturierte Seite mit fünf Unterseiten, bis zu sechs Monate für ein Magazin mit Tausenden Artikeln. Am längsten dauern Export und Neuordnung der Inhalte."
+  - question: "Verliere ich meine Platzierungen?"
+    answer: "Mit guter Vorbereitung lässt sich das Risiko stark senken. Drei Regeln helfen: Adressen behalten oder mit 301 weiterleiten, Inhalte unverändert lassen und die Überschriftenstruktur bewahren. Ein vorübergehender Rückgang ist trotzdem möglich."
+  - question: "Werden meine Inhalte automatisch übertragen?"
+    answer: "Sie lassen sich über die REST-API oder als XML exportieren. Unter 100 Artikeln geht das schnell. Darüber braucht es ein eigenes Skript, das das WordPress-HTML in MDX oder strukturierte Daten umwandelt."
+  - question: "Sollte WordPress als Backend bleiben?"
+    answer: "Das ist eine gängige Lösung (Headless WordPress). Die gewohnte Bearbeitung bleibt, Next.js holt die Daten über die API. So geht der Umstieg schrittweise, ein Teil des Geschwindigkeitsgewinns geht aber verloren."
+  - question: "Was kostet die Migration?"
+    answer: "Für eine Unternehmensseite 4.000 bis 12.000 €, je nach Größe, Funktionen und Inhaltsmenge. Große Redaktionsseiten und Shops liegen darüber. Sie ist teurer als ein Neubau gleichen Umfangs, weil Vorhandenes nachgebaut und das SEO gesichert werden muss."
+  - question: "Was passiert mit meinen Plugins?"
+    answer: "Jedes wird durch eine eingebaute Funktion oder einen Dienst ersetzt. Yoast SEO entfällt, weil Next.js Meta-Angaben und Sitemap selbst liefert. Contact Form 7 wird durch ein React-Formular mit Resend oder EmailJS ersetzt, WooCommerce je nach Bedarf durch Stripe oder Shopify Headless."
+  - question: "Wird die Seite wirklich schneller?"
+    answer: "In fast allen Fällen. Ein mit Plugins beladenes WordPress braucht oft mehrere Sekunden, eine statische Next.js-Seite meist deutlich weniger. Messen Sie vorher und nachher."
+  - question: "Kann ich selbst migrieren?"
+    answer: "Als Entwickler ja, mit der Methode unten. Der SEO-Teil verlangt aber Erfahrung. Eine schlechte Migration kann über Monate viele Besucher kosten. Bringt die Seite Umsatz, lohnt sich ein spezialisierter Freelancer meist."
+  - question: "Wann sollte man nicht migrieren?"
+    answer: "Wenn fünf oder mehr Redakteure ohne Technikkenntnisse daran arbeiten, wenn Sie auf sehr spezielle Plugins angewiesen sind, wenn das Budget unter 4.000 € liegt oder wenn die Seite gut läuft."
+---
+
+Von WordPress zu Next.js zu migrieren lohnt sich, wenn Ihre Website trotz aller Einstellungen langsam ist, wenn sich Plugins gegenseitig stören oder die Wartung zu teuer wird. Ist sie schnell und Sie veröffentlichen oft selbst, bleiben Sie bei WordPress.
+
+Schiefgehen kann der Umzug, wenn man die Weiterleitungen vergisst: Dann verliert man seine Plätze bei Google.
+
+In diesem Artikel erkläre ich:
+
+- **Wann sich die Migration lohnt** und wann nicht
+- **Die sechs Schritte**, die ich auch bei einem [Relaunch](/blog/refonte-site-web) nutze
+- **Die SEO-Fallen**
+- **Kosten und Dauer** nach Größe der Website
+
+## Warum migrieren, und warum nicht
+
+### Vier gute Gründe
+
+**1. Geschwindigkeit.** WordPress mit vielen Plugins lädt oft mehrere Sekunden, dieselben Inhalte mit Next.js meist deutlich schneller. 2026 kommt ein großer Teil der Zugriffe vom Smartphone, und lange Ladezeiten kosten Abschlüsse.
+
+**2. Sicherheit.** Als verbreitetstes CMS ist WordPress ein häufiges Angriffsziel. Die Einfallstore sind bekannt: veraltete Plugins, erreichbare Datenbank, öffentliche Anmeldeseite, altes PHP. Eine statische Next.js-Seite auf Vercel hat nichts davon.
+
+**3. Laufende Kosten.** WordPress verursacht 500 bis 2.500 € Wartung im Jahr (Updates, Premium-Plugins, [Hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh), Sicherheitsüberwachung). Next.js auf Vercel Pro: etwa 240 US-Dollar im Jahr. Hostertarife ändern sich: Prüfen Sie den aktuellen Preis beim Anbieter. Über drei Jahre bezahlt die Differenz einen Teil der Migration.
+
+**4. Technisches SEO.** Next.js bringt mit, wofür WordPress zehn Plugins braucht: Sitemap, dynamische Meta-Angaben, strukturierte Daten, saubere Adressen, hreflang, Canonical und kurze Ladezeiten. Das zählt beim Ranking, besonders seit die [Core Web Vitals](/blog/core-web-vitals-2026) berücksichtigt werden.
+
+### Wann Sie es lassen sollten
+
+**Ein großes Redaktionsteam ohne Technikkenntnisse.** WordPress eignet sich sehr gut für die Arbeit im Team. Ein Wechsel kann mehr Reibung erzeugen, als er löst.
+
+**Sehr spezielle Plugins ohne Ersatz.** Komplexe Buchungssysteme oder seltene Branchenanbindungen nachzubauen kann teurer sein als die ganze Migration.
+
+**Die Seite läuft und das Budget ist knapp.** Lädt sie ordentlich, ist sicher und günstig im Unterhalt, investieren Sie lieber in Inhalte oder Marketing.
+
+**Sie sind unsicher?** [Sprechen wir kostenlos darüber](/contact). 30 Minuten reichen, um zu beurteilen, ob sich der Schritt für Sie rechnet.
+
+## Die sechs Schritte
+
+Diesem Ablauf folge ich bei einer Migration.
+
+### Schritt 1: Bestandsaufnahme
+
+**Dauer: 2 bis 4 Tage**
+
+Vor jeder Zeile Code erfasse ich:
+
+- **alle indexierten Adressen** aus der Search Console
+- **die meistbesuchten Seiten** der letzten zwölf Monate (Google Analytics)
+- **die wichtigsten Suchbegriffe**
+- **die aktiven Plugins** und ihren Zweck
+- **externe Anbindungen** (CRM, E-Mail, Zahlung, Kalender)
+
+Eine hier vergessene Adresse endet am Starttag als 404-Fehler.
+
+### Schritt 2: Struktur und Figma-Entwürfe
+
+**Dauer: 1 bis 3 Wochen**
+
+Drei Grundsätze:
+
+- **Vorhandene Adressen behalten.** Gab es `/leistungen/strategie-audit`, gibt es sie auch künftig.
+- **Weiterleitungen nur dort,** wo sich Adressen wirklich ändern.
+- **Zuerst für das Smartphone entwerfen.**
+
+Das Design wird in Figma freigegeben, bevor entwickelt wird. Das erspart viele Rückfragen während der Entwicklung.
+
+### Schritt 3: Export und Übernahme der Inhalte
+
+**Dauer: 3 Tage bis 2 Wochen**
+
+Bei unter 50 Seiten genügt der XML-Export mit einem Skript zur Umwandlung in Markdown. Bei größeren Seiten nutze ich die REST-API (`/wp-json/wp/v2/posts`) mit einem Node.js-Skript, das:
+
+- jeden Artikel als JSON abruft
+- das HTML in MDX umwandelt und die Struktur erhält
+- Bilder holt und optimiert (WebP, feste Maße)
+- Autor, Datum, Kategorien und Schlagwörter bewahrt
+
+Die Texte bleiben Wort für Wort gleich. Daran führt für das SEO kein Weg vorbei.
+
+### Schritt 4: Entwicklung mit Next.js
+
+**Dauer: 2 bis 6 Wochen**
+
+Meine Standardtechnik:
+
+- **Next.js 16+** mit App Router und Server Components
+- **TypeScript** für Zuverlässigkeit
+- **Tailwind CSS** für das Designsystem
+- **MDX** für redaktionelle Inhalte
+- **next-mdx-remote** für die statische Erzeugung
+
+Jede Seite wird auf einer Vercel-Vorschau getestet, die Sie mitverfolgen können.
+
+### Schritt 5: Plan für 301-Weiterleitungen
+
+**Dauer: 1 bis 2 Tage**
+
+Das ist der kritischste Schritt. Eine geänderte Adresse ohne Weiterleitung sagt Google, die Seite sei verschwunden.
+
+Jede geänderte Adresse erhält:
+
+- eine dauerhafte 301-Weiterleitung auf die neue
+- eingerichtet in `next.config.ts` oder über Vercel Edge Middleware
+- geprüft durch ein Skript, das jede alte Adresse aufruft
+
+Für 200 Adressen rechnen Sie mit 3 bis 5 Stunden für Zuordnung und Test.
+
+### Schritt 6: Start und Beobachtung
+
+**Dauer: 1 Tag Umschaltung und 4 Wochen Kontrolle**
+
+1. **Testadresse:** eine Subdomain wie `new.beispiel.de` zeigt auf Next.js
+2. **Praxistest:** jeder Besucherweg, jedes Formular, jede Seite
+3. **Umschalten:** die Hauptdomain zeigt auf Vercel
+
+Danach beobachte ich in der Search Console die Indexierung, die Positionen im Vergleich zum alten Niveau und die Core Web Vitals.
+
+## Die SEO-Fallen
+
+### Falle 1: Adressen ohne Weiterleitung ändern
+
+Die häufigste Ursache für Einbrüche. Wird aus `/blog/seo-2025` ohne 301 `/artikel/seo-2025`, ist die aufgebaute Autorität verloren.
+
+### Falle 2: die Bilder vergessen
+
+WordPress liefert Bilder oft aus `/wp-content/uploads/`. Liegen sie künftig unter `/images/` ohne Weiterleitung, verschwinden sie aus der Google-Bildersuche.
+
+### Falle 3: die Überschriftenstruktur ändern
+
+Stand der Artikeltitel bisher als `<h1>` auf der Seite, soll das so bleiben. Eine andere Rangfolge (h1, h2, h3) kann die Position verschlechtern.
+
+Den ausführlichen Vergleich finden Sie in [Next.js vs. WordPress](/blog/next-js-vs-wordpress).
+
+## Kosten und Dauer
+
+Meine Spannen. Ein üblicher Relaunch liegt bei 4.000 bis 12.000 €, große Redaktionsseiten und Shops liegen darüber. Den genauen Betrag nennt das Angebot.
+
+| Art der Migration | Dauer | Budget |
+|---|---|---|
+| Einfache Unternehmensseite (5 bis 10 Seiten) | 3 bis 5 Wochen | 4.000 bis 7.000 € |
+| Größere Seite (20 bis 30 Seiten, Blog) | 5 bis 8 Wochen | 7.000 bis 12.000 € |
+| Redaktionelle Seite (über 100 Artikel) | 8 bis 16 Wochen | 12.000 bis 25.000 € |
+| WooCommerce zu Next.js und Stripe | 8 bis 12 Wochen | 15.000 bis 30.000 € |
+
+Wie solche Preise entstehen, erklärt [Was kostet eine Website](/blog/combien-coute-un-site-internet).
+
+Der Ertrag kommt aus zwei Quellen: weniger Wartung (500 bis 2.500 € im Jahr) und möglicherweise mehr Abschlüsse durch Geschwindigkeit. Ob und wann sich die Migration rechnet, hängt von Ihrer Website ab.
+
+## Mein Angebot
+
+Ich plane und übernehme Migrationen von WordPress zu Next.js mit einem klaren Ziel: Verluste bei den Besuchern aus der Suche möglichst vermeiden. Enthalten sind:
+
+- Vollständige Bestandsaufnahme (Adressen, Plugins, Anbindungen)
+- Figma-Entwurf jeder Ansicht
+- Vollständige Übernahme der Inhalte ohne redaktionelle Änderungen
+- Weiterleitungsplan, Adresse für Adresse getestet
+- Veröffentlichung und vier Wochen SEO-Beobachtung
+
+Mehr zu Ablauf und Leistungen auf der Seite [Website erstellen lassen](/creation-site-internet-lyon).
+
+---
+
+**Sie denken über eine Migration nach?** In 30 kostenlosen Minuten klären wir Machbarkeit, Budget und Risiken. [Kontakt aufnehmen](/contact).

@@ -20,6 +20,9 @@ interface Item {
   pointer: { x: number; y: number }
 }
 
+/** Rend la main au navigateur entre deux étapes lourdes. */
+export const pause = () => new Promise<void>((resolve) => setTimeout(resolve))
+
 const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value))
 
 /** Un seul moteur 3D pour tous les petits objets de la page : chaque image est recopiée dans son canvas. */
@@ -89,9 +92,12 @@ function createStage() {
     const delta = clamp((now - last) / 1000, 0, 0.1)
     last = now
     const shown = [...items.values()].filter((item) => item.visible && item.ready)
-    for (const item of shown) draw(item, delta, now)
+    // Le premier dessin d'un objet est le plus lourd : un seul par image.
+    const isNew = ({ canvas }: Item) => canvas.dataset.drawn === undefined
+    const firstNew = shown.find(isNew)
+    for (const item of shown) if (item === firstNew || !isNew(item)) draw(item, delta, now)
     // Sans mouvement, une image suffit : la suivante viendra d'une action ou d'un redimensionnement.
-    frame = shown.length > 0 && !still.matches ? requestAnimationFrame(tick) : 0
+    frame = shown.length > 0 && (!still.matches || shown.some(isNew)) ? requestAnimationFrame(tick) : 0
   }
   const wake = () => {
     if (frame) return
@@ -133,6 +139,7 @@ function createStage() {
     const item: Item = { canvas, context, vignette, scene, visible: false, ready: false, progress: null, actedAt: null, pointer: { x: 0, y: 0 } }
     items.set(canvas, item)
     Promise.resolve(vignette.loaded)
+      .then(pause)
       .then(() => {
         castShadows(vignette.root, key, 4)
         return renderer.compileAsync(scene, camera)

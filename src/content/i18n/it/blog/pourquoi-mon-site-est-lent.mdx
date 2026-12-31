@@ -1,0 +1,127 @@
+---
+slug: "perche-il-sito-e-lento"
+title: "Perché il Suo sito è lento: diagnosi e soluzioni nel 2026"
+seoTitle: "Sito lento: cause e soluzioni nel 2026"
+description: "Le 7 cause più frequenti di un sito lento, come riconoscerle con PageSpeed Insights e Lighthouse e cosa fare per scendere sotto i 2 secondi di attesa."
+keywords: ["sito lento", "velocizzare sito web", "perché il mio sito è lento", "ottimizzazione velocità sito", "velocizzare wordpress"]
+coverAlt: "Muro bianco con una porta aperta scura, immagine di una via d’uscita per un sito lento"
+faq:
+  - question: "Quale tempo di caricamento è accettabile nel 2026?"
+    answer: "Sul telefono il contenuto principale dovrebbe comparire entro 2,5 secondi, la soglia di Google. Sotto 1,5 secondi è ottimo. Oltre 4 secondi è scarso e molti visitatori se ne vanno."
+  - question: "Come faccio a sapere se il mio sito è lento?"
+    answer: "Con tre strumenti gratuiti: PageSpeed Insights, Lighthouse in Chrome e il rapporto Core Web Vitals di Search Console, basato sui visitatori veri degli ultimi 28 giorni."
+  - question: "Perché il mio WordPress resta lento nonostante la cache?"
+    answer: "La cache aiuta ma non cura la causa: molti plugin, database appesantito, query non ottimizzate, tema mal scritto."
+  - question: "Meglio ottimizzare o rifare?"
+    answer: "Con un LCP tra 2,5 e 4 secondi e un sito di meno di cinque anni conviene ottimizzare (1.000-3.000 €). Oltre 5 secondi, o con una base superata, meglio rifare."
+  - question: "Quanto pesa la velocità sulle vendite?"
+    answer: "Un sito più lento fa di solito perdere vendite e richieste. Quanto, dipende dal sito: confronti i dati prima e dopo."
+  - question: "Come misura Google la velocità?"
+    answer: "Con i Core Web Vitals: LCP (velocità percepita), INP (reattività) e CLS (stabilità). Contano nel posizionamento dal 2021."
+  - question: "La colpa è dell’hosting?"
+    answer: "In parte. Un hosting condiviso economico aggiunge facilmente 1 o 2 secondi. Uno migliore può ridurre molto il tempo di risposta, ma non corregge un sito mal fatto."
+  - question: "Quanto costa l’ottimizzazione?"
+    answer: "Da 1.000 a 5.000 € per un intervento mirato. Oltre conviene un restyling, da 4.000 a 12.000 €."
+  - question: "Quali strumenti usa?"
+    answer: "PageSpeed Insights e Lighthouse per la diagnosi, WebPageTest per approfondire e, con Next.js, ottimizzazione automatica delle immagini, divisione del codice e rete edge di Vercel."
+---
+
+Un sito lento ha quasi sempre tre cause: immagini troppo pesanti, troppi script o plugin e un hosting troppo debole. Lo misuri gratis con PageSpeed Insights: se sul telefono il contenuto principale impiega più di 2,5 secondi, c’è qualcosa da correggere.
+
+La lentezza arriva senza rumore. Si aggiunge un plugin, uno strumento di tracciamento, una foto grande, e dopo due anni i visitatori se ne vanno prima di vedere la pagina.
+
+## Come misurare
+
+**PageSpeed Insights.** Apra [pagespeed.web.dev](https://pagespeed.web.dev/), inserisca l’indirizzo e attenda 30 secondi. Da 90 in su è ottimo, tra 50 e 89 si può migliorare, sotto 50 è grave e può servire un [restyling](/blog/refonte-site-web).
+
+**Lighthouse.** In Chrome, tasto destro, Ispeziona, scheda Lighthouse. Mostra quali file rallentano e di quanto.
+
+**Google Search Console.** Nella sezione Segnali web essenziali vede le pagine buone, da migliorare e scarse secondo i visitatori veri. Se molte pagine mobili sono scarse, c’è un problema SEO.
+
+## Le sette cause più frequenti
+
+### 1. Immagini non ottimizzate
+
+Una foto JPEG di 4.000 × 3.000 pixel pesa 2-4 MB e in 4G richiede secondi.
+
+**Soluzione:** comprimere (TinyPNG, Squoosh), usare WebP o AVIF, dimensioni adattate allo schermo, caricamento differito sotto la prima schermata.
+
+**Costo:** 200-800 € per 50-200 immagini.
+
+### 2. Troppi plugin WordPress
+
+Ogni plugin carica i suoi file su tutte le pagine: con decine di plugin i file si accumulano.
+
+**Soluzione:** togliere quelli inutili, sostituire i più pesanti con poco codice su misura, disattivare i file dove non servono.
+
+**Costo:** 800-2.000 €.
+
+### 3. Hosting insufficiente
+
+Se il server impiega più di 1 secondo a rispondere, centinaia di siti si stanno dividendo le stesse risorse.
+
+**Soluzione:** Vercel per Next.js (piano Pro a 20 dollari al mese per un sito aziendale), OVH Performance o Cloudways, server dedicato per siti grandi. Veda il [confronto tra hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh).
+
+**Costo:** qualche decina di euro in più al mese.
+
+### 4. JavaScript eccessivo
+
+La pagina si blocca al primo tocco, soprattutto sui telefoni economici.
+
+**Soluzione:** caricare il codice solo quando serve, eliminare quello morto e le librerie inutili (jQuery, Moment.js).
+
+**Costo:** 1.500-4.000 €. In Next.js molte ottimizzazioni sono già incluse.
+
+### 5. CSS che blocca
+
+Pagina bianca per 1 o 2 secondi.
+
+**Soluzione:** CSS essenziale nell’HTML, il resto rimandato, compressione Brotli.
+
+**Costo:** 500-1.500 €.
+
+### 6. Caratteri caricati male
+
+Il testo compare con un carattere e poi cambia.
+
+**Soluzione:** ospitare i caratteri sul proprio sito (`next/font`), precaricare il principale, usare `font-display: swap`, ridurne il numero.
+
+**Costo:** 200-500 €.
+
+### 7. Troppi script esterni
+
+Chat, statistiche, pubblicità, test A/B: cinque strumenti possono aggiungere 1-3 secondi.
+
+**Soluzione:** tenere quelli utili, caricarli dopo, gestire il tracciamento lato server, scegliere chat più leggere.
+
+**Costo:** 500-1.500 €.
+
+Riconosce più sintomi? [Parliamone gratuitamente](/contact) prima di investire nel problema sbagliato.
+
+## WordPress e Next.js
+
+| Misura | WordPress medio | Next.js statico |
+|---|---|---|
+| Risposta del server | Spesso lenta | Rapida |
+| LCP mobile | Spesso alto | Basso |
+| INP | Spesso alto | Basso |
+| PageSpeed mobile | Spesso basso | Alto |
+| Manutenzione l’anno | 500-2.000 € | 0-240 € |
+
+WordPress crea la pagina a ogni richiesta interrogando il database, Next.js la serve già pronta. Le tariffe degli hosting cambiano: verifichi quella del momento presso il fornitore. Il confronto completo è in [Next.js o WordPress](/blog/next-js-vs-wordpress).
+
+## Ottimizzare o rifare
+
+**Ottimizzare** se il LCP è tra 2,5 e 4 secondi, PageSpeed tra 50 e 80 e la base è recente. Investimento: 1.000-3.000 €. Spesso si torna in verde sui [Core Web Vitals](/blog/core-web-vitals-2026).
+
+**Rifare** se il LCP supera 4 secondi, PageSpeed è sotto 50, la base è superata (PHP 7, vecchio tema, molto jQuery) e vuole anche una nuova grafica. Investimento: 4.000-12.000 €. La guida è [migrare da WordPress a Next.js](/blog/migrer-wordpress-vers-next-js).
+
+## Il costo della lentezza
+
+Più la pagina è lenta, più visitatori se ne vanno e meno comprano. Per misurarlo sul Suo sito, confronti le vendite prima e dopo.
+
+## Cosa punto a consegnare
+
+PageSpeed mobile sopra 90, LCP sotto 1,5 secondi in 4G, Core Web Vitals in verde su tutte le pagine e un rapporto Lighthouse.
+
+Sito lento e vendite in calo? [Mi scriva per 30 minuti gratuiti](/contact): troviamo la causa e stimiamo il ritorno.

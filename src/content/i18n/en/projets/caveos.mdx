@@ -1,0 +1,24 @@
+---
+period: "June and July 2026"
+kind: "iOS app"
+reason: "Managing a wine cellar with no signal and without depending on a manufacturer."
+description: "CaveOS, an iPhone app for managing a wine cellar, written in Swift: works offline, reads bottle labels and syncs with a server written in Go."
+urlLabel: "View on the App Store"
+---
+
+CaveOS tells you what is in your cellar, where it is stored and when to open it. The app is published on the App Store.
+
+## Why this project
+
+A cellar is often a basement with no signal. So the app had to work entirely offline: browsing, adding, moving and finding a bottle. It is also independent of wine cabinet brands, and the inventory can be exported.
+
+## What I did
+
+- The inventory, with a cellar map and storage by slot.
+- Label reading with the camera.
+- An estimate of when to drink each wine, with reminders.
+- A Go server that fills in details when there is a connection.
+
+## The hardest part
+
+Putting a bottle away had to take less effort than writing nothing down. I redid that whole part in July, until a bottle could be placed in a single gesture.

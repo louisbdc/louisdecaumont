@@ -1,0 +1,197 @@
+{
+  "slugs": { "projects": "projets", "contact": "contact" },
+  "nav": {
+    "projects": "Projets",
+    "method": "Méthode",
+    "about": "À propos",
+    "website": "Création de site",
+    "modelling": "Modélisation 3D",
+    "blog": "Blog",
+    "contact": "Contact",
+    "main": "Menu principal",
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "skip": "Aller au contenu principal",
+    "home": "Accueil",
+    "breadcrumb": "Fil d'Ariane"
+  },
+  "footer": {
+    "tagline": "Développeur web et mobile freelance à Lyon.",
+    "site": "Site",
+    "services": "Services",
+    "posts": "Derniers articles",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "cookies": "Gérer les cookies",
+    "languages": "Langues"
+  },
+  "services": {
+    "creation-site-internet-lyon": "Création de site à Lyon",
+    "modelisation-3d": "Modélisation et animation 3D",
+    "configurateur-3d": "Configurateur 3D",
+    "modelisation-3d-maison": "Modélisation 3D de maison",
+    "visite-virtuelle-immobilier": "Visite virtuelle immobilière",
+    "site-internet-architecte": "Site internet d'architecte",
+    "services/site-web-3d": "Site web 3D",
+    "services/developpeur-shopify": "Développeur Shopify",
+    "services/application-mobile": "Application mobile",
+    "services/application-web-sur-mesure": "Application web sur mesure",
+    "services/refonte-site-internet": "Refonte de site internet"
+  },
+  "cookies": {
+    "text": "Ce site utilise Google Analytics pour mesurer l'audience. Aucun cookie publicitaire n'est déposé.",
+    "more": "En savoir plus",
+    "refuse": "Refuser",
+    "accept": "Accepter"
+  },
+  "identity": "Louis de Caumont est un développeur web et mobile freelance basé à Lyon, en activité depuis 2024. Il réalise des sites internet, des boutiques en ligne, des applications mobiles et de la modélisation 3D interactive pour le web. Il travaille pour des indépendants, des artisans et des PME, à Lyon et à distance partout en France. Il est diplômé d'Epitech Lyon (bac +5, RNCP niveau 7).",
+  "jobTitle": "Développeur web et mobile freelance",
+  "home": {
+    "metaTitle": "Louis de Caumont, développeur web et mobile à Lyon",
+    "metaDescription": "Développeur web et mobile à Lyon. Sites, boutiques en ligne et applications : pourquoi chaque projet existe, et ce que j'y ai fait.",
+    "title": "Louis de Caumont, développeur web et mobile à Lyon",
+    "text": "Je construis des sites, des boutiques et des applications. Ici, je raconte pourquoi chacun existe et ce qu'il a fallu résoudre.",
+    "seeProjects": "Voir mes projets",
+    "contactMe": "Me contacter",
+    "portraitAlt": "Portrait de Louis de Caumont sur l'écran d'un iPhone",
+    "introLabel": "Présentation",
+    "enter": "Entrer dans le site",
+    "orScroll": "ou faites défiler",
+    "selectedTitle": "Quelques projets à lire en premier",
+    "allProjects": "Voir tous les projets, année par année",
+    "servicesTitle": "Ce que je peux construire pour vous",
+    "allServices": "Voir tous les services",
+    "journeyTitle": "Comment j'en suis arrivé là",
+    "projectsOf": "Les projets de {year}",
+    "methodTitle": "L'IA écrit vite. Mon travail est de m'assurer que c'est juste.",
+    "methodText": "Je développe avec des agents IA, encadrés par des règles écrites. Le code sensible passe devant trois relecteurs.",
+    "methodEnd": "Et rien ne part en ligne sans une décision humaine.",
+    "methodButton": "Voir ma méthode",
+    "blogTitle": "Derniers articles",
+    "allPosts": "Tous les articles",
+    "contactTitle": "Un projet à me confier ?",
+    "contactText": "Racontez-moi ce que vous voulez faire, même si ce n'est pas encore clair. Je réponds sous 48 h.",
+    "contactButton": "Me décrire votre projet",
+    "faq": [
+      { "question": "Combien coûte un développeur web freelance à Lyon ?", "answer": "Chez moi, un site vitrine sur mesure coûte entre 3 000 et 8 000 €, une boutique en ligne entre 8 000 et 25 000 € et une application web entre 10 000 et 40 000 €. Le devis est gratuit et son prix est fixe." },
+      { "question": "Combien coûte une application mobile ?", "answer": "De 5 000 à 12 000 € pour une application simple, de 12 000 à 30 000 € avec des comptes et des données partagées, et jusqu'à 60 000 € avec paiement et administration." },
+      { "question": "Combien de temps faut-il pour créer un site internet ?", "answer": "3 à 6 semaines pour un site vitrine, 4 à 8 semaines pour une boutique en ligne, 3 à 6 mois pour une application web." },
+      { "question": "Freelance ou agence web à Lyon ?", "answer": "Une agence convient à un gros projet qui demande plusieurs métiers en même temps. Avec un freelance, vous parlez à la personne qui code, et votre budget va dans le site." },
+      { "question": "Site sur mesure ou WordPress ?", "answer": "WordPress convient à beaucoup de sites et se prend en main vite. Le sur-mesure s'ouvre plus vite, demande moins de mises à jour et s'adapte à des besoins particuliers. Si WordPress est le meilleur choix pour vous, je vous le dirai." },
+      { "question": "Comment trouver un bon développeur web à Lyon ?", "answer": "Regardez des sites qu'il a mis en ligne, ouvrez-les sur votre téléphone et demandez ce qu'il a fait lui-même. Vérifiez que le devis dit à qui appartient le code et ce qui se passe après la livraison." },
+      { "question": "Que se passe-t-il après la mise en ligne ?", "answer": "Une heure de formation et 30 jours de garantie corrective sont compris. Ensuite, un forfait de maintenance mensuel existe, il est facultatif." }
+    ]
+  },
+  "reviewers": [
+    { "title": "Le critique", "text": "Il lit sans rien modifier. Pour chaque défaut, il doit donner un scénario concret où ça casse." },
+    { "title": "Le casseur", "text": "Il écrit des tests hostiles et joue l'utilisateur pressé, maladroit ou malveillant." },
+    { "title": "Le testeur", "text": "Il ouvre l'application, suit le parcours, contrôle la base de données et rapporte ce qu'il a vu." }
+  ],
+  "years": {
+    "2024": "Encore étudiant, j'apprends Flutter sur une vraie application, avec de vrais utilisateurs.",
+    "2025": "Fin d'Epitech et premiers sites en ligne. Je découvre que mettre un site en ligne ne suffit pas : il faut aussi qu'on le trouve. Le Carnet en Ligne devient mon projet principal.",
+    "2026": "Je lance davantage de choses par moi-même : des applications natives, des outils pour mon propre usage, des boutiques en ligne. Le Carnet en Ligne et les sites déjà livrés continuent en parallèle."
+  },
+  "service": {
+    "quote": "Demander un devis gratuit",
+    "faqTitle": "Vos questions",
+    "priceRange": "{min} à {max} €",
+    "examples": "Exemples : ",
+    "related": "À voir aussi",
+    "before": "Avant",
+    "after": "Après"
+  },
+  "offers": [
+    { "title": "Création de site vitrine", "description": "De 5 à 15 pages pour présenter votre activité et recevoir des demandes.", "delay": "3 à 6 semaines" },
+    { "title": "Création de site e-commerce", "description": "Une boutique avec catalogue, panier et paiement, reliée à Shopify ou à Stripe.", "delay": "4 à 8 semaines" },
+    { "title": "Refonte de site internet", "description": "Le site est reconstruit et chaque ancienne adresse est redirigée, pour garder le référencement acquis.", "delay": "" },
+    { "title": "Application web", "description": "Comptes, tableau de bord, base de données : un outil pour vos clients ou pour votre équipe.", "delay": "3 à 6 mois" }
+  ],
+  "appOffers": [
+    { "title": "Application simple", "description": "Quelques écrans, sans compte ni données partagées." },
+    { "title": "Application avec comptes", "description": "Des utilisateurs, des données partagées et des notifications." },
+    { "title": "Application complète", "description": "Paiement, administration et règles propres à votre métier." }
+  ],
+  "floors": {
+    "legend": "Choisissez une matière",
+    "tile": "Carrelage ancien",
+    "concrete": "Béton coulé",
+    "gravel": "Béton désactivé",
+    "alt": "Terrasse d'une maquette 3D, matière : {name}"
+  },
+  "objects": { "padlock": "Un mécanisme", "release": "Un bouton", "critic": "Un robot", "press": "Appuyer sur le bouton" },
+  "project": {
+    "alt": "Aperçu : {name}",
+    "visit": "Voir le site",
+    "beforeAlt": "Version précédente du site {name}",
+    "beforeCaption": "Le site avant la dernière refonte.",
+    "newer": "Projet plus récent",
+    "older": "Projet précédent",
+    "others": "Autres projets"
+  },
+  "projectsPage": {
+    "metaTitle": "Projets et parcours | Louis de Caumont",
+    "metaDescription": "Tous mes projets depuis 2024, année par année : pourquoi chacun existe, ce que j'y ai fait et ce qui a été difficile.",
+    "title": "Mes projets, année par année",
+    "text": "Des sites, des boutiques, des applications et des outils. Chaque page raconte pourquoi le projet existe et ce que j'y ai fait.",
+    "jump": "Aller à une année"
+  },
+  "blogPage": {
+    "metaTitle": "Blog : développement web, Next.js et SEO | Louis de Caumont",
+    "metaDescription": "Articles sur le développement web, Next.js, React, SEO et la création de sites performants. Guides pratiques pour entrepreneurs et décideurs.",
+    "title": "Blog : développement web, Next.js et SEO",
+    "text": "Guides pratiques sur le développement web, le SEO et la performance. Pour entrepreneurs et décideurs qui veulent faire les bons choix techniques."
+  },
+  "post": {
+    "back": "Retour au blog",
+    "by": "Par",
+    "minutes": "{n} min de lecture",
+    "next": "À lire ensuite",
+    "faqTitle": "Questions fréquentes",
+    "photoBy": "Photo de",
+    "photoOn": "sur",
+    "ctaTitle": "Un projet en tête ?",
+    "ctaText": "Je conçois des sites sur mesure en Next.js, optimisés pour convertir et performer.",
+    "ctaButton": "Discutons de votre projet",
+    "authorLabel": "À propos de l'auteur",
+    "authorAlt": "Louis de Caumont, développeur web freelance à Lyon",
+    "authorLink": "Voir mon parcours et ma méthode",
+    "table": "Tableau comparatif"
+  },
+  "contactPage": {
+    "metaTitle": "Contact | Louis de Caumont, développeur web à Lyon",
+    "metaDescription": "Décrivez votre projet de site, de boutique ou d'application. Réponse sous 48 h, devis gratuit.",
+    "title": "Travaillons ensemble",
+    "text": "Réponse sous 48 h, devis gratuit.",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom",
+    "email": "Email",
+    "emailPlaceholder": "votre@email.com",
+    "subject": "Sujet",
+    "subjectPlaceholder": "De quoi s'agit-il ?",
+    "message": "Message",
+    "messagePlaceholder": "Décrivez votre projet, vos besoins, vos délais...",
+    "send": "Envoyer le message",
+    "sending": "Envoi en cours...",
+    "success": "Message envoyé avec succès ! Je reviens vers vous sous 48h.",
+    "missing": "Veuillez remplir tous les champs.",
+    "failure": "Une erreur est survenue. Veuillez réessayer.",
+    "unavailable": "Configuration du formulaire manquante.",
+    "phone": "Téléphone",
+    "location": "Localisation",
+    "availability": "Disponibilité",
+    "delay": "Sous 48h",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      { "question": "Comment se déroule un premier échange ?", "answer": "Un appel de 30 minutes, gratuit et sans engagement." },
+      { "question": "Quels sont les délais habituels ?", "answer": "3 à 6 semaines pour un site vitrine, 4 à 8 pour une boutique en ligne, 3 à 6 mois pour une application web." },
+      { "question": "Que comprend le tarif ?", "answer": "Conception, développement, tests, mise en ligne, SEO technique et formation. Maintenance en option." }
+    ]
+  },
+  "notFound": {
+    "title": "Cette page n'existe pas",
+    "text": "L'adresse a peut-être changé.",
+    "home": "Revenir à l'accueil"
+  }
+}

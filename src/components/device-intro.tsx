@@ -41,7 +41,13 @@ function playThrough(track: HTMLElement, stage: HTMLElement) {
   requestAnimationFrame(step)
 }
 
-export function DeviceIntro({ children }: Readonly<{ children: React.ReactNode }>) {
+interface IntroText {
+  readonly introLabel: string
+  readonly enter: string
+  readonly orScroll: string
+}
+
+export function DeviceIntro({ text, children }: Readonly<{ text: IntroText; children: React.ReactNode }>) {
   const trackRef = useRef<HTMLElement>(null)
   const stageRef = useRef<HTMLDivElement>(null)
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -178,7 +184,7 @@ export function DeviceIntro({ children }: Readonly<{ children: React.ReactNode }
   }, [])
 
   return (
-    <section ref={trackRef} data-phase="dark" aria-label="Présentation" className="mac-intro">
+    <section ref={trackRef} data-phase="dark" aria-label={text.introLabel} className="mac-intro">
       <div ref={stageRef} className="mac-stage">
         <canvas ref={canvasRef} aria-hidden="true" className="mac-canvas" />
         <div className="mac-open absolute inset-x-0 z-10 flex-col items-center gap-2 text-[#c4c4c6]">
@@ -187,9 +193,9 @@ export function DeviceIntro({ children }: Readonly<{ children: React.ReactNode }
             onClick={() => trackRef.current && stageRef.current && playThrough(trackRef.current, stageRef.current)}
             className="min-h-12 cursor-pointer rounded-lg bg-[#f2f2f0] px-6 text-lg font-medium text-[#0b0b0c] hover:bg-white"
           >
-            Entrer dans le site
+            {text.enter}
           </button>
-          <p>ou faites défiler</p>
+          <p>{text.orScroll}</p>
         </div>
         <div ref={screenRef} className="mac-screen clair bg-background">
           {children}

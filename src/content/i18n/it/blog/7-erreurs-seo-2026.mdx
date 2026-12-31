@@ -1,0 +1,135 @@
+---
+slug: "errori-seo"
+title: "I 7 errori SEO che frenano il Suo sito nel 2026"
+seoTitle: "Errori SEO: i 7 che frenano il sito nel 2026"
+description: "I 7 errori SEO tecnici e di contenuto che fanno perdere traffico nel 2026: come riconoscerli con strumenti gratuiti, quanto pesano e come risolverli."
+keywords: ["errori seo", "audit seo", "problemi seo sito", "sito non compare su google", "analisi seo"]
+coverAlt: "Facciata vista dal basso in bianco e nero, immagine dei punti ciechi di un’analisi SEO"
+faq:
+  - question: "Come capisco se il mio sito ha problemi SEO?"
+    answer: "Tre segnali: traffico organico fermo o in calo da tre mesi, pagine chiave fuori dalla prima pagina per le parole chiave scelte, problemi segnalati in Google Search Console. Un’analisi completa richiede uno o due giorni e fa emergere la maggior parte dei problemi."
+  - question: "Dopo una correzione, quando si vedono i risultati?"
+    answer: "Tra 4 e 12 settimane, secondo l’intervento e la concorrenza. I blocchi tecnici (noindex, robots.txt) si risolvono anche in 2 settimane. Contenuti e link interni richiedono da 2 a 6 mesi."
+  - question: "Serve un’analisi SEO ogni anno?"
+    answer: "Sì, almeno. Google pubblica ogni anno diversi aggiornamenti importanti e molti piccoli ritocchi. Un sito in ordine nel 2024 può perdere terreno nel 2026 senza aver cambiato nulla."
+  - question: "I meta keywords servono ancora?"
+    answer: "No, dal 2009. Google non li legge. Si concentri su titolo e meta description, che influiscono sui clic."
+  - question: "Ripetere troppo le parole chiave penalizza?"
+    answer: "Sì. Google riconosce l’eccesso e retrocede le pagine. Usi la parola principale in modo naturale, con varianti, e pensi alla leggibilità. Se il testo letto ad alta voce suona forzato, è troppo."
+  - question: "Quante parole deve avere un articolo SEO?"
+    answer: "Non c’è una regola fissa: la lunghezza deve rispondere all’intento di chi cerca. L’obiettivo è fare meglio dei primi cinque risultati."
+  - question: "I backlink contano ancora nel 2026?"
+    answer: "Moltissimo, sulle ricerche competitive. Conta la qualità: un link da una testata riconosciuta o da un blog di settore vale più di molti link da elenchi generici. I link comprati in massa vengono individuati e penalizzati."
+  - question: "Il mio sito non ha autorevolezza. Da dove comincio?"
+    answer: "Da tre azioni: 3-5 articoli di riferimento di alta qualità su temi specifici, la SEO tecnica in ordine e 5-10 link di qualità (interviste, podcast, articoli ospiti). Preveda da 6 a 12 mesi."
+---
+
+Un sito può essere curato e restare invisibile su Google. Gli errori SEO più frequenti sono sette: pagine in concorrenza tra loro, titoli trascurati, pochi link interni, lentezza, dati strutturati assenti, contenuti duplicati e parole chiave scelte a caso.
+
+Di rado dipendono da mancanza di soldi o di impegno. Si accumulano senza che nessuno li noti, perché il sito sembra funzionare.
+
+## 1. La cannibalizzazione delle parole chiave
+
+**Il problema:** più pagine puntano alla stessa ricerca. Google non sa quale scegliere e le posiziona tutte male.
+
+**Come verificarlo:** cerchi su Google `site:suodominio.it parola chiave`. Se escono più pagine, c’è concorrenza interna. In Search Console, alla voce Rendimento, filtri per query e guardi quanti indirizzi compaiono.
+
+**Effetto:** posizioni perse.
+
+**Soluzioni:** unire le pagine ripetitive con un reindirizzamento 301, differenziare gli angoli (chi sono, cosa vendo, per chi), assegnare a ogni pagina una sola parola principale.
+
+È successo anche al mio sito: pagina iniziale e pagina dei servizi puntavano alla stessa ricerca. Ho risolto riposizionando la pagina iniziale su «siti web e app su misura», durante un [restyling](/blog/refonte-site-web).
+
+## 2. Titoli e meta description trascurati
+
+**Il problema:** titolo troppo lungo, duplicato o senza parola chiave. Descrizione vuota o automatica.
+
+**Come verificarlo:** Screaming Frog, gratuito fino a 500 indirizzi, elenca tutti i titoli e le descrizioni.
+
+**Effetto:** meno clic a parità di posizione.
+
+**Regole:** titolo di 50-60 caratteri con la parola chiave all’inizio e il marchio alla fine, descrizione di 150-160 caratteri con un vantaggio chiaro, testi unici per ogni pagina.
+
+## 3. Link interni deboli
+
+**Il problema:** le pagine più importanti non ricevono link dal resto del sito, e Google le considera secondarie.
+
+**Come verificarlo:** nel rapporto Link di Search Console ordini le pagine per numero di link interni. Una pagina importante con meno di 3 link è isolata.
+
+**Regole:** ogni articolo rimanda a 2 o 3 articoli collegati e a una pagina commerciale. Ogni pagina commerciale rimanda a uno o due servizi e a un articolo. Il piè di pagina elenca le pagine chiave.
+
+## 4. Core Web Vitals in rosso
+
+**Il problema:** sito lento o instabile. Dal 2021 Google penalizza le pagine con valori scarsi.
+
+**Come verificarlo:** «Segnali web essenziali» in Search Console e PageSpeed Insights per i dettagli.
+
+**Effetto:** meno traffico organico.
+
+**Soluzioni:** per il LCP immagini leggere, [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh) veloce e CSS essenziale. Per l’INP meno JavaScript e script esterni rimandati. Per il CLS dimensioni dichiarate per immagini e video. La [guida ai Core Web Vitals](/blog/core-web-vitals-2026) spiega tutto.
+
+## 5. Dati strutturati assenti
+
+**Il problema:** senza Schema.org in JSON-LD si perdono i risultati arricchiti (stelle, prezzi, FAQ) che aumentano i clic.
+
+**Come verificarlo:** con il [test dei risultati avanzati](https://search.google.com/test/rich-results).
+
+**Effetto:** spesso meno clic rispetto a un concorrente che li mostra.
+
+**Schemi indispensabili:** `Organization` o `LocalBusiness` nella pagina iniziale, `Article` e `BreadcrumbList` negli articoli, `FAQPage` dove ci sono domande, `Product` nelle schede prodotto, `Service` nelle pagine dei servizi.
+
+## 6. Contenuti duplicati
+
+**Il problema:** più indirizzi mostrano lo stesso testo, oppure il testo è copiato da cataloghi, traduzioni automatiche o testi generati da IA e non rivisti.
+
+**Come verificarlo:** in Search Console, l’avviso di pagina duplicata senza versione canonica. Copyscape controlla l’originalità.
+
+**Effetto:** Google indicizza un solo indirizzo, spesso quello sbagliato.
+
+**Soluzioni:** tag `<link rel="canonical">` ovunque, reindirizzamenti 301 per le varianti (con o senza www, barra finale, parametri UTM), contenuti originali o molto arricchiti.
+
+## 7. Nessuna strategia di parole chiave
+
+**Il problema:** si scrive d’istinto, puntando a ricerche troppo difficili o che nessuno fa.
+
+**Come verificarlo:** elenchi gli ultimi 10 articoli con la loro parola chiave, controlli il volume in Google Keyword Planner e guardi i primi 10 risultati. Se sono tutti siti molto autorevoli, è fuori portata.
+
+**Metodo:** scelga 3-5 temi legati alla Sua attività, punti a parole con volume medio (100-1.000 ricerche al mese) e bassa difficoltà, cerchi in Search Console le ricerche in cui è tra la quinta e la quindicesima posizione.
+
+## Altri tre errori rari ma gravi
+
+**Il robots.txt che blocca tutto.** Una riga `Disallow: /` dimenticata esclude l’intero sito. Apra `suodominio.it/robots.txt` e controlli.
+
+**Il noindex sulle pagine chiave.** Un `<meta name="robots" content="noindex">` rimasto dalla versione di prova fa sparire la pagina. Controlli il codice sorgente.
+
+**La migrazione senza reindirizzamenti.** Cambiare indirizzi senza 301 fa perdere molte posizioni. Il metodo è in [migrare da WordPress a Next.js](/blog/migrer-wordpress-vers-next-js).
+
+## Come faccio un’analisi SEO
+
+1. **Quadro generale:** traffico degli ultimi 12 mesi, pagine e ricerche principali
+2. **Tecnica:** robots.txt, sitemap, canonical, Core Web Vitals, resa sul telefono
+3. **Contenuti:** struttura dei titoli, lunghezza, parole chiave, doppioni
+4. **Singole pagine:** titoli, descrizioni, testi alternativi, link interni, schemi
+5. **Fuori dal sito:** backlink, ricerche del marchio, citazioni
+6. **Priorità:** impatto contro fatica, i cinque interventi del mese
+
+Per un sito da 50 a 200 pagine servono uno o due giorni. Il risultato sono 20-40 azioni concrete in ordine di priorità.
+
+## Quanto costa risolvere
+
+| Intervento | Impegno | Budget |
+|---|---|---|
+| Analisi completa e piano d’azione | 1-2 giorni | 1.000-2.500 € |
+| Titoli e descrizioni di 50 pagine | 2 giorni | 800-1.500 € |
+| Riorganizzazione dei link interni | 3-5 giorni | 1.500-3.500 € |
+| Ottimizzazione dei Core Web Vitals | 3-7 giorni | 2.000-5.000 € |
+| Dati strutturati completi | 1-2 giorni | 800-2.000 € |
+| Rifacimento tecnico completo | 4-12 settimane | 4.000-12.000 € |
+
+Il tempo per ripagare le correzioni dipende da traffico e margini.
+
+## La mia offerta
+
+Nei miei progetti la SEO tecnica fa parte dello sviluppo: HTML semantico, metadati dinamici, dati strutturati, sitemap automatica e velocità, senza plugin aggiuntivi.
+
+Il Suo sito non si posiziona? [Mi scriva per un colloquio gratuito di 30 minuti](/contact) e individuiamo i tre interventi prioritari.

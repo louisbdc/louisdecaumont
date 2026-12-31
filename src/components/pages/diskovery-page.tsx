@@ -1,5 +1,6 @@
 "use client"
 
+import type { ReactNode } from "react"
 import Image from "next/image"
 import { motion } from "framer-motion"
 import {
@@ -21,7 +22,6 @@ import {
   X,
   Zap,
 } from "lucide-react"
-import { Breadcrumb } from "@/components/breadcrumb"
 import { DownloadCounter } from "@/components/diskovery/download-counter"
 import { WindowChrome } from "@/components/diskovery/window-chrome"
 import { DiskUsageMockup } from "@/components/diskovery/disk-usage-mockup"
@@ -133,22 +133,20 @@ const stack = [
 ]
 
 export function DiskoveryPage({
+  breadcrumb,
   downloadCount = null,
 }: {
+  readonly breadcrumb: ReactNode
   readonly downloadCount?: number | null
 }) {
   return (
     <div className="relative overflow-hidden pt-28">
       {/* ───────────── Hero ───────────── */}
       <section className="mx-auto max-w-7xl px-6">
-        <Breadcrumb items={[{ label: "Projets" }, { label: "Diskovery" }]} />
+        {breadcrumb}
 
         <div className="grid items-center gap-12 *:min-w-0 lg:grid-cols-2 lg:gap-8">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
-          >
+          <div>
             <Image
               src="/diskovery-icon.png"
               alt="Icône de l'application Diskovery"
@@ -194,7 +192,7 @@ export function DiskoveryPage({
               macOS 14+ · Apple Silicon & Intel · ~3 Mo · sans installateur
             </p>
             <DownloadCounter count={downloadCount} />
-          </motion.div>
+          </div>
 
           <motion.div
             initial={{ opacity: 0, scale: 0.96, y: 20 }}

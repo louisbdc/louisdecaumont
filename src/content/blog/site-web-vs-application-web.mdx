@@ -18,17 +18,17 @@ faq:
   - question: "Faut-il un site web avant de lancer une application web ?"
     answer: "Oui dans la quasi-totalité des cas. L'application web a besoin d'un site marketing pour expliquer le produit, attirer les utilisateurs, faire du SEO et générer des leads. Sauf cas très spécifiques (B2B grands comptes, app distribuée par partenariat), tout SaaS commence par un site vitrine."
   - question: "Combien coûte une application web vs un site web ?"
-    answer: "Un site vitrine sur mesure coûte 3 000 à 15 000 EUR. Une application web (MVP SaaS) commence à 8 000 EUR pour un projet simple, et peut monter à 40 000 EUR pour une V1 complète avec authentification, paiement, dashboard. Le rapport est typiquement de 1 pour 4 à 1 pour 10 entre les deux."
+    answer: "Un site vitrine sur mesure coûte 3 000 à 8 000 EUR. Une application web (MVP SaaS) commence à 10 000 EUR pour un projet simple, et peut monter à 40 000 EUR pour une V1 complète avec authentification, paiement, dashboard."
   - question: "Une application web nécessite-t-elle des compétences différentes ?"
     answer: "Oui. Un site web demande front-end et SEO. Une application web ajoute back-end, base de données, authentification, sécurité, scaling, et souvent paiement. C'est pourquoi les freelances qui font des sites vitrines ne sont pas tous capables de livrer une application web, et inversement."
   - question: "Une application web peut-elle remplacer une application mobile ?"
-    answer: "Pour la majorité des cas, oui. Une web app moderne (PWA, Progressive Web App) installable sur l'écran d'accueil, fonctionnant hors-ligne et envoyant des notifications, couvre 80 pourcents des besoins d'une app native. L'app native devient nécessaire si vous avez besoin d'accéder à des fonctions matérielles spécifiques (caméra avancée, géolocalisation continue, capteurs biométriques)."
+    answer: "Pour la majorité des cas, oui. Une web app moderne (PWA, Progressive Web App) installable sur l'écran d'accueil, fonctionnant hors-ligne et envoyant des notifications, couvre une grande partie des besoins d'une app native. L'app native devient nécessaire si vous avez besoin d'accéder à des fonctions matérielles spécifiques (caméra avancée, géolocalisation continue, capteurs biométriques)."
   - question: "Qu'est-ce qu'un SaaS ?"
     answer: "SaaS signifie Software as a Service. C'est une application web vendue par abonnement, accessible depuis n'importe quel navigateur. Les exemples : Notion, Slack, Stripe, Mailchimp, Shopify. Tous fonctionnent dans le navigateur et facturent au mois ou à l'année."
   - question: "Combien de temps pour développer une application web ?"
     answer: "Entre 6 semaines et 6 mois selon le périmètre. Un MVP minimaliste (authentification, dashboard simple, une fonctionnalité métier) sort en 6 à 10 semaines. Une V1 complète avec paiement récurrent, gestion utilisateurs, API publique, demande 3 à 6 mois. Pour le détail, voir mon article sur les délais de création."
   - question: "Quelle stack technique pour une application web en 2026 ?"
-    answer: "Pour le front : Next.js avec TypeScript et Tailwind CSS. Pour le back : Node.js + Express ou Fastify, ou alors les API routes Next.js directement. Pour la base de données : PostgreSQL avec Prisma. Pour l'authentification : NextAuth ou Clerk. Pour les paiements : Stripe. Pour l'hébergement : Vercel + Supabase ou Railway. Cette stack couvre 90 pourcents des besoins SaaS."
+    answer: "Pour le front : Next.js avec TypeScript et Tailwind CSS. Pour le back : Node.js + Express ou Fastify, ou alors les API routes Next.js directement. Pour la base de données : PostgreSQL avec Prisma. Pour l'authentification : NextAuth ou Clerk. Pour les paiements : Stripe. Pour l'hébergement : Vercel + Supabase ou Railway. Cette stack couvre la plupart des besoins SaaS."
 related: ["prix-application-mobile", "delai-creation-site-web", "combien-coute-un-site-internet"]
 ---
 
@@ -93,9 +93,9 @@ Beaucoup de produits sont à mi-chemin. Un blog avec un compte utilisateur pour 
 | **Authentification** | Non | Oui (NextAuth, Clerk, Auth0) |
 | **Hébergement** | Vercel, Netlify | Vercel + DB hostée (Supabase, PlanetScale) |
 | **Maintenance technique** | Légère | Régulière (sécurité, scaling, logs) |
-| **Délai création** | 3-12 semaines | 6 semaines à 6+ mois |
-| **Budget initial** | 3 000 - 15 000 EUR | 8 000 - 50 000+ EUR |
-| **Coûts récurrents** | 50-500 EUR/an | 600-12 000 EUR/an |
+| **Délai création** | 3-6 semaines (vitrine) | 3-6 mois (6-10 semaines pour un MVP) |
+| **Budget initial** | 3 000 - 8 000 EUR (vitrine) | 10 000 - 40 000 EUR |
+| **Coûts récurrents** | 50-500 EUR/an | 1 200-12 000 EUR/an |
 
 Pour les fourchettes de prix détaillées, lisez [Prix d'un site internet](https://louisdecaumont.fr/blog/combien-coute-un-site-internet).
 
@@ -138,7 +138,7 @@ Vous avez besoin d'une application web si :
 - Plateforme de formation en ligne avec progression utilisateur
 - E-commerce avec gestion fine du compte client (suivi, retours, abonnements)
 
-Dans ces cas, un "site web amélioré avec un plugin" est une fausse économie : ça crashera dans les six mois.
+Dans ces cas, un "site web amélioré avec un plugin" est une fausse économie : cela finit souvent mal.
 
 ## La combinaison gagnante : site marketing + application
 
@@ -180,7 +180,7 @@ Une application web coûte 100 à 1 000 EUR par mois minimum en infrastructure (
 
 ### Erreur 4 : développer une app native quand une PWA suffit
 
-Une application native iOS + Android coûte souvent 30 000 EUR ou plus (voir [les prix d'une application mobile](/blog/prix-application-mobile)). Une PWA (Progressive Web App) couvre 80 pourcents des besoins pour 8 000 à 25 000 EUR. Pour 90 pourcents des projets B2B, la PWA est le bon choix.
+Une application mobile coûte de 5 000 à 60 000 EUR chez un freelance (voir [les prix d'une application mobile](/blog/prix-application-mobile)). Une PWA (Progressive Web App) couvre une grande partie des besoins avec un seul développement web, à partir de 10 000 EUR. Pour beaucoup de projets B2B, c'est le bon choix.
 
 ## Comment décider rapidement
 
@@ -198,7 +198,7 @@ Voici les questions à vous poser dans l'ordre.
    - Non → site web (avec éventuellement une intégration tierce)
    - Oui → application web
 
-4. **Suis-je prêt à investir au moins 8 000 EUR initial + 100 EUR/mois ?**
+4. **Suis-je prêt à investir au moins 10 000 EUR initial + 100 EUR/mois ?**
    - Non → restez sur un site web et utilisez des outils tiers (Calendly, Stripe Checkout, MailerLite)
    - Oui → application web pertinente
 

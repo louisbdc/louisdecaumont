@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useCallback } from "react"
 import Link from "next/link"
+import type { Ui } from "@/i18n/ui"
 
 const STORAGE_KEY = "cookie-consent"
 
@@ -20,7 +21,7 @@ function updateConsent(granted: boolean) {
   })
 }
 
-export function CookieConsent() {
+export function CookieConsent({ text, privacyHref }: { readonly text: Ui["cookies"]; readonly privacyHref: string }) {
   const [visible, setVisible] = useState(false)
 
   const handleChoice = useCallback((granted: boolean) => {
@@ -54,13 +55,12 @@ export function CookieConsent() {
         >
           <div className="mx-auto flex max-w-4xl flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Ce site utilise Google Analytics pour mesurer l&apos;audience.
-              Aucun cookie publicitaire n&apos;est déposé.{" "}
+              {text.text}{" "}
               <Link
-                href="/confidentialite"
+                href={privacyHref}
                 className="underline transition-colors hover:text-foreground"
               >
-                En savoir plus
+                {text.more}
               </Link>
             </p>
             <div className="flex shrink-0 gap-3">
@@ -68,13 +68,13 @@ export function CookieConsent() {
                 onClick={() => handleChoice(false)}
                 className="rounded-md border border-border min-h-11 px-5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
               >
-                Refuser
+                {text.refuse}
               </button>
               <button
                 onClick={() => handleChoice(true)}
                 className="rounded-md bg-foreground min-h-11 px-5 text-sm text-background transition-colors hover:bg-foreground/90"
               >
-                Accepter
+                {text.accept}
               </button>
             </div>
           </div>

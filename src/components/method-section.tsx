@@ -3,8 +3,7 @@
 import { useEffect, useRef } from "react"
 import Link from "next/link"
 import type { TIMELINE as Timeline } from "@/lib/agent-scene"
-import { buttonClass } from "@/components/page-hero"
-import { reviewers } from "@/lib/reviewers"
+import { buttonClass } from "@/components/button-class"
 import { mountScrollScene } from "@/lib/scroll-scene"
 
 // Même condition que le bloc « Trois relecteurs » de globals.css.
@@ -17,7 +16,22 @@ function window01(t: number, from: number, to: number, fade = 0.035) {
   return Math.max(0, Math.min(1, (t - from) / fade, (to - t) / fade))
 }
 
-export function MethodSection() {
+interface MethodText {
+  readonly methodTitle: string
+  readonly methodText: string
+  readonly methodEnd: string
+  readonly methodButton: string
+}
+
+export function MethodSection({
+  text,
+  reviewers,
+  href,
+}: {
+  readonly text: MethodText
+  readonly reviewers: readonly { readonly title: string; readonly text: string }[]
+  readonly href: string
+}) {
   const rootRef = useRef<HTMLElement>(null)
   const canvasRef = useRef<HTMLCanvasElement>(null)
 
@@ -110,11 +124,10 @@ export function MethodSection() {
       <div className="lenses-stage">
         <canvas ref={canvasRef} aria-hidden="true" />
         <h2 data-part="title" className="lenses-title titre-section">
-          L&apos;IA écrit vite. Mon travail est de m&apos;assurer que c&apos;est juste.
+          {text.methodTitle}
         </h2>
         <p data-part="intro" className="lenses-intro text-xl leading-relaxed text-foreground/90 sm:text-2xl sm:leading-relaxed">
-          Je développe avec des agents IA, encadrés par des règles écrites. Le code sensible passe devant trois
-          relecteurs.
+          {text.methodText}
         </p>
         <ul className="lenses-cards">
           {reviewers.map((reviewer) => (
@@ -129,13 +142,13 @@ export function MethodSection() {
         ))}
         <div data-part="end" className="lenses-end">
           <p className="text-2xl font-semibold leading-snug tracking-tight sm:text-3xl">
-            Et rien ne part en ligne sans une décision humaine.
+            {text.methodEnd}
           </p>
           <Link
-            href="/methode"
+            href={href}
             className={`mt-7 ${buttonClass}`}
           >
-            Voir ma méthode
+            {text.methodButton}
           </Link>
         </div>
       </div>

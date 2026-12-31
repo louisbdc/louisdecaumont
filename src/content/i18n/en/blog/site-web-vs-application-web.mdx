@@ -1,0 +1,151 @@
+---
+slug: "website-vs-web-application"
+title: "Website vs web application: which does your business need?"
+seoTitle: "Website vs web app: a 2026 guide"
+description: "What is the difference between a website and a web application? How to choose, concrete examples, costs and timescales for decision makers in 2026."
+keywords: ["website vs web application", "web app development", "difference between website and web app", "what is a web application", "website or web app"]
+coverAlt: "Two modern buildings mirrored in black and white, a picture of the choice between a website and a web application"
+faq:
+  - question: "What is the difference between a website and a web application?"
+    answer: "A website is read: it presents information, articles or a catalogue. A web application is used: people sign in, handle data and complete tasks. A page presenting a medical practice is a website, its online booking tool is a web application."
+  - question: "Do I need a website before launching a web application?"
+    answer: "Almost always. The application needs a marketing site to explain the product, attract users, rank in search and win enquiries. Apart from special cases, every SaaS starts with one."
+  - question: "How do the costs compare?"
+    answer: "A bespoke business website costs €3,000 to €8,000, more for a larger one. A web application starts at €10,000 for a simple MVP and can reach €40,000 for a full first version with sign-in, payments and dashboard."
+  - question: "Does a web application need different skills?"
+    answer: "Yes. A website needs front-end and SEO skills. An application adds back end, database, sign-in, security, scaling and often payments. Not every website freelancer can deliver one, and vice versa."
+  - question: "Can a web application replace a mobile app?"
+    answer: "In most cases, yes. A progressive web app can be added to the home screen, work offline and send notifications, covering most native app needs. Native is needed for specific hardware (advanced camera, continuous location, biometric sensors)."
+  - question: "What is SaaS?"
+    answer: "Software as a Service: a web application sold by subscription and used in any browser, such as Notion, Slack, Stripe, Mailchimp or Shopify."
+  - question: "How long does a web application take to build?"
+    answer: "Between 6 weeks and 6 months. A lean MVP (sign-in, simple dashboard, one core feature) takes 6 to 10 weeks. A full first version with recurring payments, user management and a public API takes 3 to 6 months."
+  - question: "Which technology for a web application in 2026?"
+    answer: "Next.js with TypeScript and Tailwind CSS at the front, Node.js or Next.js API routes at the back, PostgreSQL with Prisma, NextAuth or Clerk for sign-in, Stripe for payments, and Vercel with Supabase or Railway for hosting. This covers most SaaS needs."
+---
+
+Website vs web application: one is read, the other is used. If visitors read and contact you, you need a website. If they sign in, save data or pay a subscription, you need a web application.
+
+Confusing the two is costly: a website with a member area bolted on through a plugin soon becomes hard to develop.
+
+In this article:
+
+- **The real difference**
+- **When you need which**, with examples
+- **Cost and time** for each
+- **How to combine them**
+
+## The difference in one sentence
+
+**A website is read. A web application is used.** That changes cost, time, team, maintenance and SEO strategy.
+
+### A website
+
+It delivers information. People arrive, read and leave. Interaction is limited to browsing, scrolling, clicking and filling in a contact form.
+
+Examples: a business site, a blog, a portfolio, an institutional site, a product page without checkout, a catalogue with no basket or accounts.
+
+### A web application
+
+It delivers a function. People sign in, complete a task and handle their own data.
+
+Examples: project tools (Notion, Trello), a payments dashboard (Stripe), online banking, a booking tool, a B2B SaaS platform, a social network, a shop with customer accounts and order tracking.
+
+### The grey area
+
+A blog with comment accounts, a shop with a basket, a catalogue with a price calculator. As a rule, as soon as there is sign-in, user data or complex business logic, you are in web application territory, with a back end, security, scaling and a bigger [budget](/blog/combien-coute-un-site-internet).
+
+## Side by side
+
+| Criterion | Website | Web application |
+|---|---|---|
+| **Purpose** | Inform, present, attract | Let people act and manage data |
+| **Interaction** | Reading, contact form | Sign-in, working with data |
+| **Complexity** | Low to medium | Medium to very high |
+| **Front end** | Next.js, React or WordPress | Next.js, React, highly interactive |
+| **Back end** | Optional | Required (Node.js, REST or GraphQL) |
+| **Database** | Optional | Required (PostgreSQL, MongoDB) |
+| **Sign-in** | No | Yes (NextAuth, Clerk, Auth0) |
+| **Hosting** | Vercel, Netlify | Vercel plus hosted database (Supabase, PlanetScale) |
+| **Maintenance** | Light | Regular (security, scaling, logs) |
+| **Build time** | 3 to 6 weeks | 3 to 6 months (less for a lean MVP) |
+| **Initial budget** | €3,000 to €8,000 | €10,000 to €40,000 |
+| **Running costs** | €50 to €500 a year | €600 to €12,000 a year |
+
+Detailed ranges are in [how much a website costs](/blog/combien-coute-un-site-internet).
+
+## When you need a website
+
+- You want to be known or win enquiries
+- Visitors do not sign in
+- Your online offer has no business logic
+- You do not earn from people using a tool
+
+Examples: a law firm, a fine dining restaurant with a simple booking form, a photographer's portfolio, a medical practice linking to an online booking service, a new cosmetics brand with a product page.
+
+In all these, an application would be over-engineering.
+
+## When you need a web application
+
+- Users come back to complete a task
+- You need accounts
+- You handle personal or business data
+- Your business model rests on the use of a tool
+- You charge a subscription
+
+Examples: a coaching platform with a private area, a scheduling tool for small firms, a marketplace, a B2B tool connected to a client's ERP, a niche social network, online courses with progress tracking, a shop with rich customer accounts.
+
+Here, an "improved website with a plugin" is a false economy that is likely to fail within months.
+
+## Marketing site plus application
+
+For nearly every SaaS, the best approach uses both.
+
+**The marketing site** (`yourdomain.com`): product presentation, feature pages, an SEO blog and a path to sign-up, built as static Next.js.
+
+**The application** (`app.yourdomain.com`): sign-in, dashboard, business logic and payments, built with Next.js, a back end and a database.
+
+Each part can then be optimised on its own. Notion, Stripe, Linear and Vercel all follow this model.
+
+**Unsure what size of project you need?** [A free 30-minute call](/contact) to clarify it before you pay for too much or too little.
+
+## Common mistakes
+
+### Building an application out of pride
+
+"My competitor has a platform, so I need one." Not necessarily. Build what you need, not what you think will impress.
+
+### Turning a WordPress site into an application
+
+Adding member, payment and booking plugins creates an unstable patchwork: they clash, security weakens and speed collapses. Beyond three major functional plugins, start a proper web application.
+
+### Underestimating running costs
+
+An application costs at least €100 to €1,000 a month in infrastructure, plus ongoing development. If your business model cannot carry €1,200 to €12,000 a year, reconsider the scope.
+
+### Building a native app when a progressive web app will do
+
+A native iOS and Android app means building the screens twice (see [what a mobile app costs](/blog/prix-application-mobile)). A progressive web app covers most needs for less, and suits most B2B projects.
+
+## Deciding quickly
+
+1. **Will users sign in regularly?** No: website. Yes: web application.
+2. **Will you handle data that belongs to users?** No: a website is enough. Yes: web application.
+3. **Does your business model rest on people using a tool?** No: website, perhaps with an outside service. Yes: web application.
+4. **Can you invest at least €10,000, then €100 a month?** No: stay with a website and outside tools (Calendly, Stripe Checkout, MailerLite). Yes: a web application makes sense.
+
+If you answered yes to the first three and no to the fourth, it is too early. Test your market with a website and ready-made tools first.
+
+## Time and cost in detail
+
+See [how long it takes to build a website](/blog/delai-creation-site-web) and [how much a website costs](/blog/combien-coute-un-site-internet).
+
+## What I offer
+
+I design and build both: business websites and bespoke web applications. Every project starts with a free scoping session to work out what you really need, given your goals, budget and product maturity.
+
+For how I work, see [website design and development in Lyon](/creation-site-internet-lyon).
+
+---
+
+**Have a project but not sure of its scope?** A free 30-minute call to clarify what you need. [Get in touch](/contact).

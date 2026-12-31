@@ -1,0 +1,25 @@
+---
+period: "Sinds april 2026"
+kind: "Android-app en webplatform"
+reason: "Geven met de pinpas in de kerk, nu bijna niemand meer kleingeld heeft."
+description: "Stips, contactloos geven voor parochies: een Android-app gekoppeld aan een betaalterminal, met een webomgeving om elke gift afzonderlijk te volgen."
+---
+
+Met Stips geef je zonder contant geld, bij het offerblok of tijdens de collecte. Een Android-telefoon toont de bedragen, een betaalterminal int, en de parochie ziet haar giften online.
+
+## Waarom dit project
+
+Kerkgangers hebben steeds minder kleingeld bij zich. Eerst zat Stips in de code van Le Carnet en Ligne. Eind oktober 2026 haalde ik het eruit om er een zelfstandige dienst van te maken, met eigen site, server en database.
+
+## Wat ik deed
+
+- De Android-app in Kotlin, die via Bluetooth met de terminal praat.
+- Een tweede app die de telefoon op Stips vergrendelt, updates installeert en hulp op afstand mogelijk maakt.
+- De omgeving voor parochies: organisaties, catalogus, rapporten, afstemming met de bank.
+- Hulpmiddelen voor de beheerder, waaronder een agent die helpt verzoeken af te handelen.
+
+## Het lastigste
+
+Een kerk heeft vaak slecht bereik. Een geaccepteerde gift wordt daarom eerst op de telefoon opgeslagen en verzonden zodra het netwerk terug is. Ze mag niet verloren gaan en niet twee keer vertrekken.
+
+De keuze voor Kotlin staat in [Flutter of native](/blog/flutter-ou-natif), het budget in [wat een mobiele app kost](/blog/prix-application-mobile).

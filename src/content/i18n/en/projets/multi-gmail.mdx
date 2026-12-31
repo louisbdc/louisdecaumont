@@ -1,0 +1,15 @@
+---
+period: "November 2026"
+kind: "Tool"
+reason: "Giving Claude access to several Gmail inboxes instead of just one."
+description: "Multi-Gmail, an MCP server that links several Gmail inboxes to Claude through a single connector, instead of one inbox at a time, with OAuth."
+imageNote: "The admin page, with example addresses."
+---
+
+Across my projects, I have several email addresses. The Gmail connector I was using handled only one. So I wrote a small server that brings them together: each request simply says which inbox it means.
+
+## What I did
+
+- The Google sign-in for each account.
+- Access protected by OAuth, with single-use invitations.
+- An admin page, and installation on my server.

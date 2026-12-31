@@ -5,7 +5,15 @@ import type { FAQ } from "@/lib/blog"
 const keepTogether = (text: string) => text.replace(/ (?=€|\?|:|\d{3}\b)/g, "\u00a0")
 
 /** Questions repliées, avec les données structurées que lisent Google et les IA. */
-export function FaqSection({ items, className = "" }: { readonly items: readonly FAQ[]; readonly className?: string }) {
+export function FaqSection({
+  items,
+  title = "Vos questions",
+  className = "",
+}: {
+  readonly items: readonly FAQ[]
+  readonly title?: string
+  readonly className?: string
+}) {
   return (
     <section className={className}>
       <JsonLd
@@ -19,7 +27,7 @@ export function FaqSection({ items, className = "" }: { readonly items: readonly
           })),
         }}
       />
-      <h2 className="titre-section">Vos questions</h2>
+      <h2 className="titre-section">{title}</h2>
       <div className="mt-10 max-w-4xl space-y-3">
         {items.map((item) => (
           <details key={item.question} className="group rounded-xl bg-card [&_summary::-webkit-details-marker]:hidden">

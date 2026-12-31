@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Deux dispositions racines (français, autres langues) : la page 404 a la sienne.
+  experimental: { globalNotFound: true },
   async redirects() {
     return [
       {

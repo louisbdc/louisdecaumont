@@ -1,0 +1,196 @@
+---
+slug: "next-js-vs-wordpress"
+title: "Next.js vs WordPress: which should you choose in 2026?"
+seoTitle: "Next.js vs WordPress: the 2026 guide"
+description: "Next.js vs WordPress compared on speed, SEO, security and total cost over three years, to help you choose the right option for your website."
+keywords: ["next.js vs wordpress", "wordpress alternative", "next.js website", "is next.js good for seo", "headless wordpress"]
+coverAlt: "Grey-scale modern architecture in contrasting black and white, a picture of the two approaches of Next.js and WordPress"
+faq:
+  - question: "Is Next.js free?"
+    answer: "Yes, it is open source. Hosting on Vercel is free for personal use and paid for a business (US$20 a month). The cost lies in development, not the technology."
+  - question: "Can I migrate from WordPress to Next.js?"
+    answer: "Yes. WordPress content can be exported and restructured for Next.js. The migration generally takes a few weeks, depending on the size of the site."
+  - question: "Is WordPress dead?"
+    answer: "No. It remains a good choice for blogs, editorial sites and small shops. Where speed and security matter, alternatives such as Next.js are gaining ground."
+  - question: "Do I need a developer to maintain a Next.js site?"
+    answer: "For simple content changes, a headless CMS such as Strapi or Sanity can be connected. You edit in a visual interface and the site updates itself."
+  - question: "Is Next.js good for SEO?"
+    answer: "Excellent. It offers server rendering and static generation built in, so Google receives a complete HTML page rather than an empty shell waiting for JavaScript. Metadata, sitemap and structured data are part of the framework."
+  - question: "How do loading times compare?"
+    answer: "A bespoke Next.js site is usually much faster than a typical WordPress site. Next.js serves pages prepared in advance, without querying a database on each visit."
+  - question: "Is WordPress less secure than Next.js?"
+    answer: "WordPress is the most targeted content management system. It has more weak points: vulnerable plugins, an exposed database, a public admin page. A static Next.js site has none of these."
+  - question: "What does each cost?"
+    answer: "As market ranges, WordPress costs €3,000 to €8,000 up front with yearly costs on top, and bespoke Next.js €5,000 to €15,000 with very little maintenance. Over three years the totals are comparable. For a business website, I charge €3,000 to €8,000."
+  - question: "Can WordPress be used as the CMS for Next.js?"
+    answer: "Yes, that is headless WordPress. It manages the content and Next.js displays it. You keep the familiar editor with the speed of Next.js."
+  - question: "Is Next.js suited to online shops?"
+    answer: "Yes. It works with Shopify, Stripe, Snipcart and others, and better speed helps conversion."
+---
+
+Next.js vs WordPress in short: WordPress suits you if you publish often on a small budget. Next.js suits you if speed, security and a bespoke design matter more. The first costs less at the start, the second needs less upkeep.
+
+WordPress runs a large part of the web and it is a good tool. It is simply not the best choice for everyone.
+
+The criteria compared here:
+
+- **Speed:** loading times and Core Web Vitals
+- **SEO:** technical search optimisation
+- **Security:** weak points and maintenance
+- **Total cost:** development, [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh) and upkeep over three years
+- **Room to grow**
+
+I work with Next.js every day and have also worked with WordPress. The aim is to give you what you need to decide.
+
+## What are they?
+
+**WordPress** is a content management system created in 2003. You build a site through a visual interface with themes and plugins, without writing code. That is its great strength.
+
+**Next.js** is a framework based on React, created by Vercel in 2016. You have to write code, and in return you control the display, speed and architecture.
+
+WordPress is a finished product you customise. Next.js is a tool for building your own.
+
+## Speed
+
+Speed is a business matter. The longer a page takes to load, the more visitors leave.
+
+### WordPress: fast with effort
+
+A bare WordPress is reasonably quick, but nobody uses it bare. A typical site carries:
+- A theme with 200 to 500KB of unused CSS
+- 15 to 30 plugins (forms, SEO, caching, security, analytics)
+- PHP processing on every page load
+- A MySQL database in constant use
+
+So [loading times](/blog/pourquoi-mon-site-est-lent) are often long without optimisation. A caching plugin (WP Rocket, W3 Total Cache) helps, but it is a plaster on an architecture not designed for speed.
+
+### Next.js: fast by design
+
+Next.js generates static pages or renders them on the server, so the browser receives a finished page:
+- No database query on each visit
+- Only the necessary JavaScript is loaded
+- Built-in image optimisation (resizing, lazy loading, WebP, AVIF)
+- Content delivered from close to the visitor
+
+In Next.js, I aim for a Lighthouse score of 90 or more and very short load times.
+
+| Measure | WordPress (theme and plugins) | Next.js (bespoke) |
+|---|---|---|
+| Load time | Often slow | Usually fast |
+| Lighthouse score | Often average | Often above 90 |
+| Page weight | Often heavy | Usually light |
+| HTTP requests | Many | Few |
+
+## SEO
+
+Excellent content on a slow, badly structured site stays invisible.
+
+### WordPress: it works, with plugins
+
+WordPress relies on plugins such as Yoast SEO or Rank Math for meta tags, sitemap, structured data and breadcrumbs. Each adds code, and some basics stay hard:
+
+- Server rendering is geared to PHP and plugins
+- [Core Web Vitals](/blog/core-web-vitals-2026) are often poor because of plugins
+- HTML structure depends on the theme
+- URLs are sometimes badly handled (categories, tags, redirects)
+
+### Next.js: part of the architecture
+
+- **Server or static rendering:** Google gets a complete page
+- **Metadata** for each page with no plugin, including Open Graph
+- **Structured data** written into the code
+- **Sitemap and robots.txt** generated automatically
+- **Core Web Vitals** strong by default
+
+When I built the site for [Joconde Retraite](https://www.joconderetraite.com/), each page had its own meta tags, structured data and clean URL structure, all in the code and with no plugin.
+
+## Security
+
+Is WordPress really a risk? More than Next.js, yes.
+
+### WordPress: a favourite target
+
+Because it is so widespread, it attracts attackers. The main routes:
+
+- **Vulnerable plugins** left un-updated
+- **Badly coded themes** (SQL injection, cross-site scripting)
+- **An exposed database** on a poorly set-up server
+- **Brute force** on the `/wp-admin` login page
+
+It needs vigilance: weekly plugin updates, monitoring and regular backups.
+
+### Next.js: a smaller target
+
+A static Next.js site has no exposed database, public admin panel or third-party plugins. Risks remain, such as securing APIs and managing environment variables, but they are of another order. On Vercel you get automatic HTTPS, security headers and protection against denial-of-service attacks.
+
+## Total cost over three years
+
+These are market ranges, agencies included, not my price list. For a business website, I charge €3,000 to €8,000. Check the current hosting rate with the host.
+
+| Item | WordPress | Bespoke Next.js |
+|---|---|---|
+| Initial development | €3,000 to €8,000 | €5,000 to €15,000 |
+| Hosting per year | €100 to €500 | About US$240 (Vercel Pro) |
+| Premium plugins per year | €300 to €800 | €0 |
+| Technical maintenance per year | €500 to €1,500 | €0 to €500 |
+| **Total over 3 years** | **€5,700 to €16,400** | **€5,700 to €17,200** |
+
+Over three years **the totals are comparable**. The difference is in how they are spread: WordPress is cheaper to start and keeps charging, Next.js asks more up front and very little afterwards.
+
+## Room to grow
+
+The question is also whether the site will still cope in two years.
+
+### WordPress: flexible up to a point
+
+A form, a shop, a member area: there is a plugin for each. The limits show when you go beyond standard needs:
+- Custom features mean custom plugins, complex and costly
+- Traffic spikes are hard without dedicated infrastructure
+- Connecting CRM, ERP or business tools takes workarounds
+
+### Next.js: built to grow
+
+You can add custom features, connect any API, handle millions of static pages and scale automatically.
+
+When I built [SparkHub](https://www.sparkhub.fr/), the SaaS platform grew from a simple dashboard into a full tool with analytics, user management and a REST API. The Next.js architecture absorbed that with no rebuild. With WordPress, it would have meant starting again.
+
+## How to decide
+
+### Choose WordPress if
+
+- Your budget is **under €3,000**
+- You want to **manage content yourself** without code
+- It is a **blog or simple business site**
+- You need **no custom features**
+- Speed is **not critical**
+
+### Choose Next.js if
+
+- You want a **fast, well-ranked** site from day one
+- You need **custom features** (SaaS, dashboard, business tool)
+- **Security** is a priority
+- You think **long term**
+- You want **Lighthouse 90+** and green Core Web Vitals
+
+### Summary
+
+| Criterion | WordPress | Next.js |
+|---|---|---|
+| Ease of use | Excellent | Needs a developer |
+| Speed | Average | Excellent |
+| Technical SEO | Good (with plugins) | Excellent (built in) |
+| Security | Higher risk | Low risk |
+| Initial cost | Low | Moderate to high |
+| Three-year cost | Moderate to high | Low to moderate |
+| Room to grow | Limited | Very wide |
+| Your independence | High | Varies |
+
+## My recommendation
+
+If your site drives business, invest in a tool built to perform. If it is a personal blog or temporary site, WordPress does the job.
+
+I build in Next.js because it is the best way to secure speed, security and rankings. You can judge for yourself: open [the sites I have put online](/projets) and test them with PageSpeed Insights.
+
+---
+
+**Ready to start?** I build bespoke Next.js websites designed to convert and perform. [Get in touch](/contact).

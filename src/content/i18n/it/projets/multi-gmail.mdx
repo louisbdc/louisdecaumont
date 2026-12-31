@@ -1,0 +1,15 @@
+---
+period: "Novembre 2026"
+kind: "Strumento"
+reason: "Dare a Claude l’accesso a più caselle Gmail, invece di una sola."
+description: "Multi-Gmail, un server MCP che collega più caselle Gmail a Claude con un unico connettore, invece di una casella alla volta. Accesso protetto da OAuth."
+imageNote: "La pagina di amministrazione, con indirizzi di esempio."
+---
+
+Tra i vari progetti ho più indirizzi. Il connettore Gmail che usavo ne gestiva uno solo. Ho quindi scritto un piccolo server che li riunisce: ogni richiesta indica semplicemente la casella interessata.
+
+## Che cosa ho fatto
+
+- Il collegamento a Google per ogni account.
+- L’accesso protetto da OAuth, con inviti monouso.
+- Una pagina di amministrazione e l’installazione sul mio server.

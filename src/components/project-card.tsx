@@ -1,14 +1,24 @@
 import Image from "next/image"
 import Link from "next/link"
+import type { Locale } from "@/i18n/config"
+import { fill, getUi } from "@/i18n/ui"
 import type { Project } from "@/lib/projects"
 
-export function ProjectCard({ project, large = false }: { readonly project: Project; readonly large?: boolean }) {
+export function ProjectCard({
+  project,
+  large = false,
+  locale = "fr",
+}: {
+  readonly project: Project
+  readonly large?: boolean
+  readonly locale?: Locale
+}) {
   return (
-    <Link href={`/projets/${project.slug}`} className="group block">
+    <Link href={project.path} className="group block">
       <div className="overflow-hidden rounded-xl bg-muted">
         <Image
           src={project.image}
-          alt={`Aperçu du projet ${project.title}`}
+          alt={fill(getUi(locale).project.alt, { name: project.title })}
           width={1280}
           height={800}
           sizes={large ? "(max-width: 1280px) 100vw, 960px" : "(max-width: 640px) 100vw, 480px"}

@@ -16,11 +16,11 @@ faq:
   - question: "Quand est-il temps de refondre son site web ?"
     answer: "Cinq signaux clairs : design daté de plus de 4 à 5 ans, performance dégradée (PageSpeed sous 60), trafic organique qui stagne ou baisse depuis 6 mois, fonctionnalités manquantes qui freinent le business, ou maintenance technique excessive (plus de 1 500 EUR par an de bugs et patches). Si vous cumulez 2 ou 3 de ces signaux, la refonte est pertinente."
   - question: "Combien coûte une refonte de site web ?"
-    answer: "Entre 4 000 et 25 000 EUR selon la taille et la complexité. Site vitrine 5-10 pages : 4 000 à 8 000 EUR. Site vitrine avancé avec blog : 8 000 à 15 000 EUR. E-commerce : 10 000 à 25 000 EUR. SaaS : 15 000 EUR et plus. La refonte est généralement 20 à 40 pourcents plus chère qu'une création from scratch équivalente, à cause du travail de migration et de conservation SEO."
+    answer: "Entre 4 000 et 12 000 EUR pour un site vitrine sur mesure. Site vitrine 5-10 pages : 4 000 à 8 000 EUR. Site vitrine avancé avec blog : 8 000 à 12 000 EUR. E-commerce : 8 000 à 25 000 EUR. Application web : 10 000 à 40 000 EUR. La refonte est souvent plus chère qu'une création from scratch équivalente, à cause du travail de migration et de conservation SEO."
   - question: "Combien de temps prend une refonte ?"
-    answer: "Entre 6 et 16 semaines selon la taille. Site vitrine 5 pages : 6 à 8 semaines. Site avancé avec blog : 8 à 12 semaines. E-commerce : 12 à 16 semaines. Les délais incluent l'audit, le design, le développement, la migration de contenu, les redirections et les tests. Le facteur ralentissant numéro un : la disponibilité du client pour valider les étapes."
+    answer: "Entre 6 et 16 semaines selon la taille. Site vitrine 5 pages : 6 à 8 semaines. Site avancé avec blog : 8 à 12 semaines. E-commerce : 12 à 16 semaines. C'est plus long qu'une création (3 à 6 semaines pour une vitrine, 4 à 8 pour une boutique), car les délais incluent l'audit, le design, le développement, la migration de contenu, les redirections et les tests. Le facteur ralentissant numéro un : la disponibilité du client pour valider les étapes."
   - question: "Vais-je perdre mon référencement Google après la refonte ?"
-    answer: "Pas si la refonte est bien préparée. Avec un audit SEO complet, des redirections 301 systématiques pour chaque URL qui change, et la préservation du contenu existant, on conserve 95 pourcents des positions Google. Une chute temporaire de 2 à 6 semaines est normale, le retour au niveau initial se fait en 2 à 3 mois."
+    answer: "Le risque est limité si la refonte est bien préparée : audit SEO complet, redirections 301 pour chaque URL qui change, et préservation du contenu existant. Une baisse temporaire reste possible."
   - question: "Faut-il prévenir les utilisateurs de la refonte ?"
     answer: "Oui, mais avec mesure. Pour une refonte design avec mêmes URLs, communiquer en interne aux équipes (ventes, support) suffit. Pour une refonte avec changement de structure, prévenir les clients réguliers par newsletter 1 à 2 semaines avant. Pour un changement de marque ou positionnement, communication marketing complète recommandée."
   - question: "Faut-il garder la même technologie ou changer ?"
@@ -28,7 +28,7 @@ faq:
   - question: "Que faire pendant la refonte ? Site offline ?"
     answer: "Jamais. Le site actuel reste en ligne tant que le nouveau n'est pas prêt. Le développement se fait sur un environnement de staging (sous-domaine type new.exemple.com ou preview Vercel). La bascule se fait via un changement DNS coordonné, instantané pour les utilisateurs. Aucune coupure de service."
   - question: "Comment éviter les conflits avec le prestataire pendant la refonte ?"
-    answer: "Trois bonnes pratiques : un cahier des charges détaillé avant de signer, un planning avec milestones et délais clairs, des points hebdomadaires de 30 minutes en visio. Les conflits naissent presque toujours d'attentes non formalisées. Une refonte sans cahier des charges aboutit dans 60 pourcents des cas à des désaccords budgétaires."
+    answer: "Trois bonnes pratiques : un cahier des charges détaillé avant de signer, un planning avec milestones et délais clairs, des points hebdomadaires de 30 minutes en visio. Les conflits naissent presque toujours d'attentes non formalisées. Une refonte sans cahier des charges aboutit souvent à des désaccords budgétaires."
   - question: "Quelle est la différence entre refonte et création ?"
     answer: "Une création part de zéro : pas de site existant, pas de contenu, pas d'historique SEO. Une refonte intègre l'existant : audit du contenu, conservation des URLs, plan de redirections, préservation du référencement. La refonte ajoute des contraintes que la création n'a pas, ce qui justifie son coût supérieur à périmètre fonctionnel équivalent."
 related: ["migrer-wordpress-vers-next-js", "7-erreurs-seo-2026", "cahier-des-charges-site-web"]
@@ -42,7 +42,7 @@ Dans cet article, je détaille :
 
 - **Quand refondre** (et quand ne pas refondre)
 - **La méthode en 7 étapes** d'une refonte
-- **Comment préserver votre SEO** sans perdre de positions Google
+- **Comment préserver votre SEO** en limitant le risque de perdre des positions Google
 - **Les pièges classiques** qui ruinent une refonte
 
 Exemple réel : [Joconde de Retraite](/projets/joconde-de-retraite), un site que j'ai refait.
@@ -61,7 +61,7 @@ Score PageSpeed sous 60, temps de chargement supérieur à 4 secondes, [Core Web
 
 ### Signal 3 : trafic SEO en baisse continue
 
-Si votre trafic organique baisse de 20 à 30 % sur 6 à 12 mois sans changement éditorial, c'est un signal que votre site est dépassé techniquement ou structurellement. Refondre permet de repartir sur des bases saines.
+Si votre trafic organique baisse nettement sur 6 à 12 mois sans changement éditorial, c'est un signal que votre site est dépassé techniquement ou structurellement. Refondre permet de repartir sur des bases saines.
 
 ### Signal 4 : fonctionnalités manquantes
 
@@ -69,18 +69,18 @@ Vous voulez ajouter un espace client, un module de réservation, un blog actif, 
 
 ### Signal 5 : maintenance technique excessive
 
-Vous payez plus de 1 500 EUR par an pour faire fonctionner un site qui devrait être autonome. Plugins qui se contredisent, mises à jour qui cassent l'affichage, failles de sécurité. La refonte sur stack moderne réduit ces coûts à zéro ou presque.
+Vous payez plus de 1 500 EUR par an pour faire fonctionner un site qui devrait être autonome. Plugins qui se contredisent, mises à jour qui cassent l'affichage, failles de sécurité. La refonte sur stack moderne réduit souvent fortement ces coûts.
 
 ### Quand NE PAS refondre
 
 - Votre site fonctionne et génère du business sans accroc
 - Vous voulez juste rafraîchir le design (réfléchir à un simple "redesign" pour 2 000 à 5 000 EUR)
-- Vous avez moins de 5 000 EUR de budget (mieux vaut optimiser l'existant)
+- Vous avez moins de 4 000 EUR de budget (mieux vaut optimiser l'existant)
 - Vous êtes en pleine campagne marketing critique (refondre avant un événement majeur est risqué)
 
 ## La méthode en 7 étapes
 
-Voici l'enchaînement que j'utilise sur chaque projet de refonte. Sauter une étape, c'est s'exposer à des problèmes coûteux.
+Voici l'enchaînement que je suis pour une refonte. Sauter une étape, c'est s'exposer à des problèmes coûteux.
 
 ### Étape 1 : audit complet de l'existant (3-5 jours)
 
@@ -167,7 +167,7 @@ Dans les 4 semaines suivantes, monitoring quotidien de :
 
 ## Préserver votre SEO : les règles d'or
 
-Une refonte mal préparée fait perdre 30 à 50 % du trafic organique pendant des mois. Voici comment éviter ça.
+Une refonte mal préparée peut faire perdre une grande partie du trafic organique pendant des mois. Voici comment éviter ça.
 
 ### Règle 1 : conserver les URLs quand c'est possible
 
@@ -207,7 +207,7 @@ Votre CRM, votre outil de mailing, votre calendrier de réservation, votre live 
 
 ### Piège 4 : négliger le mobile
 
-Si votre nouveau site est superbe sur desktop mais pas optimisé mobile, vous perdez 60 % du trafic. Le design Figma doit inclure les variantes mobile dès le début, pas en option finale.
+Si votre nouveau site est superbe sur desktop mais pas optimisé mobile, vous perdez une grande partie de vos visiteurs. Le design Figma doit inclure les variantes mobile dès le début, pas en option finale.
 
 ### Piège 5 : pas de plan de tests
 
@@ -228,22 +228,24 @@ Voici les fourchettes que je pratique sur mes projets.
 | Type de refonte | Pages | Délai | Budget |
 |---|---|---|---|
 | Site vitrine simple | 5-10 | 6-8 semaines | 4 000 - 8 000 EUR |
-| Site vitrine avancé + blog | 15-30 | 8-12 semaines | 8 000 - 15 000 EUR |
+| Site vitrine avancé + blog | 15-30 | 8-12 semaines | 8 000 - 12 000 EUR |
 | Site éditorial (100+ articles) | 100+ | 12-16 semaines | 12 000 - 25 000 EUR |
-| E-commerce WooCommerce | 50+ | 12-16 semaines | 15 000 - 30 000 EUR |
-| SaaS B2B custom | Variable | 16-24 semaines | 25 000 - 60 000 EUR |
+| E-commerce WooCommerce | 50+ | 12-16 semaines | 8 000 - 25 000 EUR |
+| Application web (SaaS B2B) | Variable | 16-24 semaines | 10 000 - 40 000 EUR |
+
+Une refonte prend plus de temps qu'une création : il faut auditer l'existant, reprendre le contenu et préparer les redirections.
 
 Pour le détail des fourchettes par type de prestataire, lisez [Prix d'un site internet](https://louisdecaumont.fr/blog/combien-coute-un-site-internet).
 
 ## Le retour sur investissement
 
-Une refonte bien menée se rentabilise en 12 à 24 mois sur trois axes :
+Une refonte bien menée peut se rentabiliser sur trois axes :
 
 **Économies de maintenance** : 500 à 2 500 EUR par an de moins en plugins, support, patches sur stack moderne.
 
-**Gains de conversion** : un site rapide convertit 15 à 30 % mieux qu'un [site lent](/blog/pourquoi-mon-site-est-lent). Pour un e-commerce qui génère 100 000 EUR par an, +20 % de conversion = +20 000 EUR.
+**Gains de conversion** : un site rapide convertit généralement mieux qu'un [site lent](/blog/pourquoi-mon-site-est-lent).
 
-**Trafic SEO** : un site moderne avec Core Web Vitals au vert ranke mieux. Sur 12 mois post-refonte, le trafic organique progresse typiquement de 30 à 50 %.
+**Trafic SEO** : des Core Web Vitals au vert sont un atout, sans garantir de meilleures positions.
 
 ## Ce que je propose
 

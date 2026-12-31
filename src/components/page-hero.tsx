@@ -1,9 +1,9 @@
 import type { ReactNode } from "react"
 import Image from "next/image"
 import { Breadcrumb, type BreadcrumbItem } from "@/components/breadcrumb"
+import type { Locale } from "@/i18n/config"
 
-export const buttonClass =
-  "inline-flex min-h-16 items-center justify-center rounded-xl bg-primary px-10 text-xl font-semibold text-primary-foreground transition-colors hover:bg-primary/85 sm:min-h-[4.5rem] sm:px-12 sm:text-2xl"
+export { buttonClass } from "@/components/button-class"
 
 export type HeroImage =
   | "architecte"
@@ -24,6 +24,7 @@ export function PageHero({
   spacious = false,
   compact = false,
   breadcrumb,
+  locale,
   children,
 }: {
   readonly image?: HeroImage
@@ -35,6 +36,7 @@ export function PageHero({
   /** Tête réduite : le contenu de la page est visible dès l'arrivée. */
   readonly compact?: boolean
   readonly breadcrumb: readonly BreadcrumbItem[]
+  readonly locale?: Locale
   readonly children?: ReactNode
 }) {
   return (
@@ -55,7 +57,7 @@ export function PageHero({
       <div className="voile absolute inset-0 -z-10" />
       {compact && <div className="absolute inset-0 -z-10 bg-linear-to-r from-background/80 via-background/65 via-45% to-transparent to-80%" />}
       <div className={`mx-auto w-full max-w-7xl px-6 ${compact ? "pt-24 pb-10 md:pb-14" : `pb-14 md:pt-32 md:pb-20 ${spacious ? "pt-[44svh]" : "pt-32"}`}`}>
-        <Breadcrumb items={breadcrumb} />
+        <Breadcrumb items={breadcrumb} locale={locale} />
         <h1 className="titre-page max-w-4xl">{title}</h1>
         {children && <div className="mt-7 max-w-xl text-lg leading-relaxed text-foreground/85 sm:text-xl sm:leading-relaxed">{children}</div>}
       </div>

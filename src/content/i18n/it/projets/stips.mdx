@@ -1,0 +1,25 @@
+---
+period: "Da aprile 2026"
+kind: "App Android e piattaforma web"
+reason: "Permettere di donare in chiesa con la carta, ora che quasi nessuno ha spiccioli."
+description: "Stips, la donazione contactless per le parrocchie: un’app Android collegata a un terminale di pagamento e un’area web per seguire ogni offerta."
+---
+
+Stips serve a donare senza contanti, alla cassetta delle offerte o durante la questua. Un telefono Android mostra gli importi, un terminale incassa e la parrocchia ritrova le donazioni online.
+
+## Perché questo progetto
+
+I fedeli hanno sempre meno monete in tasca. All’inizio Stips viveva nel codice di Le Carnet en Ligne. A fine ottobre 2026 l’ho estratto per farne un servizio indipendente, con il suo sito, il suo server e il suo database.
+
+## Che cosa ho fatto
+
+- L’app Android in Kotlin, che dialoga via Bluetooth con il terminale.
+- Una seconda app che blocca il telefono su Stips, installa gli aggiornamenti e permette l’assistenza a distanza.
+- L’area delle parrocchie: organizzazioni, catalogo, rapporti, riconciliazione con la banca.
+- Strumenti per il gestore, tra cui un agente che lo aiuta a trattare le richieste.
+
+## La parte più difficile
+
+In chiesa spesso il segnale è debole. Una donazione accettata viene quindi salvata sul telefono prima di qualsiasi invio, poi trasmessa quando torna la rete. Non deve perdersi né partire due volte.
+
+La scelta di Kotlin è spiegata in [Flutter o nativo](/blog/flutter-ou-natif), il budget in [quanto costa un’app mobile](/blog/prix-application-mobile).

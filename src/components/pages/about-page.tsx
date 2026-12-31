@@ -1,7 +1,7 @@
 import Link from "next/link"
 import { FaqSection } from "@/components/faq-section"
 import type { FAQ } from "@/lib/blog"
-import { buttonClass } from "@/components/page-hero"
+import { buttonClass } from "@/components/button-class"
 import { ImageCompare } from "@/components/image-compare"
 import { Portrait } from "@/components/portrait"
 import { Breadcrumb } from "@/components/breadcrumb"

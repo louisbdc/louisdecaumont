@@ -1,0 +1,159 @@
+---
+slug: "wordpress-migreren-naar-next-js"
+title: "WordPress migreren naar Next.js: de complete aanpak"
+seoTitle: "WordPress migreren naar Next.js: zo doe je dat"
+description: "WordPress migreren naar Next.js met zo weinig mogelijk risico voor je posities: de stappen, de valkuilen, de doorlooptijd en de kosten op een rij."
+keywords: ["wordpress migreren", "wordpress naar next.js", "website migratie seo", "headless wordpress"]
+coverAlt: "Modern gebouw van onderaf in zwart-wit, als beeld van de verbouwing van een webproject"
+faq:
+  - question: "Hoe lang duurt een migratie van WordPress naar Next.js?"
+    answer: "Vier tot acht weken voor een bedrijfssite van 10 tot 30 pagina’s, drie weken voor een goed opgezette site van vijf pagina’s en tot zes maanden voor een site met duizenden artikelen. Het overzetten en herstructureren van de inhoud kost de meeste tijd."
+  - question: "Verlies ik mijn posities in Google?"
+    answer: "Dat risico beperk je door dezelfde URL’s te houden of alles met 301 door te sturen, de inhoud intact te laten en de koppenstructuur te bewaren. Een tijdelijke dip blijft mogelijk."
+  - question: "Wordt mijn inhoud automatisch overgezet?"
+    answer: "Je kunt exporteren via de REST API van WordPress of als XML. Onder 100 artikelen gaat dat snel. Daarboven is een eigen script nodig dat de HTML omzet naar MDX of gestructureerde gegevens."
+  - question: "Kan ik WordPress als beheeromgeving houden?"
+    answer: "Ja, dat heet headless WordPress. Je houdt de vertrouwde editor en Next.js haalt de inhoud op via de API. Dat maakt de overstap makkelijker, maar levert iets minder snelheid op dan een volledig statische site."
+  - question: "Wat kost een migratie?"
+    answer: "€ 4.000 tot € 12.000 voor een bedrijfssite, afhankelijk van omvang, functies en hoeveelheid inhoud. Redactionele sites en webshops kosten meer. Een gewone bedrijfssite kost ongeveer € 6.000 tot € 9.000. Migreren is duurder dan nieuw bouwen, door het uitzoekwerk en het behoud van SEO."
+  - question: "Wat gebeurt er met mijn plug-ins?"
+    answer: "Elke plug-in wordt vervangen door een functie van Next.js of een externe dienst. Yoast SEO is niet meer nodig. Contact Form 7 wordt een React-formulier met bijvoorbeeld Resend of EmailJS. WooCommerce wordt Stripe of headless Shopify."
+  - question: "Wordt mijn site echt sneller?"
+    answer: "Bijna altijd. Dezelfde inhoud laadt statisch in Next.js meestal veel sneller dan in een gewone WordPress-site. Ook de Lighthouse-score gaat vaak flink omhoog."
+  - question: "Kan ik zelf migreren?"
+    answer: "Als je developer bent, ja. Redirects, structuur en controle vooraf en achteraf vragen wel SEO-kennis. Een mislukte migratie kan je maandenlang veel organisch verkeer kosten."
+  - question: "Wanneer kun je beter niet migreren?"
+    answer: "Bij een redactie van vijf of meer niet-technische schrijvers, bij afhankelijkheid van heel specifieke plug-ins, bij een budget onder € 5.000 of als je site goed werkt zonder problemen met snelheid of veiligheid."
+---
+
+WordPress migreren naar Next.js loont als je site traag blijft ondanks alle instellingen, als plug-ins elkaar tegenwerken of als onderhoud te duur wordt. Is je site snel en publiceer je vaak zelf, houd dan WordPress.
+
+Het grootste risico is de redirects vergeten. Daar verlies je je posities in Google.
+
+In dit artikel lees je wanneer je migreert, mijn aanpak in zes stappen voor een [vernieuwing](/blog/refonte-site-web), de SEO-valkuilen en de kosten.
+
+## Waarom wel of niet migreren
+
+### Vier goede redenen
+
+**1. Snelheid.** WordPress met veel plug-ins is vaak traag, Next.js meestal een stuk sneller. Het meeste verkeer komt van mobiel, en trage pagina’s kosten bezoekers en verkoop.
+
+**2. Veiligheid.** WordPress is een geliefd doelwit: verouderde plug-ins, een blootgestelde database, een openbare inlogpagina, een oude PHP-versie. Een statische Next.js-site op Vercel heeft die ingangen niet.
+
+**3. Vaste kosten.** WordPress-onderhoud kost € 500 tot € 2.500 per jaar (updates, betaalde plug-ins, snelle [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh), bewaking). Next.js op Vercel Pro kost ongeveer 240 dollar per jaar (controleer het actuele tarief bij de hostingpartij). Over drie jaar betaalt het verschil een deel van de migratie.
+
+**4. Technische SEO.** Sitemap, metatags, JSON-LD, nette URL’s, hreflang, canonicals en snelheid zitten in Next.js ingebouwd. Dat telt mee, zeker sinds de [Core Web Vitals](/blog/core-web-vitals-2026).
+
+### Wanneer je beter blijft
+
+- **Meer dan vijf niet-technische redacteuren.** WordPress is daar uitstekend in, een overstap kan meer wrijving geven dan hij oplost.
+- **Heel specifieke plug-ins**, zoals ingewikkelde boekingssystemen. Die namaken kan duurder zijn dan de hele migratie.
+- **De site werkt en het budget is klein.** Investeer dan in inhoud of marketing.
+
+Twijfel je? [Laten we gratis 30 minuten praten](/contact) over of het voor jou loont.
+
+## De zes stappen
+
+### Stap 1: audit van de huidige site (2 tot 4 dagen)
+
+Ik leg vast:
+
+- Alle geïndexeerde URL’s uit Search Console
+- De drukste pagina’s van de laatste twaalf maanden (Google Analytics)
+- De zoekwoorden waarop de site scoort
+- De actieve plug-ins en hun functie
+- De koppelingen (CRM, e-mail, betalen, agenda)
+
+Een vergeten URL wordt op de dag van livegang een foutpagina.
+
+### Stap 2: structuur en ontwerp in Figma (1 tot 3 weken)
+
+- Bestaande URL’s behouden waar het kan
+- Alleen doorsturen wat echt verandert
+- Ontwerpen voor de telefoon eerst
+
+Het ontwerp wordt goedgekeurd voor de bouw begint. Dat voorkomt de meeste heen-en-weer later.
+
+### Stap 3: inhoud overzetten (3 dagen tot 2 weken)
+
+Onder 50 pagina’s volstaat een XML-export met een script naar Markdown. Bij grotere sites gebruik ik de REST API (`/wp-json/wp/v2/posts`) met een Node.js-script dat:
+
+- Elk artikel als JSON ophaalt
+- De HTML omzet naar MDX met behoud van structuur
+- Afbeeldingen ophaalt en optimaliseert
+- Auteur, datum, categorieën en tags bewaart
+
+De tekst blijft precies gelijk. Voor SEO is dat onmisbaar.
+
+### Stap 4: bouwen in Next.js (2 tot 6 weken)
+
+- **Next.js 16 of hoger** met App Router en Server Components
+- **TypeScript** voor betrouwbaarheid
+- **Tailwind CSS** voor het ontwerpsysteem
+- **MDX** voor redactionele inhoud
+- **next-mdx-remote** voor statische pagina’s
+
+Elke pagina test ik op een voorbeeldversie die jij ook ziet.
+
+### Stap 5: redirectplan met 301 (1 tot 2 dagen)
+
+Dit is de belangrijkste stap. Een adres dat zonder doorverwijzing verandert, is voor Google een verdwenen pagina.
+
+- Een permanente 301 naar de nieuwe URL
+- Ingesteld in `next.config.ts` of via Vercel Edge Middleware
+- Automatisch getest, adres voor adres
+
+Voor 200 URL’s kost de lijst met testen 3 tot 5 uur.
+
+### Stap 6: livegang en bewaking (1 dag en 4 weken)
+
+1. Een testadres zoals `new.voorbeeld.nl` naar Next.js laten wijzen
+2. Elke klantroute, elk formulier en elke pagina testen
+3. Het hoofddomein omzetten naar Vercel
+
+Daarna volg ik in Search Console de indexering, de posities (en of ze zich herstellen) en de Core Web Vitals.
+
+## Drie SEO-valkuilen
+
+### URL’s wijzigen zonder redirect
+
+De belangrijkste oorzaak van verlies. Wordt `/blog/seo-2025` voortaan `/artikelen/seo-2025` zonder 301, dan raak je de opgebouwde waarde kwijt.
+
+### Afbeeldingen vergeten
+
+WordPress serveert beelden vaak uit `/wp-content/uploads/`. Staan ze straks in `/images/` zonder redirect, dan verdwijnen ze uit Google Afbeeldingen.
+
+### De koppenstructuur veranderen
+
+Had elk blogartikel een `<h1>` met de titel, houd dat zo. Een andere opbouw van koppen kan posities kosten.
+
+Een uitgebreide vergelijking staat in [Next.js of WordPress](/blog/next-js-vs-wordpress).
+
+## Kosten en doorlooptijd
+
+| Type migratie | Duur | Budget |
+|---|---|---|
+| Eenvoudige bedrijfssite (5 tot 10 pagina’s) | 3 tot 5 weken | € 4.000 tot € 7.000 |
+| Uitgebreide site (20 tot 30 pagina’s, blog) | 5 tot 8 weken | € 7.000 tot € 12.000 |
+| Redactionele site (100 artikelen of meer) | 8 tot 16 weken | € 12.000 tot € 25.000 |
+| WooCommerce naar Next.js en Stripe | 8 tot 12 weken | € 15.000 tot € 25.000 |
+
+De offerte legt het exacte bedrag vast. Meer over de opbouw van prijzen lees je in [wat een website kost](/blog/combien-coute-un-site-internet).
+
+Je wint het terug op onderhoud (€ 500 tot € 2.500 per jaar) en mogelijk op conversie door een snellere site. Hoe snel je de migratie terugverdient, hangt af van je omzet en je huidige kosten.
+
+## Wat ik aanbied
+
+Ik ontwerp en voer migraties uit met een duidelijk doel: het risico op verlies van organische vindbaarheid zo klein mogelijk houden. Elk project omvat:
+
+- Volledige audit van URL’s, plug-ins en koppelingen
+- Ontwerp van elk scherm in Figma
+- Alle inhoud overgezet zonder redactionele wijzigingen
+- Een redirectplan, adres voor adres getest
+- Livegang en vier weken SEO-bewaking
+
+Meer over mijn aanpak lees je op [de pagina over een website laten maken](/creation-site-internet-lyon).
+
+---
+
+Denk je aan een migratie? In een gratis gesprek van 30 minuten bekijken we haalbaarheid, budget en risico’s. [Neem contact op](/contact).

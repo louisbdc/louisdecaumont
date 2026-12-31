@@ -1,0 +1,72 @@
+---
+slug: "method"
+title: "Developing with AI agents: my method"
+heading: "Developing with AI agents"
+description: "How I develop with AI agents: six steps, three reviewers for the code, tests written to break it, written rules and a human decision before anything goes live."
+intro: "An AI agent is just as confident when it is wrong as when it is right. So I built a method around it."
+image: "freelance"
+vignette: "team"
+related: ["a-propos", "creation-site-internet-lyon", "services/application-web-sur-mesure"]
+contactTitle: "What this changes for your site"
+contactText: "The pace of a small team, one person to talk to, and code that stays yours. Tell me about your project."
+faq:
+  - question: "Who reviews AI-generated code?"
+    answer: "Whoever wrote the code is badly placed to see its faults, and that is true of AI too. Other agents, which did not write it, review it: a critic, a breaker and a tester."
+  - question: "How do you test AI-generated code?"
+    answer: "A test that passes first time proves nothing. The code is damaged on purpose to check that the test fails. The Le Carnet en Ligne repository holds more than 4,000 test files, over 1,200 of them written only to make the code fail."
+  - question: "What safeguards do AI agents have?"
+    answer: "No email leaves a development machine, scheduled tasks are switched off there, nothing is written to production data without an explicit request, a script rejects destructive commands, and passwords and keys stay out of the code."
+---
+
+## Six steps, from request to launch
+
+1. **Frame the request.** What must change, for whom, and how we will know it worked.
+2. **Split into tasks.** One request becomes several small tasks, each with its own agent, branch and copy of the project. Two agents never touch the same files at the same time.
+3. **Code and test.** The agent writes the code and its tests, then runs them.
+4. **Review the code.** Other agents, which did not write it, look for what is wrong. Every reported fault is checked before being fixed.
+5. **Check on screen.** The real journey is played through in the app, on computer and phone, including empty screens and refused access: a page can respond without error and show nothing.
+6. **Go live.** Nothing ships without a human decision. Approved work goes to a staging version first.
+
+## Three agents review the code written by AI
+
+<Columns>
+<Column title="The critic">
+Reads without changing anything. For each fault, it must give a concrete scenario where things break.
+</Column>
+<Column title="The breaker">
+Writes hostile tests and plays the hurried, clumsy or malicious user.
+</Column>
+<Column title="The tester">
+Opens the app, follows the journey, checks the database and reports what it saw.
+</Column>
+</Columns>
+
+| What changes | Review |
+|---|---|
+| Access rights, payment, personal data, emails, deletion | All three |
+| A screen or a behaviour | Critic and tester |
+| Text or styling | A simple read-through |
+
+## Tests written to break the code
+
+- A double click on “Save”, or going back halfway through a form.
+- Accented names, ligatures and both kinds of apostrophe.
+- Midnight local time, when the server runs on universal time.
+- Zero results, or a division by zero that shows a wrong figure with no error.
+- Two tabs open on the same record.
+- Another customer's ID typed by hand into the address.
+
+## Written code rules in every project
+
+Each repository has a rules file the agent reads before starting. When a bug reaches production, it becomes a rule, so it does not come back.
+
+- **Think before coding.** State assumptions. If a request can be read two ways, ask instead of deciding silently.
+- **The minimum that solves the problem.** No option or feature nobody asked for. If there is a simpler solution, suggest it.
+- **Surgical changes.** Touch only what is needed and follow the existing style. A fault spotted along the way is reported, not quietly fixed.
+- **Success that can be checked.** A bug is first reproduced by a failing test. When that test passes, the bug is fixed.
+
+On [Le Carnet en Ligne](/projets/le-carnet-en-ligne), around twenty documents also describe each feature: where the code is, how it works, which traps to avoid. If the feature changes, its document changes the same day.
+
+## Four projects built this way
+
+<Projects names="vauvel, oya, sparkhub, multi-gmail" />

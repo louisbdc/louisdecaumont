@@ -1,0 +1,25 @@
+---
+period: "Since April 2026"
+kind: "Android app and web platform"
+reason: "Letting people give to their church by card when nobody carries coins any more."
+description: "Stips, contactless giving for parishes: an Android app linked to a card terminal, and a web space to follow every donation, even after offline use."
+---
+
+Stips lets people give without cash, at the collection box or during the collection. An Android phone shows the amounts, a card terminal takes the payment and the parish sees its donations online.
+
+## Why this project
+
+Churchgoers carry less and less change. At first, Stips lived inside the code of Le Carnet en Ligne. In late October 2026, I moved it out into an independent service, with its own site, server and database.
+
+## What I did
+
+- The Android app in Kotlin, talking to the terminal over Bluetooth.
+- A second app that locks the phone to Stips, installs updates and allows remote troubleshooting.
+- The parish area: organisations, catalogue, reports, bank reconciliation.
+- Tools for the operator, including an agent that helps handle requests.
+
+## The hardest part
+
+Churches often have poor signal. So an accepted donation is saved on the phone before anything is sent, then passed on when the connection returns. It must not be lost or sent twice.
+
+The choice of Kotlin is explained in [Flutter or native](/blog/flutter-ou-natif), and the budget in [the cost of a mobile app](/blog/prix-application-mobile).

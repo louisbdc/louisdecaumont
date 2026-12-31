@@ -1,0 +1,15 @@
+---
+period: "November 2026"
+kind: "Hulpmiddel"
+reason: "Claude toegang geven tot meerdere Gmail-boxen in plaats van één."
+description: "Multi-Gmail, een MCP-server die meerdere Gmail-boxen via één enkele koppeling met Claude verbindt, in plaats van telkens maar één mailbox per keer."
+imageNote: "De beheerpagina, met voorbeeldadressen."
+---
+
+Voor mijn projecten heb ik meerdere adressen. De Gmail-koppeling die ik gebruikte, kon er maar één aan. Dus schreef ik een kleine server die ze samenbrengt: elk verzoek noemt gewoon de mailbox.
+
+## Wat ik deed
+
+- De aanmelding bij Google voor elk account.
+- Toegang beveiligd met OAuth, met eenmalige uitnodigingen.
+- Een beheerpagina en de installatie op mijn server.

@@ -1,0 +1,184 @@
+---
+slug: "core-web-vitals-2026"
+title: "Core Web Vitals in 2026: zo krijg je alles op groen"
+seoTitle: "Core Web Vitals 2026: de complete gids"
+description: "Core Web Vitals in 2026: wat LCP, INP en CLS zijn, hoe je ze goed meet en hoe je blijvend groen scoort in PageSpeed Insights en Search Console."
+keywords: ["core web vitals", "website sneller maken", "pagespeed score verbeteren", "lcp inp cls"]
+coverAlt: "Witte gebogen architectuur, als beeld van een soepele en snelle website"
+faq:
+  - question: "Wat zijn Core Web Vitals?"
+    answer: "Drie officiële metingen van Google voor de ervaring van echte bezoekers: LCP (hoe snel de hoofdinhoud verschijnt), INP (hoe snel de pagina reageert) en CLS (hoe stabiel het beeld blijft). Sinds 2021 tellen ze mee in de ranking."
+  - question: "Wat zijn de grenzen voor groen?"
+    answer: "LCP onder 2,5 seconden, INP onder 200 milliseconden en CLS onder 0,1. Die moeten gelden voor 75 procent van de paginaweergaven. Haalt maar de helft van je bezoekers een goede LCP, dan meldt Search Console dat de pagina beter moet."
+  - question: "Waarom is mijn Lighthouse-score goed, maar Search Console niet?"
+    answer: "Lighthouse meet in een nagebootste omgeving. Search Console gebruikt gegevens van echte bezoekers over 28 dagen (CrUX). Een site die in de test snel is, kan traag zijn op een goedkope telefoon met een wisselend 4G-bereik. De praktijkgegevens tellen."
+  - question: "INP verving FID in 2024. Wat veranderde er?"
+    answer: "INP meet de vertraging van alle handelingen op de pagina (klikken, tikken, typen), niet alleen de eerste. Een site die na 5 minuten vastloopt, slaagde bij FID en zakt bij INP. Vaak moet de JavaScript beter."
+  - question: "Hoe verbeter ik de LCP?"
+    answer: "Optimaliseer de grootste afbeelding of het grootste blok (compressie, modern formaat, vaste afmetingen), breng de reactietijd van de server onder 200 ms en laad kritieke bestanden vooraf. In Next.js doen de component <Image priority> en statisch renderen een groot deel van het werk."
+  - question: "Hoe verbeter ik de INP?"
+    answer: "Haal overbodige JavaScript weg, laad externe scripts later (Google Tag Manager, chat, statistieken) en gebruik useDeferredValue of startTransition bij zware handelingen in React."
+  - question: "Hoe verbeter ik de CLS?"
+    answer: "Geef afbeeldingen en iframes vaste afmetingen, reserveer ruimte voor banners en pop-ups en voeg niets toe boven inhoud die al zichtbaar is. CLS is vaak het makkelijkst op te lossen."
+  - question: "Kan mijn WordPress-site groen scoren?"
+    answer: "Ja, met snelle hosting, een licht thema, weinig plug-ins en goede caching. Het blijft wel opletten, want een update kan het verstoren. Next.js met statische pagina’s op Vercel heeft een veel gunstiger uitgangspunt."
+  - question: "Hoe lang duurt het om groen te worden?"
+    answer: "Bij een moderne maar slecht afgestelde site 1 tot 3 dagen werk, vaak met duidelijke winst. Bij een oude WordPress-site met structurele problemen minstens 1 tot 2 weken, of een complete vernieuwing die langer meegaat."
+---
+
+Core Web Vitals zijn drie metingen van Google: hoe snel de hoofdinhoud verschijnt (LCP), hoe snel de pagina reageert (INP) en hoe stabiel ze blijft (CLS). Voor groen mik je op minder dan 2,5 seconden, minder dan 200 milliseconden en minder dan 0,1.
+
+Ze tellen sinds 2021 mee in Google. In maart 2024 verving INP de oude meting FID.
+
+In dit artikel lees je:
+
+- **De drie metingen**, hun grenzen en hun effect
+- **Hoe je goed meet**, in het lab en in de praktijk
+- **De belangrijkste verbeteringen** per meting
+- **Een plan** om blijvend groen te worden
+
+## De drie metingen
+
+### LCP: Largest Contentful Paint
+
+De tijd tot het grootste element (afbeelding, titel, video) zichtbaar is.
+
+- Goed: onder 2,5 seconden
+- Kan beter: 2,5 tot 4 seconden
+- Slecht: boven 4 seconden
+
+Dit bepaalt hoe snel je site aanvoelt. Wie na 1 seconde inhoud ziet, ervaart de site als snel, ook als op de achtergrond nog 5 seconden wordt geladen.
+
+### INP: Interaction to Next Paint
+
+De tijd tussen een handeling (klik, tik, toetsaanslag) en de eerstvolgende zichtbare reactie.
+
+- Goed: onder 200 ms
+- Kan beter: 200 tot 500 ms
+- Slecht: boven 500 ms
+
+Een site die 600 ms doet over een klik, voelt kapot aan. FID keek alleen naar de eerste handeling, INP naar allemaal. Veel sites die vroeger slaagden, zakken nu.
+
+### CLS: Cumulative Layout Shift
+
+Hoeveel elementen ongewild verschuiven tijdens het laden.
+
+- Goed: onder 0,1
+- Kan beter: 0,1 tot 0,25
+- Slecht: boven 0,25
+
+Tekst die verspringt door een late afbeelding, of een knop die wegschuift als je wilt klikken, ergert bezoekers.
+
+## Lab tegenover praktijk
+
+De meest gemaakte fout is denken dat Lighthouse de echte scores geeft.
+
+**Labtests** (Lighthouse, de labgegevens in PageSpeed) bootsen een gemiddelde telefoon met stabiel 4G na. Ze zijn herhaalbaar, maar niet representatief.
+
+**Praktijkgegevens** (Search Console, de gebruikersgegevens in PageSpeed, CrUX) komen van echte bezoekers over 28 dagen. Alleen die gebruikt Google voor de ranking.
+
+| Hulpmiddel | Soort | Gebruik |
+|---|---|---|
+| Lighthouse in Chrome DevTools | Lab | Losse diagnose |
+| PageSpeed Insights | Lab en praktijk | Overzicht |
+| Search Console, rapport Core Web Vitals | Praktijk | De officiële bron |
+| Chrome User Experience Report (CrUX) | Praktijk | Ruwe gegevens voor analyse |
+
+Zeg dus nooit dat een site slaagt zonder de praktijkgegevens te bekijken. Een Lighthouse-score van 100 garandeert niets.
+
+Staan de meeste pagina’s in Search Console op ‘slecht’? [Laten we gratis 30 minuten praten](/contact) om de oorzaak te vinden.
+
+## Vijf verbeteringen voor de LCP
+
+### 1. De grootste afbeelding optimaliseren
+
+Op de meeste sites is het LCP-element een afbeelding.
+
+- Zet om naar WebP of AVIF (veel lichter)
+- Lever passende formaten met `srcset`
+- Gebruik `<Image priority>` van Next.js, die laadt de afbeelding vooraf
+
+### 2. De server sneller laten antwoorden (TTFB)
+
+Boven 600 ms is een goede LCP lastig.
+
+- Snelle [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh) (Vercel, OVH Performance, Cloudways)
+- Statische pagina’s (in Next.js `export const dynamic = "force-static"`)
+- Een CDN voor dynamische pagina’s
+
+### 3. Kritieke bestanden vooraf laden
+
+```html
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+```
+
+In Next.js regelt `next/font` dit automatisch.
+
+### 4. Kritieke CSS in de pagina zetten
+
+De browser toont pas iets als de CSS geladen is. Zet de stijlen voor het eerste scherm direct in de `<head>`. Dat scheelt merkbaar.
+
+### 5. Overige JavaScript later laden
+
+Alles wat niet nodig is voor het eerste beeld, kan wachten. Next.js splitst de code van client-componenten automatisch op.
+
+## Vijf verbeteringen voor de INP
+
+1. **Minder JavaScript.** Mik op minder dan 100 KB (gezipt) bij de start en minder dan 200 KB aan externe scripts.
+2. **Externe scripts uitstellen.** Tag Manager, chat en A/B-tests laad je met `async` of pas bij scrollen.
+3. **De planfuncties van React gebruiken.** `useDeferredValue` voor afgeleide waarden en `startTransition` voor updates zonder haast, bijvoorbeeld bij filteren en zoeken.
+4. **Lange taken opdelen.** Een taak van meer dan 50 ms blokkeert de browser. Gebruik `requestIdleCallback`, `setTimeout(fn, 0)` of Web Workers.
+5. **Klikafhandeling versnellen.** Meet elke handler met Performance Observer.
+
+## Drie verbeteringen voor de CLS
+
+### 1. Afmetingen opgeven
+
+```html
+<img src="..." width="800" height="600" alt="..." />
+```
+
+De `<Image>`-component van Next.js dwingt dit af.
+
+### 2. Ruimte reserveren
+
+Gebruik `min-height` of `aspect-ratio` voor cookiebanners, advertenties en ingesloten inhoud.
+
+### 3. Niets tussenvoegen
+
+Laat een pop-up over de pagina heen verschijnen met `position: fixed`, niet tussen zichtbare blokken.
+
+## Het plan in vijf stappen
+
+1. **Meet de beginstand** met Search Console en PageSpeed Insights, en maak een schermafbeelding
+2. **Kies de slechtste meting**, vaak de LCP op mobiel
+3. **Noteer de 3 grootste winstpunten**, meestal afbeeldingen, servertijd en JavaScript
+4. **Voer één verbetering tegelijk uit**
+5. **Meet na 7 dagen opnieuw**
+
+De praktijkgegevens zijn pas na 28 dagen volledig ververst. Zie je na 3 dagen niets, heb dan geduld.
+
+## Het effect op SEO
+
+Core Web Vitals tellen mee, maar zijn één signaal van honderden. Bij gelijke inhoud heeft een snelle pagina een klein voordeel. Een snelle pagina met zwakke inhoud heeft dat niet.
+
+Het grootste effect zit elders: wie te lang moet wachten, vertrekt. Meer oorzaken van traagheid lees je in [waarom je website traag is](/blog/pourquoi-mon-site-est-lent).
+
+## WordPress of Next.js
+
+Het verschil komt door de opbouw. Zonder cache maakt WordPress elke pagina pas op verzoek, en elke plug-in kan scripts toevoegen. Next.js kan vooraf gemaakte pagina’s leveren. Een sober en goed afgesteld WordPress kan ook groen zijn, dus meet eerst.
+
+Meer hierover in [Next.js of WordPress](/blog/next-js-vs-wordpress).
+
+## Waar ik op mik bij oplevering
+
+- LCP op mobiel onder 1,5 seconde via 4G
+- INP onder 100 ms, ook bij ingewikkelde handelingen
+- CLS onder 0,05 dankzij vaste afmetingen
+- PageSpeed-score op mobiel boven 90 op alle pagina’s
+
+Meer over mijn aanpak lees je op [de pagina over een website laten maken](/creation-site-internet-lyon).
+
+---
+
+Staan je scores op rood? In een gratis gesprek van 30 minuten zoeken we de oorzaak en schatten we de kosten. [Neem contact op](/contact).

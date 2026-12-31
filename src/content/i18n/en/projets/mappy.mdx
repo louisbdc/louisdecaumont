@@ -1,0 +1,49 @@
+---
+period: "December 2025 to June 2026"
+kind: "Prospecting tool and website mock-ups"
+reason: "Finding businesses whose site deserves a redesign, and showing them the result before talking money."
+description: "Mappy, a tool that spots businesses whose website could be improved, and the redesign mock-ups made for them. Rewritten from Python to Rust."
+---
+
+Mappy is a prospecting tool built as a team, within Stakon. It looks for businesses on Google Maps, checks their website and spots the ones that need rebuilding. The redesigns below come from this work.
+
+## Why this project
+
+Finding clients by hand takes forever: opening each listing, visiting each site, noting what is wrong. Mappy does that first sort. What remains is the interesting part, imagining a better site.
+
+## What the tool does
+
+- Searches for businesses by trade and town, and removes duplicates.
+- Examines their site: appearance, mobile version, visible faults.
+- Decides whether a redesign makes sense, then drafts an email based on what it found.
+
+The first version was in Python. It was then rewritten in Rust, with job queues to run several searches at once.
+
+## The hardest part
+
+Stopping the AI from making things up. An email could blame a site for having no way to get in touch when it did. I added ordinary checks, without AI, to verify that kind of claim.
+
+## The redesigns
+
+A quote is abstract. A page that opens on a phone, with the right trade and the right words, makes sense at once. These are **demonstration mock-ups**, not the official websites of these businesses.
+
+<Mockups>
+<Mockup name="Atelier KADOR" href="https://atelier-kador.sibulcod.workers.dev/" image="/screenshots/atelier-kador.webp">Jeweller in Strasbourg: the workshop's name acts as a window onto the jewellery.</Mockup>
+<Mockup name="Style Unique" href="https://style-unique-landing.sibulcod.workers.dev/" image="/screenshots/style-unique-landing.webp">Image consulting: booking from the first screen.</Mockup>
+<Mockup name="Chaud Mirette" href="https://chaudmiretteprod.sibulcod.workers.dev/" image="/screenshots/chaudmiretteprod.webp">Video production in Lille: films play on hover, on a tablet that tilts upright as you scroll.</Mockup>
+<Mockup name="Labo XV" href="https://labo-xv.sibulcod.workers.dev/" image="/screenshots/labo-xv.webp">Medical laboratories: a map of the labs and appointment booking.</Mockup>
+<Mockup name="Sport Santé Prévention" href="https://sportsanteprevention.sibulcod.workers.dev/" image="/screenshots/sportsanteprevention.webp">Multidisciplinary practice: two audiences to guide, companies and individuals.</Mockup>
+<Mockup name="Laetitia Mathis" href="https://laetitiamathis-kinesiologie.sibulcod.workers.dev/" image="/screenshots/laetitiamathis-kinesiologie.webp">Kinesiology: booking built into the page.</Mockup>
+<Mockup name="Archibald Ouramdane" href="https://archibald-ouramdane.sibulcod.workers.dev/" image="/screenshots/archibald-ouramdane.webp">Manual therapy: an appointment in one minute.</Mockup>
+<Mockup name="Webmarketing Lille" href="https://webmarketing-lille.sibulcod.workers.dev/" image="/screenshots/webmarketing-lille.webp">Communications agency: a speed comparison between the original site and the mock-up.</Mockup>
+</Mockups>
+
+## Other mock-ups from the same period
+
+<Mockups>
+<Mockup name="Atelier Kunz" href="https://atelier-kunz.vercel.app/" image="/screenshots/atelier-kunz.webp">Art restoration: a single work, full screen.</Mockup>
+<Mockup name="Pascal Nourtier" href="https://nutritionniste-paris.vercel.app/" image="/screenshots/nutritionniste-paris.webp">Nutrition in Paris.</Mockup>
+<Mockup name="NutriFitness" href="https://nutrifitness.vercel.app/" image="/screenshots/nutrifitness.webp">Nutrition and sport: a first direction, all illustration.</Mockup>
+<Mockup name="NutriFitness, second version" href="https://nutrifitness-delta.vercel.app/" image="/screenshots/nutrifitness-v2.webp">Nutrition and sport: the catalogue comes first.</Mockup>
+<Mockup name="CycloCare" href="https://cyclocare-maquette-by-stakon-2026.vercel.app/" image="/screenshots/cyclocare.webp">Bike repair workshops at work.</Mockup>
+</Mockups>

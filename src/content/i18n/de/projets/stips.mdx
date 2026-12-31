@@ -1,0 +1,25 @@
+---
+period: "Seit April 2026"
+kind: "Android-App und Webplattform"
+reason: "In der Kirche mit Karte spenden können, wenn niemand mehr Kleingeld hat."
+description: "Stips, kontaktloses Spenden für Kirchengemeinden: eine Android-App mit Bezahlterminal und ein Webbereich, um jede einzelne Spende nachzuverfolgen."
+---
+
+Mit Stips spendet man ohne Bargeld, am Opferstock oder bei der Kollekte. Ein Android-Handy zeigt die Beträge, ein Bezahlterminal kassiert, und die Gemeinde findet ihre Spenden online.
+
+## Warum dieses Projekt
+
+Gläubige haben immer seltener Münzen dabei. Anfangs steckte Stips im Code von Le Carnet en Ligne. Ende Oktober 2026 habe ich es herausgelöst und zu einem eigenständigen Dienst mit Website, Server und Datenbank gemacht.
+
+## Was ich gemacht habe
+
+- Die Android-App in Kotlin, die per Bluetooth mit dem Terminal spricht.
+- Eine zweite App, die das Handy auf Stips festlegt, Updates installiert und Fernwartung erlaubt.
+- Den Bereich für Gemeinden: Organisationen, Katalog, Berichte, Bankabgleich.
+- Werkzeuge für den Betreiber, darunter ein Agent, der bei Anfragen hilft.
+
+## Das Schwierigste
+
+In Kirchen ist der Empfang oft schlecht. Eine angenommene Spende wird deshalb vor jedem Versand auf dem Handy gespeichert und übertragen, sobald das Netz zurück ist. Sie darf weder verloren gehen noch zweimal ankommen.
+
+Die Wahl von Kotlin erklärt [Flutter oder nativ](/blog/flutter-ou-natif), das Budget die Übersicht zu den [Kosten einer App](/blog/prix-application-mobile).

@@ -1,7 +1,7 @@
 ---
 title: "Pourquoi votre site est lent : diagnostic et solutions en 2026"
 seoTitle: "Pourquoi votre site est lent en 2026"
-description: "Les 7 causes les plus fréquentes d'un site web lent, comment les repérer avec PageSpeed et Lighthouse, et les solutions pour passer sous 2 secondes."
+description: "Les 7 causes les plus fréquentes d'un site web lent, comment les repérer avec PageSpeed et Lighthouse, et les solutions pour l'accélérer."
 date: "2026-05-09"
 updated: "2026-12-31"
 keywords: ["site lent", "pourquoi mon site est lent", "optimiser vitesse site web", "site lent solution", "site web lent que faire", "améliorer vitesse site"]
@@ -14,21 +14,21 @@ coverCredit:
   source: "Unsplash"
 faq:
   - question: "Quel temps de chargement est acceptable en 2026 ?"
-    answer: "Sous 2,5 secondes pour le LCP (Largest Contentful Paint) en mobile, c'est le seuil défini par Google pour passer le test Core Web Vitals. En dessous d'1,5 seconde, vous êtes excellent. Au-delà de 4 secondes, vous perdez 40 % de vos visiteurs avant qu'ils n'aient vu votre contenu, selon une étude Google."
+    answer: "Sous 2,5 secondes pour le LCP (Largest Contentful Paint) en mobile, c'est le seuil défini par Google pour passer le test Core Web Vitals. En dessous d'1,5 seconde, vous êtes excellent. Au-delà de 4 secondes, beaucoup de visiteurs partent avant d'avoir vu votre contenu."
   - question: "Comment savoir si mon site est lent ?"
     answer: "Trois outils gratuits : PageSpeed Insights (Google), Lighthouse intégré à Chrome DevTools, et le rapport Core Web Vitals dans Google Search Console. Le plus fiable pour la perception réelle des utilisateurs est le rapport CrUX dans Search Console, qui mesure les performances de vrais visiteurs sur les 28 derniers jours."
   - question: "Pourquoi mon site WordPress est-il toujours lent malgré les plugins de cache ?"
     answer: "Les plugins de cache (WP Rocket, W3 Total Cache) améliorent les choses, mais ne règlent pas la cause racine. Un site WordPress avec 25 plugins, une base de données obèse, des requêtes SQL non optimisées et un thème mal codé restera intrinsèquement plus lent qu'un site Next.js statique. Le cache déguise le problème, ne le résout pas."
   - question: "Faut-il refaire mon site ou l'optimiser ?"
-    answer: "Si votre LCP est entre 2,5 et 4 secondes et le site fait moins de cinq ans, l'optimisation est rentable (1 000 à 3 000 EUR pour gagner 30 à 50 %). Si vous êtes au-delà de 5 secondes, ou que la stack est obsolète (PHP 7, jQuery, thème WordPress vieillissant), une refonte complète sera plus rapide et plus durable."
+    answer: "Si votre LCP est entre 2,5 et 4 secondes et le site fait moins de cinq ans, l'optimisation est souvent rentable (1 000 à 3 000 EUR). Si vous êtes au-delà de 5 secondes, ou que la stack est obsolète (PHP 7, jQuery, thème WordPress vieillissant), une refonte complète sera plus rapide et plus durable."
   - question: "Quel impact a la vitesse sur mes ventes ?"
-    answer: "Sur un e-commerce : chaque seconde de chargement supplémentaire fait perdre 7 % de conversion (étude Akamai). Pour un site qui génère 5 000 EUR de chiffre d'affaires par mois, passer de 4 à 2 secondes peut représenter 700 à 1 000 EUR de chiffre d'affaires gagné. L'investissement dans la performance est presque toujours rentable."
+    answer: "Sur un e-commerce, chaque seconde de chargement en plus fait perdre des ventes. L'effet exact dépend de votre site : comparez vos ventes avant et après l'optimisation."
   - question: "Comment Google mesure-t-il la vitesse de mon site ?"
-    answer: "Google utilise les Core Web Vitals : LCP (Largest Contentful Paint, vitesse perçue), INP (Interaction to Next Paint, réactivité, qui a remplacé FID), et CLS (Cumulative Layout Shift, stabilité visuelle). Ces trois métriques sont des facteurs de classement officiels depuis 2021. Un site qui passe le test des CWV reçoit un boost de visibilité par rapport aux concurrents qui échouent."
+    answer: "Google utilise les Core Web Vitals : LCP (Largest Contentful Paint, vitesse perçue), INP (Interaction to Next Paint, réactivité, qui a remplacé FID), et CLS (Cumulative Layout Shift, stabilité visuelle). Ces trois métriques sont des facteurs de classement officiels depuis 2021. À contenu égal, un site qui passe le test des CWV peut avoir un léger avantage."
   - question: "Mon hébergeur est-il responsable de la lenteur ?"
-    answer: "Partiellement. Un hébergeur mutualisé low-cost (1&1, OVH Perso) ajoute facilement 1 à 2 secondes de TTFB (Time to First Byte). Passer à Vercel, Netlify ou un VPS dédié peut diviser le temps de réponse serveur par 3 à 5. Mais l'hébergeur ne corrige pas un site mal codé : c'est un facteur, pas une solution unique."
+    answer: "Partiellement. Un hébergeur mutualisé low-cost (1&1, OVH Perso) peut ajouter un temps de réponse serveur (TTFB) important. Passer à Vercel, Netlify ou un VPS dédié peut nettement le réduire. Mais l'hébergeur ne corrige pas un site mal codé : c'est un facteur, pas une solution unique."
   - question: "Combien coûte une optimisation de performance ?"
-    answer: "Entre 1 000 et 5 000 EUR pour une optimisation ciblée (compression images, minification CSS/JS, cache, hébergement) qui fait gagner 30 à 60 % de vitesse. Au-delà, l'investissement bascule sur une refonte (4 000 à 15 000 EUR) qui apporte des gains plus durables et résout des problèmes structurels."
+    answer: "Entre 1 000 et 5 000 EUR pour une optimisation ciblée (compression images, minification CSS/JS, cache, hébergement) (tarif selon le périmètre). Au-delà, l'investissement bascule sur une refonte (4 000 à 12 000 EUR) qui apporte des gains plus durables et résout des problèmes structurels."
   - question: "Quels outils utilisez-vous pour optimiser la vitesse ?"
     answer: "PageSpeed Insights et Chrome Lighthouse pour le diagnostic. WebPageTest pour les analyses approfondies. Sur mes projets Next.js, j'utilise les outils intégrés : optimisation d'images automatique, code splitting, prefetching des liens, et déploiement Vercel Edge pour minimiser la latence géographique."
 related: ["core-web-vitals-2026", "hebergement-vercel-vs-netlify-vs-ovh", "migrer-wordpress-vers-next-js"]
@@ -66,11 +66,11 @@ Intégré à Chrome. Clic droit sur la page → Inspecter → onglet Lighthouse 
 
 Le plus fiable des trois. Section "Signaux Web essentiels" → vous voyez le pourcentage de pages "Bonnes", "À améliorer", "Médiocres" sur les 28 derniers jours, basé sur les données réelles de Chrome (CrUX). C'est ce que Google utilise pour son algorithme de classement.
 
-**Lecture rapide :** si plus de 25 % de vos pages mobiles sont en "Médiocre", vous avez un problème SEO.
+**Lecture rapide :** si une part notable de vos pages mobiles est en "Médiocre", vous avez un problème SEO.
 
 ## Les 7 causes les plus fréquentes
 
-Voici, par ordre de fréquence sur les sites que j'audite, les causes principales de lenteur.
+Voici les causes principales de lenteur.
 
 ### Cause 1 : images non optimisées
 
@@ -80,17 +80,17 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 
 **Solution :**
 - Compresser toutes les images (TinyPNG, Squoosh)
-- Convertir en WebP ou AVIF (gain typique : 50 à 80 %)
+- Convertir en WebP ou AVIF (fichiers bien plus légers)
 - Servir des tailles responsives (srcset)
 - Lazy loading sur tout ce qui est sous le pli
 
-**Coût :** 200 à 800 EUR pour un site avec 50 à 200 images. Gain typique : -1 à -2 secondes de LCP.
+**Coût :** 200 à 800 EUR pour un site avec 50 à 200 images.
 
 ### Cause 2 : trop de plugins WordPress
 
 **Symptôme :** site qui ralentit progressivement avec le temps, malgré un cache actif.
 
-**Pourquoi :** chaque plugin charge ses propres CSS/JS sur toutes les pages. Un site avec 25 plugins peut servir 80 à 120 fichiers à chaque visite.
+**Pourquoi :** chaque plugin charge ses propres CSS/JS sur toutes les pages. Un site avec 25 plugins peut servir des dizaines de fichiers à chaque visite.
 
 **Solution :**
 - Audit des plugins actifs (combien sont vraiment utilisés)
@@ -98,7 +98,7 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 - Remplacement de plugins lourds par du code custom léger
 - Désactivation des CSS/JS plugins page par page (avec Asset CleanUp)
 
-**Coût :** 800 à 2 000 EUR pour un audit + nettoyage complet. Gain typique : -30 à -50 % de temps de chargement.
+**Coût :** 800 à 2 000 EUR pour un audit + nettoyage complet.
 
 ### Cause 3 : hébergement insuffisant
 
@@ -107,11 +107,11 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 **Pourquoi :** un [hébergement](/blog/hebergement-vercel-vs-netlify-vs-ovh) mutualisé bas de gamme partage les ressources serveur entre des centaines de sites. Aux heures de pointe, le serveur est saturé.
 
 **Solution :**
-- Migration vers Vercel (gratuit pour les petits sites Next.js)
-- Migration vers OVH Performance ou Cloudways (50 à 200 EUR/mois)
+- Migration vers Vercel (plan Pro à 20 USD/mois pour un site professionnel)
+- Migration vers OVH Performance ou Cloudways (50 à 200 EUR/mois, vérifiez le tarif du moment chez l'hébergeur)
 - Pour gros sites : VPS dédié ou Kubernetes (200 à 1 000 EUR/mois)
 
-**Coût :** quelques dizaines d'euros par mois en plus, mais souvent compensés par les économies de plugins de cache. Gain typique : -0,5 à -2 secondes de TTFB.
+**Coût :** quelques dizaines d'euros par mois en plus, mais souvent compensés par les économies de plugins de cache.
 
 ### Cause 4 : JavaScript non optimisé
 
@@ -139,7 +139,7 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 - Suppression des CSS de plugins non utilisés
 - Minification et compression Brotli
 
-**Coût :** 500 à 1 500 EUR. Gain typique : -0,5 à -1 seconde de FCP (First Contentful Paint).
+**Coût :** 500 à 1 500 EUR.
 
 ### Cause 6 : polices web mal chargées
 
@@ -153,13 +153,13 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 - font-display: swap pour afficher d'abord en police système
 - Réduction du nombre de polices différentes
 
-**Coût :** 200 à 500 EUR. Gain typique : -0,3 à -0,8 seconde de LCP.
+**Coût :** 200 à 500 EUR.
 
 ### Cause 7 : scripts tiers excessifs
 
 **Symptôme :** site qui ralentit après chaque ajout d'outil marketing (chat, analytics, ads, A/B testing).
 
-**Pourquoi :** chaque script tiers ajoute des requêtes externes, du JavaScript, et parfois des CSS. Cinq outils marketing peuvent ajouter 1 à 3 secondes de chargement.
+**Pourquoi :** chaque script tiers ajoute des requêtes externes, du JavaScript, et parfois des CSS. Plusieurs outils marketing cumulés peuvent ajouter des secondes de chargement.
 
 **Solution :**
 - Audit des scripts (lesquels sont vraiment utiles)
@@ -167,7 +167,7 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 - Self-hosting de Google Analytics avec Google Tag Manager Server-Side
 - Remplacement des chats lourds (Intercom, Zendesk) par des alternatives légères (Crisp, Tawk)
 
-**Coût :** 500 à 1 500 EUR pour un audit complet. Gain typique : -0,5 à -1,5 seconde.
+**Coût :** 500 à 1 500 EUR pour un audit complet.
 
 **Vous reconnaissez plusieurs symptômes ?** Un audit ciblé permet de hiérarchiser les chantiers. [Discutons-en gratuitement](https://louisdecaumont.fr/contact) avant d'investir dans des optimisations qui ne servent pas le bon problème.
 
@@ -175,12 +175,10 @@ Voici, par ordre de fréquence sur les sites que j'audite, les causes principale
 
 Pour des raisons structurelles, certaines stacks sont intrinsèquement plus rapides que d'autres.
 
-| Métrique | WordPress moyen | Next.js statique |
+| Point | WordPress sans réglage | Next.js statique |
 |---|---|---|
-| Temps de réponse serveur (TTFB) | 600-1 500 ms | 50-200 ms |
-| LCP mobile | 3-6 s | 0,8-1,8 s |
-| INP | 200-500 ms | 50-150 ms |
-| Score PageSpeed mobile | 30-60 | 85-100 |
+| Temps de réponse serveur | Souvent plus long | Court |
+| Scripts envoyés | Augmentent avec les extensions | Maîtrisés par le développeur |
 | Maintenance technique | 500-2 000 EUR/an | 0-240 EUR/an |
 
 Cette différence vient de l'architecture : WordPress génère chaque page à la volée en consultant une base de données, là où Next.js sert des pages pré-rendues en HTML statique.
@@ -199,7 +197,7 @@ Les optimisations ciblées ont des limites. Voici la matrice de décision que j'
 - Budget contraint
 - Pas de refonte design en parallèle
 
-**Investissement : 1 000 à 3 000 EUR**. Gain attendu : passer en zone verte sur [Core Web Vitals](/blog/core-web-vitals-2026) dans 80 % des cas.
+**Investissement : 1 000 à 3 000 EUR**. Gain attendu : passer souvent en zone verte sur les [Core Web Vitals](/blog/core-web-vitals-2026).
 
 ### Cas 2 : refondre
 
@@ -207,31 +205,23 @@ Les optimisations ciblées ont des limites. Voici la matrice de décision que j'
 - Score PageSpeed sous 50
 - Stack obsolète (PHP 7, thème WordPress acheté il y a 5 ans, jQuery dominant)
 - Refonte design également souhaitée
-- Budget pour 6 000 à 15 000 EUR
+- Budget pour 4 000 à 12 000 EUR
 
-**Investissement : 4 000 à 15 000 EUR**. Gain attendu : passer durablement en zone verte, avec des Core Web Vitals excellents pour les 5 prochaines années.
+**Investissement : 4 000 à 12 000 EUR**. Objectif : passer en zone verte sur des bases saines et plus faciles à entretenir.
 
 Pour décider, lisez [Migrer un site WordPress vers Next.js : la méthode complète](https://louisdecaumont.fr/blog/migrer-wordpress-vers-next-js) qui détaille la procédure.
 
 ## Le coût d'un site lent
 
-Un site qui charge en 5 secondes au lieu de 2 secondes ne coûte pas que de la frustration. Voici des ordres de grandeur souvent cités.
-
-| Impact | Magnitude (étude Akamai/Google) |
-|---|---|
-| Perte de conversion par seconde supplémentaire | -7 % |
-| Augmentation du bounce rate (1s vs 3s) | +32 % |
-| Augmentation du bounce rate (1s vs 6s) | +106 % |
-
-Ces moyennes viennent de gros sites. Pour le vôtre, comparez vos ventes avant et après l'optimisation.
+Un site qui charge en 5 secondes au lieu de 2 secondes ne coûte pas que de la frustration. Des visiteurs repartent et des ventes se perdent. Pour mesurer l'effet sur le vôtre, comparez vos ventes avant et après l'optimisation.
 
 ## Ce que je propose
 
-Sur mes projets, la performance n'est pas une option, c'est un livrable systématique. Chaque site est livré avec :
+Sur mes projets, la performance n'est pas une option. Voici ce que je vise à la livraison :
 
 - Score PageSpeed mobile au-dessus de 90
 - LCP sous 1,5 seconde sur connexion 4G
-- Core Web Vitals au vert sur 100 % des pages
+- Core Web Vitals au vert sur toutes les pages
 - Audit Lighthouse documenté dans la livraison
 
 Si vous voulez optimiser un site existant ou comparer une refonte vs une optimisation, voir la page [Création de site internet à Lyon](/creation-site-internet-lyon).

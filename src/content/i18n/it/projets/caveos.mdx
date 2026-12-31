@@ -1,0 +1,24 @@
+---
+period: "Giugno e luglio 2026"
+kind: "App iOS"
+reason: "Gestire la cantina dei vini senza rete e senza dipendere da un produttore."
+description: "CaveOS, app iPhone in Swift per gestire la cantina dei vini: funziona offline, legge le etichette e si appoggia a un server in Go quando c’è rete."
+urlLabel: "Vedi sull’App Store"
+---
+
+CaveOS serve a sapere che cosa si ha in cantina, dove si trova e quando aprirlo. L’app è pubblicata sull’App Store.
+
+## Perché questo progetto
+
+Una cantina è spesso un seminterrato senza rete. L’app doveva quindi funzionare del tutto offline: consultare, aggiungere, spostare e cercare una bottiglia. Resta inoltre indipendente dai marchi di cantinette, e l’inventario si può esportare.
+
+## Che cosa ho fatto
+
+- L’inventario, con la pianta della cantina e la collocazione per posto.
+- La lettura delle etichette con la fotocamera.
+- Una stima del periodo in cui bere ogni vino, con promemoria.
+- Un server in Go che completa le informazioni quando c’è rete.
+
+## La parte più difficile
+
+Riporre una bottiglia doveva costare meno fatica che non annotare nulla. A luglio ho rifatto tutta questa parte, fino a poterla collocare con un solo gesto.

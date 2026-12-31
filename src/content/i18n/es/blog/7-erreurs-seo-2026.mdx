@@ -1,0 +1,143 @@
+---
+slug: "errores-seo"
+title: "Los 7 errores SEO que frenan tu web en 2026"
+seoTitle: "Errores SEO: los 7 más graves en 2026"
+description: "Los 7 errores SEO técnicos y de contenido que hacen perder tráfico en 2026. Cómo detectarlos con herramientas gratuitas, su impacto y la solución."
+keywords: ["errores SEO", "auditoría SEO", "por qué mi web no aparece en Google", "problemas de posicionamiento web", "errores de posicionamiento"]
+coverAlt: "Fachada vista desde abajo en blanco y negro, imagen de los puntos ciegos que una auditoría SEO saca a la luz"
+faq:
+  - question: "¿Cómo sé si mi web tiene problemas de SEO?"
+    answer: "Tres señales: el tráfico orgánico lleva tres meses estancado o cayendo, tus páginas clave no salen en la primera página por sus palabras objetivo, y Search Console avisa de problemas. Una auditoría completa lleva 1 o 2 días y detecta la mayoría."
+  - question: "¿Cuánto tarda en notarse una corrección?"
+    answer: "De 4 a 12 semanas según el cambio y la competencia. Los bloqueos técnicos (noindex, robots.txt) pueden notarse en 2 semanas. Los problemas de contenido y enlazado tardan de 2 a 6 meses."
+  - question: "¿Hay que hacer una auditoría SEO cada año?"
+    answer: "Sí, como mínimo. Google lanza varias grandes actualizaciones al año y muchos ajustes. Una web bien optimizada en 2024 puede perder posiciones en 2026 sin haber cambiado nada."
+  - question: "¿Sirven todavía las meta keywords?"
+    answer: "No, desde 2009. Google no las lee. Céntrate en el título y la meta descripción, que sí se usan e influyen en los clics."
+  - question: "¿Penaliza repetir mucho las palabras clave?"
+    answer: "Sí. Google detecta el exceso y baja esas páginas. Menciona la palabra principal con naturalidad, usa variantes y cuida la lectura. Si al leer en voz alta suena forzado, sobra."
+  - question: "¿Cuántas palabras debe tener un artículo SEO?"
+    answer: "No hay regla fija. Depende de la intención de búsqueda: cómo recuperar una contraseña se explica en 300 palabras; cómo crear una web profesional puede pedir 3.000. Intenta superar en calidad a los cinco primeros resultados."
+  - question: "¿Siguen importando los enlaces entrantes en 2026?"
+    answer: "Mucho. En búsquedas competidas siguen siendo decisivos. La calidad pesa más que la cantidad: un enlace de un medio reconocido vale más que muchos de directorios. Los enlaces comprados en masa se detectan y penalizan."
+  - question: "Mi web no tiene autoridad. ¿Por dónde empiezo?"
+    answer: "Por este orden: de 3 a 5 artículos pilares originales y muy completos, el SEO técnico (sitemap, datos estructurados, velocidad) y de 5 a 10 enlaces de calidad (entrevistas, pódcast, artículos invitados). Cuenta con 6 a 12 meses para despegar."
+---
+
+Una web puede verse bien y ser invisible en Google. Siete errores SEO se repiten: páginas que compiten entre sí, títulos descuidados, pocos enlaces internos, lentitud, falta de datos estructurados, contenido duplicado y palabras clave elegidas al azar.
+
+No suelen deberse a falta de dinero o de ganas. Se acumulan y nadie los ve, porque la web parece funcionar.
+
+## Error 1: canibalización de palabras clave
+
+**El problema:** varias páginas apuntan a la misma búsqueda. Google no sabe cuál mostrar y las posiciona todas mal.
+
+**Cómo detectarlo:** busca `site:tudominio.com palabra clave` en Google, o filtra por consulta en Search Console. Si aparecen varias URL, hay canibalización.
+
+**Impacto:** las páginas se quitan posiciones entre sí.
+
+**Solución:** fusiona las páginas repetidas (con redirección 301), diferencia sus enfoques y asigna una palabra clave principal a cada una.
+
+Me pasó en mi propia web: la portada y la página de servicio competían por la misma búsqueda de desarrollador web freelance en mi ciudad. Lo resolví orientando la portada a las webs y apps a medida. Más sobre ello en la guía de [rediseño web](/blog/refonte-site-web).
+
+## Error 2: títulos y meta descripciones descuidados
+
+**El problema:** títulos largos, repetidos o sin palabra clave. Descripciones vacías o automáticas.
+
+**Cómo detectarlo:** revisa las sugerencias de Search Console o rastrea la web con Screaming Frog (gratis hasta 500 URL).
+
+**Impacto:** menos clics en la misma posición, y a la larga peores posiciones.
+
+**Reglas:** título de 50 a 60 caracteres con la palabra clave al principio y la marca al final; descripción de 150 a 160 caracteres con una propuesta clara; todo distinto en cada página.
+
+## Error 3: enlazado interno pobre
+
+**El problema:** tus páginas clave apenas reciben enlaces del resto de la web y Google las considera secundarias.
+
+**Cómo detectarlo:** en el informe de enlaces de Search Console, ordena por enlaces internos. Una página importante con menos de 3 está mal enlazada.
+
+**Impacto:** tus mejores páginas quedan en segundo plano.
+
+**Reglas:** cada artículo enlaza a 2 o 3 artículos relacionados y a 1 página comercial; cada página comercial, a 1 o 2 servicios y a 1 artículo; el pie de página incluye las páginas clave.
+
+**¿Te suena alguno?** [Hablemos](/contact). Una auditoría de 1 o 2 días señala las 5 a 10 tareas prioritarias.
+
+## Error 4: Core Web Vitals en rojo
+
+**El problema:** la web es lenta o se mueve al cargar. Google baja las páginas con malas métricas desde 2021.
+
+**Cómo detectarlo:** informe de Métricas web principales en Search Console y PageSpeed Insights.
+
+**Impacto:** menos tráfico orgánico.
+
+**Solución:** optimiza imágenes, [alojamiento](/blog/hebergement-vercel-vs-netlify-vs-ovh) y CSS crítico (LCP), reduce JavaScript y retrasa los scripts externos (INP) y declara el tamaño de imágenes y vídeos (CLS). Tienes todo en la [guía de Core Web Vitals](/blog/core-web-vitals-2026).
+
+## Error 5: sin datos estructurados
+
+**El problema:** no das a Google datos de Schema.org en JSON-LD y pierdes resultados enriquecidos (estrellas, precios, preguntas).
+
+**Cómo detectarlo:** con la [prueba de resultados enriquecidos](https://search.google.com/test/rich-results) y en Search Console.
+
+**Impacto:** menos clics frente a un competidor que sí los muestra.
+
+**Imprescindibles:** `Organization` o `LocalBusiness` en la portada, `Article` y `BreadcrumbList` en cada artículo, `FAQPage` en las preguntas frecuentes, `Product` en las fichas y `Service` en los servicios.
+
+## Error 6: contenido duplicado
+
+**El problema:** varias URL muestran lo mismo, o el texto está copiado (catálogo del proveedor, traducción automática, IA sin revisar).
+
+**Cómo detectarlo:** en Search Console, «Duplicada: el usuario no ha indicado ninguna versión canónica». Con Copyscape compruebas si el texto ya existe en otra web.
+
+**Impacto:** Google elige una sola URL, a menudo la equivocada. Con contenido copiado, puede haber penalización.
+
+**Solución:** etiquetas canónicas (`<link rel="canonical">`), redirecciones 301 para las variantes (con y sin www, barra final, parámetros UTM) y contenido propio.
+
+## Error 7: sin estrategia de palabras clave
+
+**El problema:** escribes por intuición y apuntas a búsquedas imposibles o que nadie hace.
+
+**Cómo detectarlo:** anota la palabra principal de tus 10 últimos artículos y mira su volumen en el Planificador de palabras clave de Google o en DataForSEO. Si los 10 primeros resultados son webs muy fuertes (DR superior a 70), está fuera de tu alcance.
+
+**Impacto:** publicas contenido que nadie ve.
+
+**Método:** define de 3 a 5 temas ligados a tu negocio, prioriza palabras de 100 a 1.000 búsquedas al mes con poca dificultad y busca en Search Console las consultas donde estás entre los puestos 5 y 15.
+
+## Tres errores menos frecuentes pero graves
+
+**Robots.txt que bloquea por error.** Un `Disallow: /` olvidado impide indexar toda la web. Abre `tudominio.com/robots.txt` y comprueba que no bloquea páginas públicas.
+
+**Noindex en páginas clave.** Un `<meta name="robots" content="noindex">` en la portada te borra de Google. Suele venir de la versión de pruebas. Revisa el código de tus páginas importantes.
+
+**Migración sin redirecciones.** Cambiar las URL sin redirecciones 301 hunde las posiciones. Lee [cómo migrar de WordPress a Next.js](/blog/migrer-wordpress-vers-next-js).
+
+## Cómo hago una auditoría SEO
+
+1. **Visión general:** tráfico de los últimos 12 meses, páginas y búsquedas principales
+2. **Técnica:** robots.txt, sitemap, canónicas, [Core Web Vitals](/blog/core-web-vitals-2026) y móvil
+3. **Contenido:** títulos, extensión, palabras clave y duplicados
+4. **En la página:** título, descripción, texto alternativo, enlaces internos y datos estructurados
+5. **Fuera de la web:** enlaces entrantes, búsquedas de marca y menciones
+6. **Prioridades:** impacto frente a esfuerzo y las 5 tareas del mes
+
+Una web de 50 a 200 URL se audita en 1 o 2 días. El informe recoge de 20 a 40 acciones ordenadas.
+
+## Cuánto cuesta arreglarlo
+
+| Tarea | Esfuerzo habitual | Presupuesto |
+|---|---|---|
+| Auditoría y plan de acción | 1 a 2 días | 1.000 a 2.500 € |
+| Títulos y descripciones de 50 páginas | 2 días | 800 a 1.500 € |
+| Enlazado interno | 3 a 5 días | 1.500 a 3.500 € |
+| Core Web Vitals | 3 a 7 días | 2.000 a 5.000 € |
+| Datos estructurados | 1 a 2 días | 800 a 2.000 € |
+| Rediseño técnico completo | 4 a 12 semanas | 4.000 a 12.000 € |
+
+El plazo para amortizar las correcciones depende de tu tráfico y de tu negocio.
+
+## Lo que ofrezco
+
+Cuando desarrollo una web, el SEO técnico va dentro del desarrollo: HTML semántico, metadatos dinámicos, datos estructurados, sitemap automático y buen rendimiento, sin plugins. Más detalles en la página de [creación de páginas web](/creation-site-internet-lyon).
+
+---
+
+**¿Tu web no aparece?** Conversación gratuita de 30 minutos para identificar las 3 tareas SEO prioritarias. [Contacta conmigo](/contact).

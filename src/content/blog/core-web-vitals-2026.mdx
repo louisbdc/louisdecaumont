@@ -22,15 +22,15 @@ faq:
   - question: "INP a remplacé FID en 2024, qu'est-ce qui change ?"
     answer: "INP mesure la latence de toutes les interactions sur la page (clics, taps, frappes), pas seulement la première comme FID. C'est plus représentatif de l'expérience réelle : un site qui freeze après 5 minutes d'utilisation passe le test FID mais échoue à INP. La transition demande souvent une optimisation JavaScript plus poussée."
   - question: "Comment optimiser le LCP ?"
-    answer: "Trois leviers majeurs : optimiser l'image ou le bloc principal de la page (compression, format moderne, dimensions explicites), réduire le temps de réponse serveur sous 200 ms (hébergement performant, cache), et précharger les ressources critiques. Sur un site Next.js, le composant <Image priority> et le rendu statique font 80 pourcents du travail."
+    answer: "Trois leviers majeurs : optimiser l'image ou le bloc principal de la page (compression, format moderne, dimensions explicites), réduire le temps de réponse serveur sous 200 ms (hébergement performant, cache), et précharger les ressources critiques. Sur un site Next.js, le composant <Image priority> et le rendu statique font l'essentiel du travail."
   - question: "Comment optimiser l'INP ?"
     answer: "Réduire le JavaScript non essentiel (code splitting, suppression des bibliothèques inutiles), différer le chargement des scripts tiers (Google Tag Manager, chats, analytics), et utiliser useDeferredValue ou startTransition sur les interactions React lourdes. L'objectif est de garder le thread principal libre pour répondre aux clics utilisateur."
   - question: "Comment optimiser le CLS ?"
     answer: "Trois règles : toujours déclarer les dimensions explicites des images et iframes (width/height ou aspect-ratio CSS), réserver l'espace pour les bannières, popups et publicités avant qu'ils n'apparaissent, et éviter d'injecter du contenu au-dessus du contenu déjà visible. Le CLS est souvent la métrique la plus facile à corriger."
   - question: "Mon site WordPress peut-il passer les CWV ?"
-    answer: "Oui, c'est possible avec un hébergement performant, un thème léger, peu de plugins, et un cache bien configuré. Mais c'est un combat permanent : chaque mise à jour de plugin peut tout casser. Sur Next.js avec génération statique et déploiement Vercel, les CWV sont au vert par défaut, sans optimisation manuelle."
+    answer: "Oui, c'est possible avec un hébergement performant, un thème léger, peu de plugins, et un cache bien configuré. Mais c'est un combat permanent : chaque mise à jour de plugin peut tout casser. Next.js avec génération statique et déploiement Vercel donne une bonne base, sans dispenser de mesurer."
   - question: "Combien de temps pour faire passer un site au vert ?"
-    answer: "Pour un site avec une stack moderne mais mal optimisé : 1 à 3 jours de travail technique pour un gain typique de 30 à 50 pourcents. Pour un site WordPress hérité avec problèmes structurels : 1 à 2 semaines minimum, ou bien envisager une refonte complète qui sera plus durable. Le retour sur investissement se mesure en quelques mois grâce au gain de positions Google."
+    answer: "Pour un site avec une stack moderne mais mal optimisé : 1 à 3 jours de travail technique. Pour un site WordPress hérité avec problèmes structurels : 1 à 2 semaines minimum, ou bien envisager une refonte complète qui sera plus durable."
 related: ["pourquoi-mon-site-est-lent", "7-erreurs-seo-2026", "next-js-vs-wordpress"]
 ---
 
@@ -107,9 +107,9 @@ C'est l'erreur la plus fréquente : croire que Lighthouse ou PageSpeed Insights 
 
 ### 1. Optimiser l'image LCP
 
-Sur 80 pourcents des sites, le LCP est une image (hero, bannière, photo de produit). Trois actions :
+Le plus souvent, le LCP est une image (hero, bannière, photo de produit). Trois actions :
 
-- Convertir en WebP ou AVIF (gain de 50 à 80 pourcents en poids)
+- Convertir en WebP ou AVIF (fichiers bien plus légers)
 - Servir des dimensions adaptées avec `srcset`
 - Utiliser le composant `<Image priority>` de Next.js (préchargement automatique)
 
@@ -133,7 +133,7 @@ Sur Next.js, `next/font` le fait automatiquement.
 
 ### 4. Inliner le CSS critique
 
-Le navigateur ne peut afficher la page qu'après avoir chargé tout le CSS. Inliner le CSS critique (above-the-fold) dans le `<head>` économise 200 à 500 ms.
+Le navigateur ne peut afficher la page qu'après avoir chargé tout le CSS. Inliner le CSS critique (above-the-fold) dans le `<head>` évite cette attente.
 
 ### 5. Différer le JavaScript non essentiel
 

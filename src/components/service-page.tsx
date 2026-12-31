@@ -4,14 +4,17 @@ import Link from "next/link"
 import { buttonClass, PageHero, type HeroImage } from "@/components/page-hero"
 import { FaqSection } from "@/components/faq-section"
 import { JsonLd } from "@/components/json-ld"
+import { SITE_URL, type Locale } from "@/i18n/config"
+import { pageMetadata } from "@/i18n/metadata"
+import { requirePath } from "@/i18n/paths"
+import { getUi } from "@/i18n/ui"
 import type { FAQ } from "@/lib/blog"
-
-const SITE_URL = "https://louisdecaumont.fr"
 
 export const linkClass =
   "font-medium text-foreground underline decoration-foreground/40 underline-offset-4 hover:decoration-foreground"
 
 export interface ServiceInfo {
+  /** Adresse française, commune à toutes les langues : c'est la clé de la page. */
   readonly path: string
   /** Balise title. */
   readonly title: string
@@ -29,15 +32,8 @@ export interface PriceRange {
   readonly maxPrice: number
 }
 
-export function serviceMetadata({ path, title, description, image }: ServiceInfo): Metadata {
-  const images = [`/rendus/${image}.webp`]
-  return {
-    title,
-    description,
-    alternates: { canonical: path },
-    openGraph: { title, description, url: `${SITE_URL}${path}`, type: "website", locale: "fr_FR", images },
-    twitter: { card: "summary_large_image", title, description, images },
-  }
+export function serviceMetadata({ path, title, description, image }: ServiceInfo, locale: Locale = "fr"): Metadata {
+  return pageMetadata({ locale, key: path.slice(1), title, description, image: `/rendus/${image}.webp` })
 }
 
 export function ServiceSection({ title, children }: { readonly title: string; readonly children: ReactNode }) {
@@ -63,17 +59,21 @@ export function ServicePage({
   prices = [],
   contactTitle,
   contactText,
+  locale = "fr",
   children,
 }: {
   readonly info: ServiceInfo
   readonly intro: ReactNode
-  readonly secondaryLink: { readonly href: string; readonly label: string }
+  readonly secondaryLink?: { readonly href: string; readonly label: string }
   readonly faq: readonly FAQ[]
   readonly prices?: readonly PriceRange[]
   readonly contactTitle: string
   readonly contactText: string
+  readonly locale?: Locale
   readonly children: ReactNode
 }) {
+  const { service: text } = getUi(locale)
+  const contact = requirePath(locale, "contact")
   return (
     <article>
       <JsonLd
@@ -83,7 +83,7 @@ export function ServicePage({
           name: info.heading,
           serviceType: info.heading,
           description: info.description,
-          url: `${SITE_URL}${info.path}`,
+          url: `${SITE_URL}${requirePath(locale, info.path.slice(1))}`,
           image: `${SITE_URL}/rendus/${info.image}.webp`,
           provider: { "@id": `${SITE_URL}/#service` },
           areaServed: [
@@ -100,28 +100,30 @@ export function ServicePage({
           }),
         }}
       />
-      <PageHero image={info.visual ? undefined : info.image} visual={info.visual} title={info.heading} spacious={Boolean(info.visual)} breadcrumb={[{ label: info.heading }]}>
+      <PageHero image={info.visual ? undefined : info.image} visual={info.visual} title={info.heading} spacious={Boolean(info.visual)} breadcrumb={[{ label: info.heading }]} locale={locale}>
         <p>{intro}</p>
         <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
-          <Link href="/contact" className={buttonClass}>
-            Demander un devis gratuit
+          <Link href={contact} className={buttonClass}>
+            {text.quote}
           </Link>
-          <Link href={secondaryLink.href} className={`inline-flex min-h-11 items-center text-lg ${linkClass}`}>
-            {secondaryLink.label}
-          </Link>
+          {secondaryLink && (
+            <Link href={secondaryLink.href} className={`inline-flex min-h-11 items-center text-lg ${linkClass}`}>
+              {secondaryLink.label}
+            </Link>
+          )}
         </div>
       </PageHero>
 
       {children}
 
       <div className="mx-auto max-w-7xl space-y-28 px-6 pb-24 sm:space-y-40 sm:pb-32">
-        <FaqSection items={faq} />
+        {faq.length > 0 && <FaqSection items={faq} title={text.faqTitle} />}
 
         <section>
           <h2 className="titre-section max-w-4xl">{contactTitle}</h2>
           <p className="mt-7 mb-9 max-w-2xl text-xl leading-relaxed text-foreground/80">{contactText}</p>
-          <Link href="/contact" className={buttonClass}>
-            Demander un devis gratuit
+          <Link href={contact} className={buttonClass}>
+            {text.quote}
           </Link>
         </section>
       </div>

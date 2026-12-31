@@ -1,0 +1,49 @@
+---
+period: "De diciembre de 2025 a junio de 2026"
+kind: "Herramienta de captación y maquetas web"
+reason: "Encontrar empresas cuya web merece un rediseño y enseñarles el resultado antes de hablar de presupuesto."
+description: "Mappy, una herramienta que detecta empresas cuya web se puede mejorar, y las maquetas de rediseño que preparamos para enseñárselo a varias de ellas."
+---
+
+Mappy es una herramienta de captación construida en equipo, dentro de Stakon. Busca empresas en Google Maps, mira su web y detecta las que necesitan rehacerse. Los rediseños de más abajo salen de ese trabajo.
+
+## Por qué este proyecto
+
+Buscar clientes a mano lleva muchísimo tiempo: abrir cada ficha, visitar cada web y anotar lo que falla. Mappy hace esa primera criba. Después queda lo más interesante, imaginar una web mejor.
+
+## Qué hace la herramienta
+
+- Busca empresas por oficio y por ciudad, y descarta los duplicados.
+- Examina su web: aspecto, versión móvil y fallos visibles.
+- Decide si un rediseño tiene sentido y prepara un correo basado en lo que ha visto.
+
+La primera versión estaba en Python. Después se reescribió en Rust, con colas para hacer varias búsquedas a la vez.
+
+## Lo más difícil
+
+Impedir que la IA se inventara cosas. Un correo podía reprochar a una web que no tuviera forma de contacto cuando sí la tenía. Añadí comprobaciones clásicas, sin IA, que controlan ese tipo de afirmaciones.
+
+## Los rediseños
+
+Un presupuesto es abstracto. Una página que se abre en el móvil, con el oficio y las palabras correctas, se entiende al instante. Son **maquetas de demostración**, no las webs oficiales de estas empresas.
+
+<Mockups>
+<Mockup name="Atelier KADOR" href="https://atelier-kador.sibulcod.workers.dev/" image="/screenshots/atelier-kador.webp">Joyería en Estrasburgo: el nombre del taller hace de ventana a las joyas.</Mockup>
+<Mockup name="Style Unique" href="https://style-unique-landing.sibulcod.workers.dev/" image="/screenshots/style-unique-landing.webp">Asesoría de imagen: la reserva de cita en la primera pantalla.</Mockup>
+<Mockup name="Chaud Mirette" href="https://chaudmiretteprod.sibulcod.workers.dev/" image="/screenshots/chaudmiretteprod.webp">Productora de vídeo en Lille: las películas arrancan al pasar el cursor, en una tableta que se endereza al bajar.</Mockup>
+<Mockup name="Labo XV" href="https://labo-xv.sibulcod.workers.dev/" image="/screenshots/labo-xv.webp">Laboratorios de análisis: un mapa de centros y la reserva de cita.</Mockup>
+<Mockup name="Sport Santé Prévention" href="https://sportsanteprevention.sibulcod.workers.dev/" image="/screenshots/sportsanteprevention.webp">Consulta multidisciplinar: dos públicos que orientar, empresas y particulares.</Mockup>
+<Mockup name="Laetitia Mathis" href="https://laetitiamathis-kinesiologie.sibulcod.workers.dev/" image="/screenshots/laetitiamathis-kinesiologie.webp">Kinesiología: la reserva integrada en la página.</Mockup>
+<Mockup name="Archibald Ouramdane" href="https://archibald-ouramdane.sibulcod.workers.dev/" image="/screenshots/archibald-ouramdane.webp">Terapia manual: una cita en un minuto.</Mockup>
+<Mockup name="Webmarketing Lille" href="https://webmarketing-lille.sibulcod.workers.dev/" image="/screenshots/webmarketing-lille.webp">Agencia de comunicación: una comparación de velocidad entre la web original y la maqueta.</Mockup>
+</Mockups>
+
+## Otras maquetas de la misma época
+
+<Mockups>
+<Mockup name="Atelier Kunz" href="https://atelier-kunz.vercel.app/" image="/screenshots/atelier-kunz.webp">Restauración de arte: una sola obra a pantalla completa.</Mockup>
+<Mockup name="Pascal Nourtier" href="https://nutritionniste-paris.vercel.app/" image="/screenshots/nutritionniste-paris.webp">Nutrición en París.</Mockup>
+<Mockup name="NutriFitness" href="https://nutrifitness.vercel.app/" image="/screenshots/nutrifitness.webp">Nutrición y deporte: una primera propuesta, toda ilustrada.</Mockup>
+<Mockup name="NutriFitness, segunda versión" href="https://nutrifitness-delta.vercel.app/" image="/screenshots/nutrifitness-v2.webp">Nutrición y deporte: el catálogo pasa delante.</Mockup>
+<Mockup name="CycloCare" href="https://cyclocare-maquette-by-stakon-2026.vercel.app/" image="/screenshots/cyclocare.webp">Talleres de bicicleta en empresas.</Mockup>
+</Mockups>

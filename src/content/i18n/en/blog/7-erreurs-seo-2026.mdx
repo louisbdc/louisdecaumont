@@ -1,0 +1,203 @@
+---
+slug: "seo-mistakes-2026"
+title: "7 SEO mistakes that hold your website back in 2026"
+seoTitle: "7 SEO mistakes to fix in 2026"
+description: "The seven technical and editorial SEO mistakes that cost you traffic in 2026, how to spot each one with free tools, and what it takes to fix them."
+keywords: ["seo mistakes", "seo audit", "common seo mistakes", "why is my website not ranking", "technical seo"]
+coverAlt: "Black and white view looking up at a building facade, a picture of the blind spots an SEO audit reveals"
+faq:
+  - question: "How do I know whether my website has SEO problems?"
+    answer: "There are three main signs: organic traffic has been flat or falling for three months, your key pages are not on page one for their target keywords, and Google Search Console reports problems (indexing, Core Web Vitals, structured data). A full audit takes 1 to 2 days and uncovers most of the problems."
+  - question: "How long after an SEO fix will I see results?"
+    answer: "Between 4 and 12 weeks, depending on the fix and the competition. Blocking technical problems (noindex, robots.txt) can show an effect within 2 weeks. Content and internal linking take 2 to 6 months to turn into better positions. SEO is a long-term investment."
+  - question: "Should I have an SEO audit every year?"
+    answer: "Yes, at least. Google makes several major algorithm updates a year, plus many small adjustments. A site that was well optimised in 2024 can lose ground in 2026 without any change to its content. A yearly audit keeps you ahead."
+  - question: "Are meta keywords tags still useful?"
+    answer: "No, not since 2009. Google does not read them. Many owners still fill them in, which does no harm but does no good either. Concentrate on the title and meta description, which are used and affect click-through rate."
+  - question: "Does keyword stuffing really get you penalised?"
+    answer: "Yes. Since the Helpful Content and Spam updates, Google spots keyword stuffing and ranks those pages lower. The modern rule: one main keyword used naturally, related wording, and a focus on readability. If your text sounds forced when read aloud, that is a warning sign."
+  - question: "How long should an SEO article be?"
+    answer: "There is no fixed rule. Length should match what the searcher wants: an article on resetting a password needs 300 words, a guide to building a business website needs 3,000. The simple rule is to do better than the current top five results."
+  - question: "Do backlinks still matter in 2026?"
+    answer: "Very much. Good backlinks remain the number one ranking factor for competitive searches. Quality beats quantity: one link from a respected newspaper or trade blog is worth far more than a pile of directory links. Links bought in bulk are detected and penalised."
+  - question: "My site has no authority. What should I do first?"
+    answer: "Three things, in order: write 3 to 5 excellent cornerstone articles (over 2,000 words, original, on long-tail topics), fix technical SEO (sitemap, structured data, speed), then earn 5 to 10 good backlinks (interviews, podcasts, guest articles in your trade press). Allow 6 to 12 months before it takes off."
+---
+
+A website can look good and still be invisible on Google. Seven SEO mistakes come up again and again: pages competing with each other, neglected titles, too few internal links, a slow site, no structured data, duplicate content and keywords picked at random.
+
+They rarely come from a lack of money or goodwill. They pile up, and nobody notices because the site seems to work.
+
+For each one, you will find:
+
+- **How to spot it** with free tools
+- **What it costs you** in traffic and positions
+- **How to fix it**
+
+## Mistake 1: keyword cannibalisation
+
+**The problem:** several pages on your site target the same keyword. Google does not know which one to rank, so it ranks them all poorly, or swaps between them.
+
+**How to spot it:**
+- Search Google for `site:yourdomain.com [target keyword]`. If several pages come up, they are competing.
+- In Search Console, open Performance and filter by query. Several URLs for one query means the same thing.
+
+**Impact:** lost positions on the affected search.
+
+**Fixes:**
+- Merge the overlapping pages (with a 301 redirect)
+- Give each a different angle: who I am, what I sell, who it is for
+- Set one main keyword per page
+
+I had a real case of this while working on the [redesign](/blog/refonte-site-web) of my own site: the home page and the service page targeted exactly the same phrase. The fix was to move the home page to a broader one, about bespoke websites and mobile apps.
+
+### Mistake 2: neglected title tags and meta descriptions
+
+**The problem:** titles that are too long, duplicated or missing the keyword. Meta descriptions that are empty or generated automatically.
+
+**How to spot it:**
+- In Search Console, check the suggested improvements on your pages
+- Screaming Frog (free up to 500 URLs) lists every title and description on your site
+
+**Impact:** fewer clicks at the same position.
+
+**Rules to follow:**
+- Title: 50 to 60 characters, keyword first, brand last
+- Meta description: 150 to 160 characters, a clear reason to click
+- Unique on every page
+
+### Mistake 3: weak internal linking
+
+**The problem:** your key pages (services, cornerstone articles) get no links from the rest of the site. Google treats them as less important.
+
+**How to spot it:**
+- In the Links report in Search Console, sort pages by number of internal links
+- An important page with fewer than 3 internal links is under-linked
+
+**Impact:** your best pages sit in the background when they should be carrying your SEO.
+
+**Rules:**
+- Every blog article should link to 2 or 3 related articles and 1 sales page
+- Every sales page should link to 1 or 2 related service pages and 1 explanatory article
+- The footer should list the key pages, not only the legal notices
+
+**Recognise several of these on your site?** [Let's talk](/contact). A focused audit of 1 to 2 days picks out the 5 to 10 priority jobs.
+
+### Mistake 4: Core Web Vitals in the red
+
+**The problem:** your site is slow or jumps about as it loads. Google has ranked pages with poor Core Web Vitals lower since 2021.
+
+**How to spot it:**
+- Search Console, Core Web Vitals report
+- PageSpeed Insights for the technical detail
+
+**Impact:** lost organic traffic, more or less depending on how bad it is.
+
+**Fixes:**
+- LCP: compress images, use fast [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh), inline critical CSS
+- INP: cut down JavaScript, defer third-party scripts
+- CLS: declare the dimensions of images and video
+
+For the detail, read my [guide to Core Web Vitals in 2026](/blog/core-web-vitals-2026).
+
+### Mistake 5: no structured data
+
+**The problem:** your site gives Google no Schema.org JSON-LD. You miss out on rich results (stars, FAQs, prices) that raise click-through rate.
+
+**How to spot it:**
+- Run the Rich Results Test: `https://search.google.com/test/rich-results`
+- In Search Console, check which types are detected
+
+**Impact:** often fewer clicks than a competitor showing stars or an FAQ snippet.
+
+**Essential types:**
+- `Organization` or `LocalBusiness` on the home page
+- `Article` and `BreadcrumbList` on every blog post
+- `FAQPage` on pages with an FAQ
+- `Product` on shop product pages
+- `Service` on service pages
+
+### Mistake 6: duplicate content
+
+**The problem:** several URLs serve the same content, or your text is copied from elsewhere (supplier catalogue, machine translation, AI text nobody has edited).
+
+**How to spot it:**
+- Search Console, Pages report: "Duplicate without user-selected canonical"
+- Copyscape to compare your text with the rest of the web
+
+**Impact:** Google indexes a single URL (often the wrong one) and ignores the others. Copied content also risks being demoted.
+
+**Fixes:**
+- Canonical tags everywhere (`<link rel="canonical">`)
+- 301 redirects for URL variants (with or without www, trailing slash, tracking parameters)
+- Original content, or a real addition to the source
+
+### Mistake 7: no keyword strategy
+
+**The problem:** you write articles on instinct, with no keyword research. You target searches that are far too competitive, or that nobody makes.
+
+**How to spot it:**
+- List your last 10 articles and their main keyword
+- Check the search volume in Google Keyword Planner or DataForSEO
+- Look at the top ten results: if they are all very strong sites (domain rating over 70), you will not get in
+
+**Impact:** you publish content nobody sees. This is what wrecks the return on writing for small businesses.
+
+**Method:**
+- Pick 3 to 5 topic groups that match your business
+- Start with medium volume (100 to 1,000 searches a month) and low difficulty
+- Use Search Console to find searches where you rank between 5th and 15th (quick wins)
+
+## Three rarer but serious mistakes
+
+They are not in the top seven, but they do real damage when they happen.
+
+### A robots.txt that blocks by accident
+
+A forgotten `Disallow: /` stops the whole site being crawled. It is rare and disastrous. Type `yourdomain.com/robots.txt` and read it. No `Disallow` line should cover a public page.
+
+### Noindex on key pages
+
+A `<meta name="robots" content="noindex">` on the home page removes it from Google. It often happens when a test site goes live without a clean-up. Check the source of every important page.
+
+### Moving site without redirects
+
+Rebuilding a site and changing URLs without 301 redirects means a heavy loss of positions. The method is in [how to migrate from WordPress to Next.js](/blog/migrer-wordpress-vers-next-js).
+
+## How to run an SEO audit
+
+This is the order I follow.
+
+1. **Overview:** 12 months of Search Console traffic, top pages, top searches
+2. **Technical:** robots.txt, sitemap, canonicals, [Core Web Vitals](/blog/core-web-vitals-2026), mobile use
+3. **Content:** heading structure, length, keywords, duplicates
+4. **On page:** titles, descriptions, image alt text, internal links, structured data
+5. **Off page:** backlinks (Ahrefs or Search Console), brand searches, mentions
+6. **Priorities:** impact against effort, and the top five jobs for this month
+
+A full audit of a 50 to 200 page site takes 1 to 2 days. The report gives 20 to 40 actions in order of priority.
+
+## What it costs to fix
+
+Typical ranges for common SEO work.
+
+| Job | Typical effort | Budget |
+|---|---|---|
+| Full audit and action plan | 1 to 2 days | €1,000 to €2,500 |
+| Titles and descriptions on 50 pages | 2 days | €800 to €1,500 |
+| Rework of internal linking | 3 to 5 days | €1,500 to €3,500 |
+| Core Web Vitals work | 3 to 7 days | €2,000 to €5,000 |
+| Full structured data | 1 to 2 days | €800 to €2,000 |
+| Full technical rebuild | 4 to 12 weeks | €4,000 to €15,000 |
+
+The return shows in organic traffic. SEO fixes often take several months to pay for themselves.
+
+## What I offer
+
+Technical SEO is built into every project from the start: clean HTML structure, page-by-page meta tags, Schema.org data, an automatic sitemap and fast loading. No plugin and no extra layer.
+
+For how I work, see [website design and development in Lyon](/creation-site-internet-lyon).
+
+---
+
+**Is your site not ranking?** A free 30-minute call to identify the three SEO jobs that matter most. [Get in touch](/contact).

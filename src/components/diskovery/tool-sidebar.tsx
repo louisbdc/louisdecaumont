@@ -26,7 +26,7 @@ const tools: ReadonlyArray<{ id: ToolId; label: string; icon: typeof HardDrive }
 export function ToolSidebar({ active }: { readonly active: ToolId }) {
   return (
     <aside className="hidden w-44 shrink-0 flex-col border-r border-black/5 bg-[#f5f5f7]/70 p-2 sm:flex">
-      <p className="px-2 pb-1.5 pt-1 text-[11px] font-semibold uppercase tracking-wide text-zinc-400">
+      <p className="px-2 pb-1.5 pt-1 text-[11px] font-semibold uppercase tracking-wide text-zinc-600">
         Outils
       </p>
       {tools.map((tool) => {

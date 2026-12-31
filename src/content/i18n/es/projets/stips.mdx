@@ -1,0 +1,25 @@
+---
+period: "Desde abril de 2026"
+kind: "Aplicación Android y plataforma web"
+reason: "Permitir dar un donativo con tarjeta en la iglesia cuando ya nadie lleva suelto."
+description: "Stips, donativos sin contacto para parroquias: una app Android conectada a un datáfono y un espacio web para consultar y seguir cada donativo."
+---
+
+Stips sirve para dar sin efectivo, en el cepillo o durante la colecta. Un teléfono Android muestra los importes, un datáfono cobra y la parroquia consulta sus donativos en línea.
+
+## Por qué este proyecto
+
+Los fieles llevan cada vez menos monedas. Al principio, Stips vivía dentro del código de Le Carnet en Ligne. A finales de octubre de 2026 lo separé para convertirlo en un servicio independiente, con su web, su servidor y su base de datos.
+
+## Qué hice
+
+- La app Android en Kotlin, que se comunica por Bluetooth con el datáfono.
+- Una segunda app que bloquea el teléfono en Stips, instala las actualizaciones y permite repararlo a distancia.
+- El espacio de las parroquias: organizaciones, catálogo, informes y conciliación bancaria.
+- Herramientas para quien explota el servicio, entre ellas un agente que ayuda a atender solicitudes.
+
+## Lo más difícil
+
+En una iglesia suele haber mala cobertura. Por eso un donativo aceptado se guarda en el teléfono antes de enviarse y se transmite cuando vuelve la red. No puede perderse ni enviarse dos veces.
+
+La elección de Kotlin se explica en [Flutter o nativo](/blog/flutter-ou-natif), y el presupuesto en [el precio de una app móvil](/blog/prix-application-mobile).

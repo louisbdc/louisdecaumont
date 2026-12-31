@@ -1,7 +1,10 @@
 import Link from "next/link"
 import { ChevronRight } from "lucide-react"
+import { SITE_URL, type Locale } from "@/i18n/config"
+import { requirePath } from "@/i18n/paths"
+import { getUi } from "@/i18n/ui"
 
-const SITE_URL = "https://louisdecaumont.fr"
+
 
 export interface BreadcrumbItem {
   readonly label: string
@@ -11,12 +14,14 @@ export interface BreadcrumbItem {
 interface BreadcrumbProps {
   readonly items: ReadonlyArray<BreadcrumbItem>
   readonly className?: string
+  readonly locale?: Locale
 }
 
-export function Breadcrumb({ items, className }: BreadcrumbProps) {
+export function Breadcrumb({ items, className, locale = "fr" }: BreadcrumbProps) {
   if (items.length === 0) return null
 
-  const allItems: BreadcrumbItem[] = [{ label: "Accueil", href: "/" }, ...items]
+  const { nav } = getUi(locale)
+  const allItems: readonly BreadcrumbItem[] = [{ label: nav.home, href: requirePath(locale, "") }, ...items]
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -36,7 +41,7 @@ export function Breadcrumb({ items, className }: BreadcrumbProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <nav
-        aria-label="Fil d'Ariane"
+        aria-label={nav.breadcrumb}
         className={
           className ??
           "mb-6 flex flex-wrap items-center gap-1.5 text-sm text-muted-foreground"

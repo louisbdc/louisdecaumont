@@ -1,0 +1,183 @@
+---
+slug: "website-redesign"
+title: "Website redesign: a method for getting it right in 2026"
+seoTitle: "Website redesign in 2026: the full method"
+description: "How to run a website redesign in 2026: audit, planning, keeping your SEO, technical choices, the seven stages and the common traps to avoid."
+keywords: ["website redesign", "website redesign process", "website redesign cost", "redesign website without losing seo", "website redesign checklist"]
+coverAlt: "Steel framework under construction seen from below, a picture of the structural phase of a website redesign"
+faq:
+  - question: "When is it time to redesign a website?"
+    answer: "Five clear signs: a design more than 4 to 5 years old, poor speed (PageSpeed under 60), organic traffic flat or falling for six months, missing features that hold the business back, or heavy maintenance (over €1,500 a year). With two or three of these, a redesign makes sense."
+  - question: "How much does a website redesign cost?"
+    answer: "Usually between €4,000 and €12,000 for a business site: €4,000 to €8,000 for 5 to 10 pages, €8,000 to €12,000 for a larger one with a blog. An online shop costs €8,000 to €25,000 and a web application €10,000 to €40,000. It is generally dearer than an equivalent new build, because of migration and SEO work."
+  - question: "How long does a redesign take?"
+    answer: "Between 6 and 16 weeks. A five-page site takes 6 to 8, a larger one with a blog 8 to 12, a shop 12 to 16. That is longer than a new site, because of the audit, content migration and redirects. The biggest source of delay is how quickly you can approve each stage."
+  - question: "Will I lose my Google rankings?"
+    answer: "Good preparation limits the risk. With a full SEO audit, 301 redirects for every changed URL and existing content preserved, most positions are usually kept. A dip of 2 to 6 weeks is normal, with a return to the starting level in 2 to 3 months."
+  - question: "Should I tell users about the redesign?"
+    answer: "Yes, in proportion. If URLs stay the same, telling your sales and support teams is enough. If the structure changes, email regular customers 1 to 2 weeks ahead. A change of brand calls for a full announcement."
+  - question: "Should I keep the same technology?"
+    answer: "It is a chance to review it. A WordPress site with 25 plugins that keeps crashing is a good candidate for Next.js on Vercel. But do not change for the sake of it: if the current set-up is healthy, keep it."
+  - question: "Is the site offline during the redesign?"
+    answer: "Never. The current site stays up until the new one is ready. Work happens on a test address, and the switch is made through DNS with no interruption."
+  - question: "How do I avoid disputes with the supplier?"
+    answer: "A detailed brief before signing, a schedule with clear milestones and a weekly 30-minute video call. Disputes nearly always come from unwritten expectations. Without a brief, redesigns often end in budget disagreements."
+  - question: "How does a redesign differ from a new site?"
+    answer: "A new site starts from nothing. A redesign deals with what exists: content audit, keeping URLs, redirect plan and rankings. Those extra constraints explain the higher cost."
+---
+
+A website redesign is worthwhile if your site is slow on phones, hard to update or no longer matches your business. Otherwise, fix it: that is quicker and cheaper. A bespoke redesign with me costs between €4,000 and €12,000.
+
+The main risk is losing your Google positions. You limit it by redirecting every old address to the new one.
+
+In this article:
+
+- **When to redesign**, and when not to
+- **The seven-stage method**
+- **How to keep your SEO**
+- **The classic traps**
+
+A real example: [Joconde de Retraite](/projets/joconde-de-retraite), a site I rebuilt.
+
+## When to redesign
+
+### Sign 1: a design over 4 or 5 years old
+
+A site that looked good in 2020 may look dated in 2026: type, spacing, animation, mobile layout. A dated design looks amateur, however good your work is.
+
+### Sign 2: poor speed
+
+A PageSpeed score under 60, load times over 4 seconds, [Core Web Vitals](/blog/core-web-vitals-2026) in the red. Google has ranked slow pages lower since 2021.
+
+### Sign 3: falling search traffic
+
+A clear drop over 6 to 12 months with no change in content suggests the site is behind technically or structurally.
+
+### Sign 4: missing features
+
+A client area, bookings, an active blog, several languages, and your current set-up cannot handle them. Rebuilding lasts longer than piling on unstable plugins.
+
+### Sign 5: heavy maintenance
+
+You pay over €1,500 a year to keep running a site that should look after itself. Modern technology cuts that to nothing or nearly.
+
+### When not to redesign
+
+- The site works and brings in business
+- You only want a fresher look (consider a visual update for €2,000 to €5,000)
+- Your budget is under €5,000 (improve what you have)
+- A critical campaign or event is coming up
+
+## The seven stages
+
+### 1. Full audit (3 to 5 days)
+
+- **Technical:** current technology and hosting, speed, security (known flaws, SSL certificate, headers), code quality and accessibility
+- **SEO:** indexed URLs, top pages, top keywords, main backlinks, errors reported by Google
+- **Content:** every page and its quality, pages to delete, pages to expand, gaps
+- **Business:** current conversions, main user journeys, bottlenecks, goals for the new site
+
+### 2. Brief and strategy (1 to 2 weeks)
+
+The audit feeds the brief, which we write together: objectives, audience, sitemap, features, design direction and constraints. See [the website brief template](/blog/cahier-des-charges-site-web).
+
+### 3. Figma design (2 to 4 weeks)
+
+Detailed mock-ups of each page, approved step by step, with a design system for consistency. Three rounds at most: beyond that, the brief was usually unclear.
+
+### 4. Next.js development (3 to 6 weeks)
+
+Clean TypeScript code with speed and SEO built in, and a Vercel preview updated at every change. I work in Git branches with pull requests even alone, which enforces discipline and makes rollback easy.
+
+### 5. Content migration (1 to 2 weeks)
+
+The most underestimated phase. For a site with 50 blog articles:
+
+- Export from the old CMS (XML, API, scripts)
+- Conversion to MDX or the target structure
+- Image optimisation
+- Keeping metadata (author, dates, categories)
+- Clearing out old HTML and obsolete trackers
+
+For WordPress, see [how to migrate to Next.js](/blog/migrer-wordpress-vers-next-js).
+
+### 6. The 301 redirect plan (1 to 2 days)
+
+The most critical stage for SEO. For each old URL:
+
+- If it changes, a permanent 301 redirect to the new one
+- If it disappears, a 301 to the most relevant parent page
+- If it stays, check the content is preserved
+
+The map is kept in a spreadsheet, put in `next.config.ts` or Vercel Edge Middleware, and every old URL is tested automatically before launch.
+
+### 7. Launch and monitoring (1 day, then 4 weeks)
+
+1. **Staging:** the new site runs on an address such as new.example.com for 1 to 2 weeks
+2. **DNS switch** to Vercel, taking effect within minutes to hours
+3. **Checks:** every user journey on the live site
+
+For four weeks I check daily: indexed pages, positions on main searches, 404 and 500 errors, Core Web Vitals.
+
+## Keeping your SEO
+
+A badly prepared redesign can lose a large part of your organic traffic for months.
+
+1. **Keep URLs where possible.** Changing them without a practical reason loses authority.
+2. **Keep the content.** Text that ranks should stay or be expanded, not rewritten to seem new.
+3. **Redirect everything.** A 404 on a page that ranked is a lasting loss.
+4. **Keep the heading structure.** If blog pages had an H1 with the title, keep it.
+5. **Submit the sitemap** in Search Console at once, request indexing of your ten key pages and watch for four weeks.
+
+**Worried about your rankings?** If your site brings more than 50 enquiries or sales a month, an audit first is essential. [Let's talk, free of charge](/contact).
+
+## Seven classic traps
+
+1. **Underestimating content migration.** With over 100 articles it can take as long as development.
+2. **Changing technology without need.** An exotic CMS your team cannot use creates more problems than it solves.
+3. **Forgetting connected tools.** CRM, email, booking calendar, live chat: list them in the audit and test before launch.
+4. **Neglecting mobile.** You would lose much of your traffic. Mobile designs belong in Figma from the start.
+5. **No test plan.** One broken form loses enquiries for weeks before anyone notices.
+6. **Bad timing.** Allow 4 to 6 weeks of stability before a trade show or Black Friday.
+7. **Nothing after launch.** SEO monitoring and adjustments run for 2 to 3 months.
+
+## What it costs
+
+These are the ranges I charge.
+
+| Type of redesign | Pages | Time | Budget |
+|---|---|---|---|
+| Simple business site | 5 to 10 | 6 to 8 weeks | €4,000 to €8,000 |
+| Larger site with blog | 15 to 30 | 8 to 12 weeks | €8,000 to €12,000 |
+| Editorial site | 100+ | 12 to 16 weeks | From €12,000 |
+| WooCommerce shop | 50+ | 12 to 16 weeks | €8,000 to €25,000 |
+| Custom B2B SaaS | Varies | 16 to 24 weeks | €10,000 to €40,000 |
+
+These timescales are longer than for a new project, because of the audit, content migration and redirects.
+
+For prices by type of supplier, read [how much a website costs](/blog/combien-coute-un-site-internet).
+
+## Return on investment
+
+A good redesign often pays for itself within one to two years:
+
+- **Maintenance savings:** €500 to €2,500 a year
+- **Conversion:** a fast site usually converts better than a [slow one](/blog/pourquoi-mon-site-est-lent)
+- **Search traffic:** often helped by a sound structure and green Core Web Vitals
+
+## What I offer
+
+My redesign projects always include:
+
+- A full audit beforehand (technical, SEO, content, business)
+- A Figma design for every screen, approved by you
+- Next.js development with speed and SEO built in
+- Complete content transfer with no editorial changes
+- A 301 redirect plan tested URL by URL
+- Launch and four weeks of SEO monitoring
+
+For how I work, see [website design and development in Lyon](/creation-site-internet-lyon).
+
+---
+
+**Considering a redesign?** A free 30-minute call to see whether it makes sense and estimate the budget. [Get in touch](/contact).

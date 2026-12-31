@@ -1,0 +1,24 @@
+---
+period: "Junio y julio de 2026"
+kind: "Aplicación iOS"
+reason: "Gestionar la bodega de vinos sin cobertura y sin depender de un fabricante."
+description: "CaveOS, app para iPhone de gestión de bodega de vinos escrita en Swift: funciona sin conexión, lee las etiquetas y cuenta con un servidor en Go."
+urlLabel: "Ver en el App Store"
+---
+
+CaveOS sirve para saber qué tienes en la bodega, dónde está guardado y cuándo abrirlo. La app está publicada en el App Store.
+
+## Por qué este proyecto
+
+Una bodega suele ser un sótano sin cobertura. La app tenía que funcionar entera sin conexión: consultar, añadir, mover y buscar una botella. Además no depende de ninguna marca de vinotecas y el inventario se puede exportar.
+
+## Qué hice
+
+- El inventario, con el plano de la bodega y la colocación por huecos.
+- La lectura de etiquetas con la cámara.
+- Una estimación del momento para beber cada vino, con recordatorios.
+- Un servidor en Go que completa la información cuando hay red.
+
+## Lo más difícil
+
+Ordenar tenía que costar menos esfuerzo que no apuntar nada. Rehíce toda esa parte en julio, hasta poder colocar una botella con un solo gesto.

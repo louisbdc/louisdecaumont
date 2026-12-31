@@ -7,21 +7,26 @@ import { BlogArticleCTA } from "@/components/blog-article-cta"
 import { BlogAuthorBio } from "@/components/blog-author-bio"
 import { BlogFAQ } from "@/components/blog-faq"
 import { Breadcrumb } from "@/components/breadcrumb"
-import { mdxComponents } from "@/components/mdx-components"
-import { getPostBySlug, type BlogPost } from "@/lib/blog"
+import { articleComponents } from "@/components/mdx-components"
+import type { Locale } from "@/i18n/config"
+import { requirePath } from "@/i18n/paths"
+import { getUi } from "@/i18n/ui"
+import { getPostByKey, type BlogPost } from "@/lib/blog"
 
-export function BlogArticle({ post }: Readonly<{ post: BlogPost }>) {
-  const related = post.related.map(getPostBySlug).filter((item) => item !== null)
+export function BlogArticle({ post, locale = "fr" }: Readonly<{ post: BlogPost; locale?: Locale }>) {
+  const { post: text, nav } = getUi(locale)
+  const related = post.related.map((key) => getPostByKey(key, locale)).filter((item) => item !== null)
 
   return (
     <article className="mx-auto max-w-3xl px-6 pt-32 pb-20">
       <Breadcrumb
+        locale={locale}
         items={[
-          { label: "Blog", href: "/blog" },
+          { label: nav.blog, href: requirePath(locale, "blog") },
           { label: post.title },
         ]}
       />
-      <BlogArticleHeader post={post} />
+      <BlogArticleHeader post={post} locale={locale} />
 
       {post.cover && (
         <figure className="mb-10">
@@ -38,7 +43,7 @@ export function BlogArticle({ post }: Readonly<{ post: BlogPost }>) {
           </div>
           {post.coverCredit && (
             <figcaption className="mt-2 text-xs text-muted-foreground">
-              Photo de{" "}
+              {text.photoBy}{" "}
               <a
                 href={post.coverCredit.photographerUrl}
                 target="_blank"
@@ -47,7 +52,7 @@ export function BlogArticle({ post }: Readonly<{ post: BlogPost }>) {
               >
                 {post.coverCredit.photographer}
               </a>{" "}
-              sur{" "}
+              {text.photoOn}{" "}
               <a
                 href={post.coverCredit.photoUrl}
                 target="_blank"
@@ -64,23 +69,23 @@ export function BlogArticle({ post }: Readonly<{ post: BlogPost }>) {
       <div className="prose-custom">
         <MDXRemote
           source={post.content}
-          components={mdxComponents}
+          components={articleComponents(locale)}
           options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
         />
       </div>
 
-      <BlogAuthorBio />
-      <BlogFAQ faqs={post.faq} />
+      <BlogAuthorBio locale={locale} />
+      <BlogFAQ faqs={post.faq} title={text.faqTitle} />
       {related.length > 0 && (
         <nav aria-labelledby="a-lire" className="mt-16">
           <h2 id="a-lire" className="text-2xl font-semibold tracking-tight">
-            À lire ensuite
+            {text.next}
           </h2>
           <ul className="mt-4">
             {related.map((item) => (
               <li key={item.slug}>
                 <Link
-                  href={`/blog/${item.slug}`}
+                  href={item.path}
                   className="block py-3 text-lg leading-snug text-foreground/80 underline decoration-foreground/30 underline-offset-4 transition-colors hover:text-foreground hover:decoration-foreground"
                 >
                   {item.title}
@@ -90,7 +95,7 @@ export function BlogArticle({ post }: Readonly<{ post: BlogPost }>) {
           </ul>
         </nav>
       )}
-      <BlogArticleCTA />
+      <BlogArticleCTA locale={locale} />
     </article>
   )
 }

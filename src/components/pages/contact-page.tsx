@@ -1,7 +1,8 @@
 "use client"
 
-import { buttonClass, PageHero } from "@/components/page-hero"
-import { useState, useRef, type ComponentType, type SVGProps, type FormEvent } from "react"
+import { useState, useRef, type ComponentType, type SVGProps, type FormEvent, type ReactNode } from "react"
+import { buttonClass } from "@/components/button-class"
+import type { Ui } from "@/i18n/ui"
 import { Mail, Phone, ArrowUpRight, MapPin, Clock, Loader2, CheckCircle, AlertCircle } from "lucide-react"
 import emailjs from "@emailjs/browser"
 
@@ -30,41 +31,24 @@ interface ContactLink {
   readonly href: string
 }
 
-const contactLinks: readonly ContactLink[] = [
-  {
-    icon: Phone,
-    label: "Téléphone",
-    value: "07 69 83 67 82",
-    href: "tel:+33769836782",
-  },
-  {
-    icon: Mail,
-    label: "Email",
-    value: "l2caumont@gmail.com",
-    href: "mailto:l2caumont@gmail.com",
-  },
-  {
-    icon: GithubIcon,
-    label: "GitHub",
-    value: "github.com/louisbdc",
-    href: "https://github.com/louisbdc",
-  },
-  {
-    icon: LinkedinIcon,
-    label: "LinkedIn",
-    value: "linkedin.com/in/louis-de-caumont",
-    href: "https://linkedin.com/in/louis-de-caumont",
-  },
-]
-
-const info = [
-  { icon: MapPin, label: "Localisation", value: "Lyon, France" },
-  { icon: Clock, label: "Disponibilité", value: "Sous 48h" },
-]
-
 type FormStatus = "idle" | "loading" | "success" | "error"
 
-export function ContactPage() {
+export function ContactPage({ text, hero }: { readonly text: Ui["contactPage"]; readonly hero: ReactNode }) {
+  const contactLinks: readonly ContactLink[] = [
+    { icon: Phone, label: text.phone, value: "+33 7 69 83 67 82", href: "tel:+33769836782" },
+    { icon: Mail, label: text.email, value: "l2caumont@gmail.com", href: "mailto:l2caumont@gmail.com" },
+    { icon: GithubIcon, label: "GitHub", value: "github.com/louisbdc", href: "https://github.com/louisbdc" },
+    {
+      icon: LinkedinIcon,
+      label: "LinkedIn",
+      value: "linkedin.com/in/louis-de-caumont",
+      href: "https://linkedin.com/in/louis-de-caumont",
+    },
+  ]
+  const info = [
+    { icon: MapPin, label: text.location, value: "Lyon, France" },
+    { icon: Clock, label: text.availability, value: text.delay },
+  ]
   const formRef = useRef<HTMLFormElement>(null)
   const [status, setStatus] = useState<FormStatus>("idle")
   const [errorMessage, setErrorMessage] = useState("")
@@ -82,7 +66,7 @@ export function ContactPage() {
 
     if (!serviceId || !adminTemplateId || !publicKey) {
       setStatus("error")
-      setErrorMessage("Configuration du formulaire manquante.")
+      setErrorMessage(text.unavailable)
       return
     }
 
@@ -94,7 +78,7 @@ export function ContactPage() {
 
     if (!fromName || !fromEmail || !subject || !message) {
       setStatus("error")
-      setErrorMessage("Veuillez remplir tous les champs.")
+      setErrorMessage(text.missing)
       return
     }
 
@@ -113,17 +97,14 @@ export function ContactPage() {
       formRef.current.reset()
     } catch (err) {
       setStatus("error")
-      setErrorMessage(
-        err instanceof Error ? err.message : "Une erreur est survenue. Veuillez réessayer."
-      )
+      console.error("Envoi du formulaire impossible", err)
+      setErrorMessage(text.failure)
     }
   }
 
   return (
     <>
-      <PageHero compact image="contact" title={<>Travaillons <br />ensemble</>} breadcrumb={[{ label: "Contact" }]}>
-        <p>Réponse sous 48 h, devis gratuit.</p>
-      </PageHero>
+      {hero}
       <div className="pt-6 pb-20 sm:pt-10 sm:pb-28">
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid gap-12 lg:grid-cols-2">
@@ -139,14 +120,14 @@ export function ContactPage() {
                   htmlFor="name"
                   className="mb-2 block text-sm font-medium text-foreground"
                 >
-                  Nom
+                  {text.name}
                 </label>
                 <input
                   id="name"
                   name="name"
                   type="text"
                   required
-                  placeholder="Votre nom"
+                  placeholder={text.namePlaceholder}
                   className="neu-inset w-full rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
                 />
               </div>
@@ -155,14 +136,14 @@ export function ContactPage() {
                   htmlFor="email"
                   className="mb-2 block text-sm font-medium text-foreground"
                 >
-                  Email
+                  {text.email}
                 </label>
                 <input
                   id="email"
                   name="email"
                   type="email"
                   required
-                  placeholder="votre@email.com"
+                  placeholder={text.emailPlaceholder}
                   className="neu-inset w-full rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
                 />
               </div>
@@ -173,14 +154,14 @@ export function ContactPage() {
                 htmlFor="subject"
                 className="mb-2 block text-sm font-medium text-foreground"
               >
-                Sujet
+                {text.subject}
               </label>
               <input
                 id="subject"
                 name="subject"
                 type="text"
                 required
-                placeholder="De quoi s'agit-il ?"
+                placeholder={text.subjectPlaceholder}
                 className="neu-inset w-full rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
               />
             </div>
@@ -190,14 +171,14 @@ export function ContactPage() {
                 htmlFor="message"
                 className="mb-2 block text-sm font-medium text-foreground"
               >
-                Message
+                {text.message}
               </label>
               <textarea
                 id="message"
                 name="message"
                 required
                 rows={5}
-                placeholder="Décrivez votre projet, vos besoins, vos délais..."
+                placeholder={text.messagePlaceholder}
                 className="neu-inset w-full resize-none rounded-xl px-4 py-3 text-base text-foreground transition-colors duration-200 placeholder:text-muted-foreground"
               />
             </div>
@@ -210,10 +191,10 @@ export function ContactPage() {
               {status === "loading" ? (
                 <span className="flex items-center justify-center gap-2">
                   <Loader2 size={16} className="animate-spin" />
-                  Envoi en cours...
+                  {text.sending}
                 </span>
               ) : (
-                "Envoyer le message"
+                text.send
               )}
             </button>
 
@@ -222,7 +203,7 @@ export function ContactPage() {
                 className="flex items-center gap-2 rounded-xl bg-secondary px-4 py-3 text-base text-foreground"
               >
                 <CheckCircle size={16} />
-                Message envoyé avec succès ! Je reviens vers vous sous 48h.
+                {text.success}
               </div>
             )}
 
@@ -302,33 +283,15 @@ export function ContactPage() {
           className="mt-20"
         >
           <h2 className="titre-section mb-10">
-            Questions fréquentes
+            {text.faqTitle}
           </h2>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            <div className="glass rounded-2xl p-6">
-              <h3 className="mb-2 text-base font-semibold text-foreground">
-                Comment se déroule un premier échange ?
-              </h3>
-              <p className="text-base leading-relaxed text-muted-foreground">
-                Un appel de 30 minutes, gratuit et sans engagement.
-              </p>
-            </div>
-            <div className="glass rounded-2xl p-6">
-              <h3 className="mb-2 text-base font-semibold text-foreground">
-                Quels sont les délais habituels ?
-              </h3>
-              <p className="text-base leading-relaxed text-muted-foreground">
-                3 à 6 semaines pour un site vitrine, 4 à 8 pour une boutique en ligne, 3 à 6 mois pour une application web.
-              </p>
-            </div>
-            <div className="glass rounded-2xl p-6">
-              <h3 className="mb-2 text-base font-semibold text-foreground">
-                Que comprend le tarif ?
-              </h3>
-              <p className="text-base leading-relaxed text-muted-foreground">
-                Conception, développement, tests, mise en ligne, SEO technique et formation. Maintenance en option.
-              </p>
-            </div>
+            {text.faq.map((item) => (
+              <div key={item.question} className="glass rounded-2xl p-6">
+                <h3 className="mb-2 text-base font-semibold text-foreground">{item.question}</h3>
+                <p className="text-base leading-relaxed text-muted-foreground">{item.answer}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

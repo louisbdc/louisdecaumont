@@ -1,0 +1,221 @@
+---
+slug: "website-langsam-ursachen"
+title: "Website langsam? Ursachen finden und beheben (2026)"
+seoTitle: "Website langsam: Ursachen und Lösungen 2026"
+description: "Die 7 häufigsten Ursachen für eine langsame Website, wie Sie sie mit PageSpeed und Lighthouse finden und was Sie gegen lange Ladezeiten tun."
+keywords: ["website langsam", "ladezeit website optimieren", "website schneller machen", "pagespeed optimieren", "wordpress langsam"]
+coverAlt: "Helle weiße Wand mit offener dunkler Tür, Sinnbild für den Weg zu einer schnellen Website"
+faq:
+  - question: "Welche Ladezeit ist 2026 akzeptabel?"
+    answer: "Ein LCP unter 2,5 Sekunden auf dem Smartphone, das ist Googles Schwelle. Unter 1,5 Sekunden sind Sie sehr gut. Ab 4 Sekunden gehen viele Besucher, bevor sie Ihre Inhalte sehen."
+  - question: "Wie erkenne ich, ob meine Website langsam ist?"
+    answer: "Mit drei kostenlosen Werkzeugen: PageSpeed Insights, Lighthouse in den Chrome DevTools und dem Core-Web-Vitals-Bericht der Search Console. Letzterer zeigt am verlässlichsten, was echte Besucher in den letzten 28 Tagen erlebt haben."
+  - question: "Warum ist mein WordPress trotz Cache-Plugin langsam?"
+    answer: "Cache-Plugins helfen, beheben aber die Ursache nicht. Mit 25 Plugins, aufgeblähter Datenbank, ineffizienten Abfragen und schwachem Theme bleibt die Seite langsamer als eine statische Next.js-Seite."
+  - question: "Optimieren oder neu bauen?"
+    answer: "Liegt der LCP zwischen 2,5 und 4 Sekunden und ist die Seite jünger als fünf Jahre, lohnt die Optimierung (1.000 bis 3.000 €). Über 5 Sekunden oder bei veralteter Technik ist ein Relaunch schneller und nachhaltiger."
+  - question: "Wie wirkt sich die Geschwindigkeit auf meine Verkäufe aus?"
+    answer: "Im Onlineshop kosten lange Ladezeiten Abschlüsse. Wie viel, hängt von Ihrem Shop ab: Vergleichen Sie die Verkäufe vor und nach der Optimierung."
+  - question: "Wie misst Google die Geschwindigkeit?"
+    answer: "Mit den Core Web Vitals: LCP (wahrgenommene Ladezeit), INP (Reaktionszeit, Nachfolger von FID) und CLS (visuelle Stabilität). Seit 2021 sind sie offizielle Rankingfaktoren."
+  - question: "Ist mein Hoster schuld?"
+    answer: "Teilweise. Günstiges Shared Hosting bringt leicht 1 bis 2 Sekunden Serverantwortzeit mit. Vercel, Netlify oder ein eigener virtueller Server können diese Zeit deutlich senken. Schlechten Code repariert aber kein Hoster."
+  - question: "Was kostet eine Optimierung?"
+    answer: "1.000 bis 5.000 € für gezielte Maßnahmen (Bilder, CSS und JavaScript, Cache, Hosting). Darüber hinaus lohnt eher ein Relaunch für 4.000 bis 12.000 €."
+  - question: "Welche Werkzeuge nutzen Sie?"
+    answer: "PageSpeed Insights und Lighthouse zur Diagnose, WebPageTest für tiefere Analysen. In Next.js-Projekten die eingebauten Mittel: automatische Bildoptimierung, Code Splitting, Vorladen von Links und das Edge-Netz von Vercel."
+---
+
+Eine langsame Website hat fast immer drei Ursachen: zu große Bilder, zu viele Skripte oder Plugins und zu schwaches Hosting. Messen Sie kostenlos mit PageSpeed Insights: Braucht der Hauptinhalt auf dem Smartphone mehr als 2,5 Sekunden, besteht Handlungsbedarf.
+
+Die Trägheit kommt schleichend. Ein Plugin hier, ein Tracking-Werkzeug da, ein großes Foto, und zwei Jahre später gehen Besucher, bevor sie die Seite gesehen haben.
+
+In diesem Artikel erkläre ich:
+
+- **Wie Sie richtig messen**
+- **Die 7 häufigsten Ursachen**
+- **Konkrete Lösungen** mit Kosten
+- **Wann optimieren und wann neu bauen**
+
+## So messen Sie die Geschwindigkeit
+
+Drei kostenlose Werkzeuge genügen.
+
+### PageSpeed Insights (der Standard)
+
+Rufen Sie `https://pagespeed.web.dev/` auf, geben Sie Ihre Adresse ein und warten Sie 30 Sekunden. Sie erhalten getrennte Werte für Smartphone und Computer sowie die Core Web Vitals.
+
+**So lesen Sie das Ergebnis:**
+- ab 90: sehr gut, nichts Dringendes
+- 50 bis 89: Luft nach oben
+- unter 50: kritisch, [Relaunch](/blog/refonte-site-web) oder gründliche Optimierung nötig
+
+### Lighthouse (für die Technik)
+
+In Chrome eingebaut: Rechtsklick, „Untersuchen“, Reiter Lighthouse, Bericht erstellen. Er zeigt genau, welche Dateien bremsen und wie viele Millisekunden jede kostet.
+
+### Google Search Console (für echte Nutzer)
+
+Die verlässlichste Quelle. Im Core-Web-Vitals-Bericht sehen Sie den Anteil guter, verbesserungswürdiger und schlechter Seiten aus den letzten 28 Tagen, auf Basis echter Chrome-Daten (CrUX). Genau diese Daten nutzt Google für das Ranking.
+
+**Faustregel:** Sind mehr als 25 % Ihrer mobilen Seiten „schlecht“, haben Sie ein SEO-Problem.
+
+## Die 7 häufigsten Ursachen
+
+Diese Ursachen kommen besonders oft vor.
+
+### Ursache 1: nicht optimierte Bilder
+
+**Symptom:** LCP über 4 Sekunden, Bilder bauen sich sichtbar in Schritten auf.
+
+**Grund:** Ein JPEG mit 4.000 × 3.000 Pixeln in hoher Qualität wiegt 2 bis 4 MB und braucht im Mobilnetz 2 bis 4 Sekunden.
+
+**Lösung:**
+- alle Bilder komprimieren (TinyPNG, Squoosh)
+- in WebP oder AVIF umwandeln (deutlich kleiner)
+- passende Größen über srcset ausliefern
+- Bilder weiter unten verzögert laden
+
+**Kosten:** 200 bis 800 € bei 50 bis 200 Bildern. Oft ist das der größte Hebel für den LCP.
+
+### Ursache 2: zu viele WordPress-Plugins
+
+**Symptom:** Die Seite wird trotz Cache mit der Zeit immer langsamer.
+
+**Grund:** Jedes Plugin lädt eigenes CSS und JavaScript auf allen Seiten. Bei 25 Plugins sind das schnell sehr viele Dateien je Besuch.
+
+**Lösung:**
+- prüfen, welche wirklich genutzt werden
+- alle unnötigen entfernen
+- schwere Plugins durch schlanken eigenen Code ersetzen
+- Dateien seitenweise abschalten (mit Asset CleanUp)
+
+**Kosten:** 800 bis 2.000 € für Prüfung und Aufräumen. Die Ladezeit sinkt oft spürbar.
+
+### Ursache 3: zu schwaches Hosting
+
+**Symptom:** Serverantwortzeit (TTFB) über 1 Sekunde.
+
+**Grund:** Beim billigen Shared [Hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh) teilen sich Hunderte Websites einen Server, der zu Stoßzeiten überlastet ist.
+
+**Lösung:**
+- Umzug zu Vercel (Pro-Tarif für 20 US-Dollar im Monat bei Unternehmenswebsites)
+- Umzug zu OVH Performance oder Cloudways (je nach Tarif bis etwa 200 € im Monat)
+- bei großen Seiten eigener Server oder Kubernetes (200 bis 1.000 € im Monat)
+
+Hostertarife ändern sich: Prüfen Sie den aktuellen Preis beim Anbieter.
+
+**Kosten:** ein paar Dutzend Euro mehr im Monat, oft ausgeglichen durch wegfallende Cache-Plugins. Die Antwortzeit sinkt oft deutlich.
+
+### Ursache 4: nicht optimiertes JavaScript
+
+**Symptom:** INP über 200 ms, die Oberfläche stockt beim ersten Klick.
+
+**Grund:** Der Browser muss das JavaScript laden und ausführen, bevor er reagieren kann. Bei 500 KB je Seite ruckelt es auf einfachen Handys.
+
+**Lösung:**
+- Code Splitting (JavaScript erst bei Bedarf laden)
+- ungenutzten Code entfernen (Tree Shaking)
+- unkritische Komponenten verzögert laden
+- ungenutzte Bibliotheken streichen (jQuery, Underscore, Moment.js)
+
+**Kosten:** 1.500 bis 4.000 €. Next.js bringt vieles davon schon mit.
+
+### Ursache 5: blockierendes CSS
+
+**Symptom:** 1 bis 2 Sekunden weiße Seite.
+
+**Grund:** Der Browser lädt das gesamte CSS, bevor er etwas anzeigt. Große Dateien oder ein langsames CDN bedeuten Warten.
+
+**Lösung:**
+- das für den sichtbaren Bereich nötige CSS direkt ins HTML schreiben
+- den Rest später laden
+- ungenutztes Plugin-CSS entfernen
+- minimieren und mit Brotli komprimieren
+
+**Kosten:** 500 bis 1.500 €. Die erste Anzeige kommt früher.
+
+### Ursache 6: falsch geladene Schriften
+
+**Symptom:** Text erscheint in der Systemschrift und springt dann sichtbar um.
+
+**Grund:** Schriften von Google Fonts oder Adobe Fonts kommen von fremden, manchmal langsamen Servern.
+
+**Lösung:**
+- Schriften selbst hosten (in Next.js mit next/font)
+- die Hauptschrift vorab laden (`<link rel="preload">`)
+- font-display: swap verwenden
+- weniger verschiedene Schriften einsetzen
+
+**Kosten:** 200 bis 500 €. Das hilft dem LCP.
+
+### Ursache 7: zu viele fremde Skripte
+
+**Symptom:** Mit jedem neuen Marketingwerkzeug (Chat, Statistik, Werbung, A/B-Test) wird die Seite träger.
+
+**Grund:** Jedes bringt externe Anfragen, JavaScript und manchmal CSS mit. Mehrere Werkzeuge zusammen bremsen spürbar.
+
+**Lösung:**
+- prüfen, welche wirklich nützen
+- alles Unkritische verzögert laden (Tag Manager mit async)
+- Google Analytics über einen serverseitigen Tag Manager ausliefern
+- schwere Chats (Intercom, Zendesk) durch leichtere ersetzen (Crisp, Tawk)
+
+**Kosten:** 500 bis 1.500 €.
+
+**Erkennen Sie mehrere Symptome?** Eine gezielte Prüfung ordnet die Aufgaben. [Sprechen wir kostenlos darüber](/contact), bevor Sie am falschen Problem arbeiten.
+
+## WordPress und Next.js im Vergleich
+
+| Messwert | WordPress mit vielen Plugins | Next.js statisch |
+|---|---|---|
+| Serverantwortzeit (TTFB) | oft hoch | meist niedrig |
+| LCP mobil | oft lang | meist kurz |
+| INP | hängt an den Plugins | meist niedrig |
+| PageSpeed mobil | oft niedrig | meist hoch |
+| Technische Wartung | 500 bis 2.000 € im Jahr | 0 bis 240 € im Jahr |
+
+WordPress erzeugt jede Seite beim Aufruf mit Datenbankabfragen, Next.js liefert fertiges HTML aus. Mehr in [Next.js vs. WordPress](/blog/next-js-vs-wordpress).
+
+## Optimieren oder neu bauen?
+
+### Fall 1: optimieren
+
+- LCP zwischen 2,5 und 4 Sekunden
+- PageSpeed zwischen 50 und 80
+- aktuelle Technik (gepflegtes Theme, wenig jQuery)
+- knappes Budget
+- kein neues Design geplant
+
+**Investition: 1.000 bis 3.000 €.** Oft werden die [Core Web Vitals](/blog/core-web-vitals-2026) damit grün.
+
+### Fall 2: neu bauen
+
+- LCP über 4 Sekunden
+- PageSpeed unter 50
+- veraltete Technik (PHP 7, fünf Jahre altes Theme, viel jQuery)
+- auch ein neues Design ist gewünscht
+- Budget von 4.000 bis 12.000 €
+
+**Investition: 4.000 bis 12.000 €.** Ziel: dauerhaft grüne Werte.
+
+Den Ablauf beschreibt [WordPress zu Next.js migrieren](/blog/migrer-wordpress-vers-next-js).
+
+## Was eine langsame Website kostet
+
+Je länger eine Seite lädt, desto mehr Besucher springen ab und desto weniger Abschlüsse bleiben. Wie stark das bei Ihnen wirkt, zeigt nur der eigene Vergleich: Verkäufe vor und nach der Optimierung.
+
+## Mein Angebot
+
+In meinen Projekten gehört Geschwindigkeit zur Lieferung. Das strebe ich an:
+
+- PageSpeed mobil über 90 als Ziel
+- LCP unter 1,5 Sekunden im 4G-Netz
+- grüne Core Web Vitals auf allen Seiten
+- dokumentierte Lighthouse-Prüfung bei der Übergabe
+
+Sie wollen eine bestehende Seite verbessern oder Relaunch und Optimierung vergleichen? Sehen Sie sich die Seite [Website erstellen lassen](/creation-site-internet-lyon) an.
+
+---
+
+**Langsame Website, sinkende Verkäufe?** In 30 kostenlosen Minuten finden wir die Ursache und schätzen, was die Optimierung bringt. [Kontakt aufnehmen](/contact).

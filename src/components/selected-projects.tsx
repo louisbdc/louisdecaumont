@@ -1,24 +1,28 @@
 import Image from "next/image"
 import Link from "next/link"
 import { ProjectShowcase } from "@/components/project-showcase"
+import type { Locale } from "@/i18n/config"
+import { requirePath } from "@/i18n/paths"
+import { fill, getUi } from "@/i18n/ui"
 import { getHomeProjects } from "@/lib/projects"
 
-export function SelectedProjects() {
-  const projects = getHomeProjects()
+export function SelectedProjects({ locale }: { readonly locale: Locale }) {
+  const { home: text, project: projectText } = getUi(locale)
+  const projects = getHomeProjects(locale)
   return (
     <section id="projets" className="scroll-mt-20 overflow-x-clip py-28 sm:py-36">
       <div className="mx-auto max-w-7xl px-6">
         <h2 className="titre-section max-w-3xl">
-          Quelques projets à lire en premier
+          {text.selectedTitle}
         </h2>
         <ProjectShowcase images={projects.map((project) => project.image)}>
           <ul className="mt-12 grid gap-x-10 gap-y-14 md:grid-cols-2">
             {projects.map((project) => (
               <li key={project.slug}>
-                <Link href={`/projets/${project.slug}`} className="group block">
+                <Link href={project.path} className="group block">
                   <Image
                     src={project.image}
-                    alt={`Aperçu du projet ${project.title}`}
+                    alt={fill(projectText.alt, { name: project.title })}
                     width={1280}
                     height={800}
                     sizes="(max-width: 768px) 100vw, 480px"
@@ -37,10 +41,10 @@ export function SelectedProjects() {
           </ul>
         </ProjectShowcase>
         <Link
-          href="/projets"
+          href={requirePath(locale, "projets")}
           className="mt-14 inline-flex min-h-12 items-center text-lg font-medium text-foreground underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground"
         >
-          Voir tous les projets, année par année
+          {text.allProjects}
         </Link>
       </div>
     </section>

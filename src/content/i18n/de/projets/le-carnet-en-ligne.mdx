@@ -1,0 +1,23 @@
+---
+period: "Seit August 2025"
+kind: "Webplattform"
+reason: "Ein Familienverzeichnis neu bauen, dessen PHP-Website kaum noch weiterzuentwickeln war."
+description: "Der Neubau von Le Carnet en Ligne, einem privaten Familienverzeichnis: von PHP zu Next.js, Übernahme der Ahnendaten, Anzeigen und Nachrichten."
+---
+
+Le Carnet en Ligne ist ein privates Verzeichnis, in dem Familien ihren Eintrag pflegen, ihren Stammbaum verfolgen und Anzeigen veröffentlichen: Geburten, Verlobungen, Hochzeiten, Todesfälle. Es ist das Projekt, in das ich am meisten Zeit stecke, mit bisher über 5.000 Commits.
+
+## Warum neu bauen
+
+Ich habe 2024 mit der App begonnen. Die Website lief dagegen auf einem alten PHP-Server, und jede Neuerung war teuer. Statt weiter aufzustocken, haben wir neu gebaut: einen neuen Server in Node.js, eine neue Oberfläche in Next.js und die Übernahme des Bestands.
+
+## Was ich gemacht habe
+
+- Das Verzeichnis mit Suche, die Familienseiten und den Stammbaum.
+- Die Registrierung mit Identitätsprüfung vor dem Zugang.
+- Anzeigen, Kleinanzeigen, Nachrichten in Echtzeit und Newsletter.
+- Verwaltung, Abonnements und Nutzungsstatistiken.
+
+## Das Schwierigste
+
+Die Datenübernahme. Eine Person kann mehrfach vorkommen, mit Doppelvornamen, Adelsprädikat oder Ehenamen in unterschiedlicher Schreibweise. Namen zu vergleichen reicht nicht. Nötig waren eine stabile genealogische Kennung und die Einzelbehandlung der Fälle, die Dubletten erzeugten.

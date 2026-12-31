@@ -1,0 +1,102 @@
+---
+slug: "migrare-da-wordpress-a-next-js"
+title: "Migrare da WordPress a Next.js: il metodo completo"
+seoTitle: "Migrare da WordPress a Next.js: il metodo"
+description: "Metodo passo per passo per migrare un sito da WordPress a Next.js limitando il rischio di perdere posizioni: le sei fasi, gli errori da evitare, tempi e costi."
+keywords: ["migrazione wordpress next.js", "da wordpress a next.js", "restyling sito wordpress", "wordpress headless"]
+coverAlt: "Edificio moderno visto dal basso in bianco e nero, immagine della trasformazione di un sito"
+faq:
+  - question: "Quanto dura una migrazione?"
+    answer: "Da 4 a 8 settimane per un sito di 10-30 pagine, 3 settimane per 5 pagine ben organizzate, fino a 6 mesi per un sito editoriale con migliaia di articoli."
+  - question: "Perderò il posizionamento?"
+    answer: "Il rischio si riduce molto se la migrazione è preparata: stessi indirizzi o reindirizzamenti 301, contenuti intatti, stessa struttura dei titoli. Un calo temporaneo resta possibile."
+  - question: "I contenuti si trasferiscono da soli?"
+    answer: "Si esportano con l’API REST o con un file XML. Oltre 100 articoli serve uno script che trasformi l’HTML in MDX o dati strutturati."
+  - question: "Posso tenere WordPress per scrivere?"
+    answer: "Sì, è il WordPress headless: resta l’editor che conosce e Next.js legge i dati via API. Si rinuncia a una parte della velocità di un sito tutto statico."
+  - question: "Quanto costa?"
+    answer: "Per un sito vetrina da 4.000 a 12.000 €, di solito tra 6.000 e 9.000 €. Siti editoriali e negozi costano di più. Costa più di un sito nuovo equivalente per l’analisi e la tutela della SEO."
+  - question: "Che fine fanno i plugin?"
+    answer: "Ognuno è sostituito da una funzione di Next.js o da un servizio esterno. La SEO è gestita dal framework, il modulo di contatto diventa un componente React con un servizio email, WooCommerce diventa Stripe o Shopify."
+  - question: "Il sito sarà davvero più veloce?"
+    answer: "Quasi sempre. Lo stesso contenuto, servito come pagine statiche in Next.js, si carica in genere molto più in fretta."
+  - question: "Posso farlo da solo?"
+    answer: "Se è uno sviluppatore, sì. La parte SEO richiede però competenza: un errore può costare molto traffico per mesi."
+  - question: "Quando è meglio non migrare?"
+    answer: "Con una redazione di 5 o più persone non tecniche, con plugin senza equivalenti, con un budget sotto i 5.000 € o se il sito funziona bene."
+---
+
+Migrare da WordPress a Next.js conviene se il sito è lento nonostante le regolazioni, se i plugin si contraddicono o se la manutenzione costa troppo. Se è veloce e pubblica spesso da solo, tenga WordPress.
+
+Il passaggio va male quando si dimenticano i reindirizzamenti: è lì che si perdono le posizioni su Google.
+
+## Perché migrare, e perché no
+
+### Quattro buone ragioni
+
+**Velocità.** Con molti plugin WordPress si appesantisce, Next.js serve pagine già pronte. Sul telefono ogni attesa in più fa perdere richieste e vendite.
+
+**Sicurezza.** WordPress è un bersaglio molto frequente: plugin vecchi, database esposto, pagina di amministrazione pubblica, PHP non aggiornato. Un sito statico su Vercel non ha questi punti deboli.
+
+**Spese ricorrenti.** Da 500 a 2.500 € l’anno per WordPress, circa 240 dollari l’anno per Next.js su Vercel Pro, compreso l’[hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh). Le tariffe degli hosting cambiano: verifichi quella del momento presso il fornitore.
+
+**SEO tecnica.** Sitemap, metadati, dati strutturati, indirizzi puliti, hreflang e canonical sono integrati, e aiutano anche i [Core Web Vitals](/blog/core-web-vitals-2026).
+
+### Tre casi in cui restare
+
+- **Una redazione numerosa e non tecnica:** WordPress è un ottimo strumento di lavoro comune.
+- **Plugin molto specifici senza equivalenti:** ricrearli può costare più dell’intera migrazione.
+- **Sito che funziona e budget limitato:** meglio investire in contenuti o promozione.
+
+Ha dubbi? [Parliamone gratuitamente](/contact): in 30 minuti si capisce se conviene.
+
+## Il metodo in sei fasi
+
+### 1. Analisi del sito (2-4 giorni)
+
+Esporto tutti gli indirizzi indicizzati, elenco le pagine con più traffico, le parole chiave posizionate, i plugin attivi e i collegamenti esterni. Un indirizzo dimenticato qui diventa un errore 404 il giorno della pubblicazione.
+
+### 2. Struttura e bozze Figma (1-3 settimane)
+
+Conservare gli indirizzi quando possibile, reindirizzare solo ciò che cambia, progettare prima per il telefono. Il design si approva prima di scrivere codice.
+
+### 3. Migrazione dei contenuti (da 3 giorni a 2 settimane)
+
+Sotto le 50 pagine bastano l’esportazione XML e uno script di conversione. Oltre, uso l’API REST (`/wp-json/wp/v2/posts`) con uno script Node.js che estrae gli articoli, converte l’HTML in MDX, ottimizza le immagini e conserva autore, data e categorie. Il testo resta identico.
+
+### 4. Sviluppo (2-6 settimane)
+
+Next.js 16 o successivo, TypeScript, Tailwind CSS, MDX e generazione statica. Ogni pagina si prova su un’anteprima Vercel condivisa.
+
+### 5. Reindirizzamenti 301 (1-2 giorni)
+
+È la fase critica. Ogni indirizzo che cambia riceve un reindirizzamento permanente in `next.config.ts` o in Vercel Edge Middleware, controllato da uno script. Per 200 indirizzi servono da 3 a 5 ore.
+
+### 6. Pubblicazione e controllo (1 giorno più 4 settimane)
+
+Prima un sottodominio di prova, poi il test di ogni percorso e modulo, infine il cambio DNS. Nelle settimane seguenti controllo in Search Console indicizzazione, posizioni e Core Web Vitals.
+
+## Tre errori SEO
+
+1. **Cambiare indirizzi senza reindirizzare.** È la causa principale dei crolli di traffico.
+2. **Dimenticare le immagini.** WordPress le serve da `/wp-content/uploads/`. Senza reindirizzamento spariscono da Google Immagini.
+3. **Cambiare la gerarchia dei titoli.** Se ogni articolo aveva un `<h1>` con il titolo, deve restare così.
+
+Il confronto tecnico completo è in [Next.js o WordPress](/blog/next-js-vs-wordpress).
+
+## Costi e tempi
+
+| Tipo di migrazione | Durata | Budget |
+|---|---|---|
+| Vetrina semplice (5-10 pagine) | 3-5 settimane | 4.000-7.000 € |
+| Vetrina avanzata con blog | 5-8 settimane | 7.000-12.000 € |
+| Sito editoriale (oltre 100 articoli) | 8-16 settimane | 12.000-25.000 € |
+| WooCommerce verso Next.js e Stripe | 8-12 settimane | 15.000-30.000 € |
+
+Per un sito vetrina le mie fasce vanno da 4.000 a 12.000 €. Per siti editoriali e negozi sono ordini di grandezza. Il preventivo fissa l’importo. Si risparmia sulla manutenzione (500-2.500 € l’anno) e un sito più veloce può aiutare le vendite.
+
+## La mia offerta
+
+Lavoro con un obiettivo chiaro: limitare il rischio di perdere posizionamento organico. Ogni progetto comprende analisi completa, design Figma di ogni schermata, migrazione dei contenuti senza riscriverli, reindirizzamenti provati uno per uno, pubblicazione e quattro settimane di controllo SEO.
+
+Sta pensando di migrare? [Mi scriva per 30 minuti gratuiti](/contact) su fattibilità, budget e rischi.

@@ -1,0 +1,58 @@
+---
+slug: "flutter-vs-native"
+title: "Flutter or native: which should you pick for a first app?"
+seoTitle: "Flutter or native: which for your first app?"
+description: "Flutter or native development in Swift and Kotlin? Cost, time and limits, explained by a developer who has released apps built with both of them."
+keywords: ["flutter vs native", "flutter developer", "flutter or swift and kotlin", "native vs cross platform", "freelance flutter developer"]
+coverAlt: "Three screens from Recettes de Maman, a recipe app built with Flutter"
+faq:
+  - question: "Flutter or native for a first app?"
+    answer: "Flutter in most cases: one app to write for both iPhone and Android, so a smaller budget and a shorter timescale. Native is justified if the app depends heavily on the hardware or targets only one system."
+  - question: "Is a Flutter app slower?"
+    answer: "For lists, forms, photos or messages, you will not see a difference. You may notice it with heavy 3D, video processing or intensive Bluetooth use."
+  - question: "Can I move from Flutter to native later?"
+    answer: "Yes, but the screens have to be rewritten. The server, data, design and user accounts are kept."
+  - question: "Are Flutter apps accepted on the App Store?"
+    answer: "Yes. Apple and Google accept them like any other. Recettes de Maman, which I wrote in Flutter, is on the App Store."
+  - question: "What about React Native?"
+    answer: "It meets the same need as Flutter: one app for both systems. It is a good choice if your team already works with React."
+---
+
+Flutter or native? For a first app, choose Flutter if you want both iPhone and Android on one budget. Choose native if you target only one system, or if the app relies heavily on the phone's hardware.
+
+I have released apps with both, and I have rewritten a Flutter app as native. This is what matters when deciding.
+
+| | Flutter | Native (Swift and Kotlin) |
+|---|---|---|
+| Apps to write | One | Two |
+| Budget for both systems | Lowest | Higher |
+| Look | The same everywhere | That of each system |
+| New iOS and Android features | Sometimes late | As soon as released |
+| Bluetooth, payment terminal, widgets | Possible, with extra native code | Direct |
+
+## When Flutter is more than enough
+
+[Recettes de Maman](/projets/recettes-de-maman), my family recipe app, is written in Flutter: recipes, photos, a cooking mode, and it all works offline. Nothing in it called for two separate apps.
+
+The same goes for most first versions: booking, directories, catalogues, tracking, content to read.
+
+## When native is worth the price
+
+[Stips](/projets/stips) takes card donations on Android. The app talks to a payment terminal over Bluetooth. It only exists on Android, so Flutter would have gained nothing: I wrote it in Kotlin.
+
+[Vide-Grenier](/projets/vide-grenier), a map of flea markets, targets the iPhone only and relies on Apple's map. Swift was the simple choice.
+
+## Why I rewrote a Flutter app
+
+[Le Carnet en Ligne](/projets/carnet-application-flutter) started in Flutter in 2024. By 2026 the service had changed and the app had to follow. I adapted the Flutter version, then preferred to start again with two native apps, to match the habits of each system.
+
+Flutter was not a mistake at the start: it covered iPhone and Android with a single app.
+
+## Four questions to decide
+
+1. Are your users on both iPhone and Android? If so, Flutter.
+2. Does the app talk to an external device? If so, lean towards native.
+3. Is the budget tight? Flutter avoids writing the same screens twice.
+4. Who will take over the code? Choose a tool that person knows.
+
+Budget ranges are in [how much a mobile app costs](/blog/prix-application-mobile). For a view on your own case, [write to me](/contact): I will tell you what I would choose and why.

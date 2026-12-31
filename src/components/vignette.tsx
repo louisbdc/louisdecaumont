@@ -19,7 +19,10 @@ function useVignette(name: VignetteName): { readonly ref: RefObject<HTMLCanvasEl
       if (!entry.isIntersecting) return
       approach.disconnect()
       import("@/lib/vignette-stage")
-        .then(({ getStage }) => {
+        .then(async ({ getStage, pause }) => {
+          if (cancelled) return
+          getStage()
+          await pause()
           if (cancelled) return
           const stage = getStage()
           stage.add(canvas, name)
@@ -52,13 +55,19 @@ const actionClass =
   "min-h-12 rounded-lg px-6 text-lg font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
 
 /** Rien n'annonce que le bouton répond : c'est une surprise pour qui appuie. */
-export function ReleaseVignette({ className = "" }: { readonly className?: string }) {
+export function ReleaseVignette({
+  label = "Appuyer sur le bouton de mise en ligne",
+  className = "",
+}: {
+  readonly label?: string
+  readonly className?: string
+}) {
   const { ref, act } = useVignette("release")
   return (
     <button
       type="button"
       onClick={act}
-      aria-label="Appuyer sur le bouton de mise en ligne"
+      aria-label={label}
       className="block w-full rounded-lg focus-visible:outline-2 focus-visible:outline-ring"
     >
       <canvas ref={ref} aria-hidden="true" className={`block w-full ${className}`} />

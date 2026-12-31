@@ -1,9 +1,12 @@
 import Link from "next/link"
 import { ArrowLeft, Calendar, Clock } from "lucide-react"
+import type { Locale } from "@/i18n/config"
+import { requirePath } from "@/i18n/paths"
+import { getUi } from "@/i18n/ui"
 import type { BlogPostMeta } from "@/lib/blog"
 
-function formatDate(dateString: string): string {
-  return new Date(dateString).toLocaleDateString("fr-FR", {
+function formatDate(dateString: string, locale: Locale): string {
+  return new Date(dateString).toLocaleDateString(locale, {
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -12,17 +15,19 @@ function formatDate(dateString: string): string {
 
 export function BlogArticleHeader({
   post,
-}: Readonly<{ post: BlogPostMeta }>) {
+  locale,
+}: Readonly<{ post: BlogPostMeta; locale: Locale }>) {
+  const { post: text } = getUi(locale)
   return (
     <>
       <div
       >
         <Link
-          href="/blog"
+          href={requirePath(locale, "blog")}
           className="mb-8 inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground transition-colors duration-200 hover:text-foreground"
         >
           <ArrowLeft size={14} />
-          Retour au blog
+          {text.back}
         </Link>
       </div>
 
@@ -31,15 +36,15 @@ export function BlogArticleHeader({
       >
         <div className="mb-4 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
           <address className="not-italic">
-            Par{" "}
-            <a rel="author" href="/a-propos" className="font-medium text-foreground hover:underline">
+            {text.by}{" "}
+            <a rel="author" href={requirePath(locale, "a-propos")} className="font-medium text-foreground hover:underline">
               Louis de Caumont
             </a>
           </address>
           <span className="text-muted-foreground/30">|</span>
           <time dateTime={post.date} className="flex items-center gap-1.5">
             <Calendar size={14} />
-            {formatDate(post.date)}
+            {formatDate(post.date, locale)}
           </time>
           <span className="flex items-center gap-1.5">
             <Clock size={14} />

@@ -31,25 +31,25 @@ export function NodeModulesMockup() {
           </span>
           <span className="flex items-center gap-1 rounded-md border border-black/10 bg-white px-2.5 py-1 text-[12px] text-zinc-700 shadow-sm">
             Ancien après : <span className="font-medium">3 mois</span>
-            <ChevronDown size={12} className="text-zinc-400" />
+            <ChevronDown size={12} className="text-zinc-600" />
           </span>
           <span className="flex items-center gap-1.5 rounded-md border border-red-500/30 bg-red-500/5 px-2.5 py-1 text-[12px] font-medium text-red-600 shadow-sm">
             <Trash2 size={13} />
             Supprimer anciens (4 · 3,6 Go)
           </span>
-          <span className="ml-auto font-mono text-[12px] text-zinc-400">
+          <span className="ml-auto font-mono text-[12px] text-zinc-600">
             6 trouvés · 4,1 Go
           </span>
         </div>
 
         {/* Search */}
         <div className="flex items-center gap-2 border-b border-black/5 px-4 py-1.5">
-          <Search size={13} className="text-zinc-400" />
-          <span className="text-[12px] text-zinc-400">Filtrer par chemin</span>
+          <Search size={13} className="text-zinc-600" />
+          <span className="text-[12px] text-zinc-600">Filtrer par chemin</span>
         </div>
 
         {/* Table header */}
-        <div className="flex items-center border-b border-black/5 bg-[#fafafa] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-zinc-400">
+        <div className="flex items-center border-b border-black/5 bg-[#fafafa] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-zinc-600">
           <span className="flex-1">Chemin</span>
           <span className="w-28">Modifié</span>
           <span className="w-20 text-right">Taille</span>
@@ -67,7 +67,7 @@ export function NodeModulesMockup() {
               <span className="flex min-w-0 flex-1 items-center gap-2">
                 <Package
                   size={14}
-                  className={row.old ? "fill-orange-400/20 text-orange-500" : "fill-[#0a84ff]/20 text-[#0a84ff]"}
+                  className={row.old ? "fill-orange-400/20 text-orange-700" : "fill-[#0a84ff]/20 text-[#0a84ff]"}
                 />
                 <span className="truncate text-zinc-700">{row.path}</span>
                 {row.old && (
@@ -77,7 +77,7 @@ export function NodeModulesMockup() {
                 )}
               </span>
               <span
-                className={`w-28 text-[12px] ${row.old ? "text-orange-500" : "text-zinc-400"}`}
+                className={`w-28 text-[12px] ${row.old ? "text-orange-700" : "text-zinc-600"}`}
               >
                 {row.modified}
               </span>

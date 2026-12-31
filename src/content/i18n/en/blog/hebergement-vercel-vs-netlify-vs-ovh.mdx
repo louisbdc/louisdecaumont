@@ -1,0 +1,200 @@
+---
+slug: "vercel-vs-netlify-vs-ovhcloud"
+title: "Web hosting in 2026: Vercel vs Netlify vs OVHcloud"
+seoTitle: "Vercel vs Netlify vs OVHcloud: 2026 comparison"
+description: "Vercel vs Netlify vs OVHcloud for hosting a website in 2026: speed, price, ease of use and SEO. A practical guide to choosing the right host."
+keywords: ["vercel vs netlify", "website hosting", "vercel vs ovh", "best next.js hosting", "web hosting comparison"]
+coverAlt: "Two modern glass buildings facing each other in black and white, for the choice between web hosts"
+faq:
+  - question: "What is the best host for a Next.js site?"
+    answer: "Vercel, for its simplicity and built-in optimisation (Vercel is the company behind Next.js). Netlify is an excellent alternative with a similar approach. OVHcloud can suit projects with strict data requirements or a need for full server control, but it needs manual set-up."
+  - question: "Is Vercel free?"
+    answer: "Yes, for personal or non-commercial use: that is the condition of the Hobby plan, which is free with 100GB of bandwidth a month and 100 GB-hours of serverless compute. A business site needs the Pro plan at $20 a month, which covers most professional sites."
+  - question: "Does GDPR require a host in my own country?"
+    answer: "Not necessarily. GDPR requires personal data to be protected, not to be stored in one particular country. Vercel and Netlify can use European regions, which is enough in most cases. Highly regulated sectors such as health or finance may require a certified host, so check with a specialist."
+  - question: "What is the difference between Vercel and Netlify?"
+    answer: "Vercel is optimised for Next.js and React (same team), while Netlify is more general and works well with any framework. Vercel is faster overall thanks to its edge network, Netlify is friendlier for beginners."
+  - question: "Can OVHcloud host a Next.js site?"
+    answer: "Yes, with manual set-up. On a VPS or dedicated server you install Node.js, PM2 and Nginx and deploy yourself. It is more complex than Vercel but gives full control. Do not try it without server experience."
+  - question: "Which host for a WordPress blog?"
+    answer: "OVHcloud or Cloudways for tuned WordPress hosting. Vercel and Netlify are unsuitable as they do not support PHP. WP Engine and Kinsta are the premium references, at €30 to €200 a month depending on traffic."
+  - question: "How much does hosting a business website cost?"
+    answer: "About US$240 a year for a Next.js site on Vercel Pro. €50 to €500 a year for WordPress on tuned hosting. €600 to €3,000 a year for a busy shop or SaaS product. It depends on traffic, storage, database and extras (CDN, backups, monitoring)."
+  - question: "Do I need to pay for a CDN separately?"
+    answer: "Usually not. Vercel and Netlify include a global CDN. With traditional hosting, add Cloudflare (free for most sites) or Bunny CDN (€1 to €10 a month). In 2026 a CDN is a necessity."
+---
+
+Vercel vs Netlify vs OVHcloud: for a Next.js site, Vercel is the simplest choice. Netlify suits static sites well. OVHcloud is preferable if you want your data with a European provider or if you use WordPress.
+
+The choice affects speed, security and the time spent on maintenance.
+
+The three hosts compared:
+
+- **Vercel:** the reference for Next.js and React
+- **Netlify:** the modern full-stack alternative
+- **OVHcloud:** a long-established French provider
+
+## Quick comparison
+
+Prices change, so check the current rate with each host.
+
+| | Vercel | Netlify | OVHcloud |
+|---|---|---|---|
+| Type | Platform for Next.js | Multi-framework platform | Shared, VPS or dedicated |
+| Entry price | Free (non-commercial) | Free | From €4 a month |
+| Pro price | $20 a month | $19 a month | €30 to €200 a month |
+| Best for | Next.js, React | Various frameworks | WordPress, custom projects |
+| Speed | ★★★★★ | ★★★★★ | ★★★ (shared) to ★★★★★ (dedicated) |
+| Ease of use | ★★★★★ | ★★★★★ | ★★ (manual set-up) |
+| CDN included | Yes (global edge) | Yes (global edge) | Add Cloudflare |
+| European hosting | Yes (Frankfurt) | Yes (Frankfurt) | Yes (Roubaix, Strasbourg) |
+| Automatic builds from Git | Yes | Yes | To set up |
+
+## Vercel: the Next.js reference
+
+### Strengths
+
+**Built for Next.js.** Vercel created and maintains Next.js. Image optimisation, incremental static regeneration, edge functions and middleware work with no set-up.
+
+**Fast everywhere.** A global edge network (over 40 regions), CDN included and automatic SSL certificates. A Lighthouse score above 90 is easy on a well-written Next.js site.
+
+**Simple deployment.** Connect your GitHub repository and each commit is built and deployed. A preview address for every pull request and one-click rollback.
+
+**Generous free plan.** Hobby covers most personal projects. It is [restricted to non-commercial use](https://vercel.com/legal/terms). 100GB a month is enough for tens of thousands of visitors.
+
+### Weaknesses
+
+- **Less suited to other frameworks.** Vue, Svelte and Astro work, with fewer optimisations.
+- **No PHP**, so no WordPress.
+- **Usage pricing can surprise you.** A busy, poorly optimised project can see its bill climb quickly. Rare but possible.
+- **English-only support.**
+
+### Who it suits
+
+- Next.js and React sites, from landing pages to SaaS
+- Start-ups and freelancers who want no server work
+- Projects needing automatic scaling
+- Modern headless shops (Next.js and the Shopify Storefront API)
+
+### Plans
+
+- **Hobby (free, non-commercial use):** 100GB bandwidth, 100 GB-hours of functions, one build at a time, no support
+- **Pro ($20 a month):** 1TB bandwidth, 1,000 GB-hours, 12 concurrent builds, email support
+- **Enterprise (quoted):** 99.99% service level, dedicated support, security audits, from $1,200 a month
+
+## Netlify: the full-stack alternative
+
+### Strengths
+
+- **Versatile.** Works with Next.js, Vue, Svelte, Astro, Hugo, Jekyll and Gatsby.
+- **Identity and Functions.** Built-in sign-in and serverless functions on a standard Node.js runtime.
+- **Easy to use.** A very clear interface, friendly to non-technical teams, with drag and drop or Git.
+- **Built-in forms.** Plain HTML forms are collected and emailed with no back end to write.
+
+### Weaknesses
+
+- **Slower than Vercel for Next.js**, in many cases.
+- **Similar Pro price** with fewer Next.js optimisations.
+- **Smaller community**, with fewer integrations and templates.
+
+### Who it suits
+
+- Sites in Vue, Svelte, Astro and others
+- Form-heavy projects
+- Teams that value a clear interface
+- Pure Jamstack sites (static plus APIs)
+
+### Plans
+
+- **Starter (free):** 100GB bandwidth, 300 build minutes, one concurrent function
+- **Pro ($19 a month):** 400GB bandwidth, 1,000 build minutes, 10 concurrent functions, email support
+- **Enterprise (quoted):** from $1,500 a month, service level, isolation, audits
+
+## OVHcloud: the European heavyweight
+
+### Strengths
+
+- **Data in France.** Data centres in Roubaix, Strasbourg and Gravelines, which can make GDPR compliance easier.
+- **Wide range.** From shared hosting at €4 a month to dedicated servers at €200, plus VPS, public cloud and bare metal.
+- **Phone, email and chat support**, of varying quality depending on the plan.
+- **Dedicated servers** for full control or demanding performance.
+
+### Weaknesses
+
+- **Slow shared hosting.** Entry plans (€4 to €8 a month) have a server response of 600 to 1,500ms and struggle at peak times. Fine for a personal blog, not for a business.
+- **Manual Next.js set-up.** No automatic deployment without configuring a VPS with Node.js, PM2 and Nginx.
+- **No CDN included.** Add Cloudflare or similar.
+- **Dated control panel**, less intuitive for beginners.
+
+### Who it suits
+
+- WordPress (dedicated performance plans)
+- Shops needing a lot of storage
+- Companies that want a European provider
+- Projects with specific needs (firewall, fixed IP address)
+
+### Plans
+
+- **Starter web hosting (€4 a month):** 250GB storage, unlimited sites, shared
+- **Performance (€12 a month):** partly dedicated resources, faster
+- **VPS (€10 to €100 a month):** virtual server, full control
+- **Bare metal (€100 to over €500 a month):** physical dedicated server
+
+## How to choose
+
+### Next.js or React: Vercel
+
+Five minutes to set up through GitHub, automatic deployment, fast by default. The free plan is enough for a test or a personal site. For a business, Pro at $20 a month covers most projects.
+
+### Vue, Svelte or Astro: Netlify
+
+Very good multi-framework support. For Next.js, prefer Vercel.
+
+### WordPress: OVHcloud, Cloudways or WP Engine
+
+OVHcloud Performance for a small business. Cloudways for managed cloud hosting (AWS, GCP, DigitalOcean). WP Engine or Kinsta for busy WordPress sites.
+
+### A large custom project: dedicated or cloud
+
+For very specific needs (several regions, full isolation, industry compliance), look at OVHcloud bare metal or AWS, GCP and Azure.
+
+**Not sure which host suits your project?** [A free 30-minute call](/contact) to find the best choice for your technology and constraints.
+
+## Worked examples
+
+| Case | Recommendation | Total yearly cost |
+|---|---|---|
+| A freelancer's Next.js portfolio | Vercel Pro (a portfolio looking for clients is commercial use), with a domain from Cloudflare or OVHcloud | About US$240 a year, plus the domain |
+| A small firm moving its WordPress site | OVHcloud Performance or Cloudways, with SSL and monitoring | €100 to €300 |
+| A SaaS start-up (Next.js, PostgreSQL, Stripe) | Vercel Pro, Supabase or Railway for the database, Stripe for payments | €600 to €1,500 in year one |
+| A headless online shop | Vercel Pro for the front end, Shopify for products and orders, Stripe or Mollie for payments | €600 to €6,000 |
+| A project with strict data rules | OVHcloud dedicated offer, set up by hand, after checking the certifications you need | At least €800 to €3,000 |
+
+## After the choice: maintenance
+
+A well-chosen host cuts maintenance sharply. Over three years, for a standard site:
+
+| Set-up | Starting cost | Recurring cost | Yearly maintenance |
+|---|---|---|---|
+| Vercel Pro and Next.js | €0 | About US$240 | €0 |
+| Netlify and Astro | €0 | €0 to €228 | €0 |
+| OVHcloud and WordPress | €4 a month | €50 to €150 | €500 to €2,000 |
+| OVHcloud dedicated and custom code | €100 a month | €1,200 | €1,000 to €5,000 |
+
+For these costs in the context of a whole project, read [how much a website costs](/blog/combien-coute-un-site-internet). For the effect on speed, see [why your website is slow](/blog/pourquoi-mon-site-est-lent).
+
+## My default choice
+
+This site is hosted on Vercel. By default I choose:
+
+- **Vercel** for Next.js sites
+- **A dedicated OVHcloud server** for the rare projects with strict requirements
+- **Cloudways** for the rare WordPress sites I take on and cannot migrate
+
+Hosting is part of my quote and included in delivery. I handle deployment, DNS, SSL certificates and the connection to Google Analytics and Search Console.
+
+For how I work, see [website design and development in Lyon](/creation-site-internet-lyon).
+
+---
+
+**Starting a web project?** A free 30-minute call to find the right technology and hosting. [Get in touch](/contact).

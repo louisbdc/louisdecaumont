@@ -1,0 +1,15 @@
+---
+period: "Noviembre de 2026"
+kind: "Herramienta"
+reason: "Dar a Claude acceso a varios buzones de Gmail en lugar de uno solo."
+description: "Multi-Gmail, un servidor MCP que conecta varios buzones de Gmail a Claude mediante un único conector, en lugar de usar un solo buzón cada vez."
+imageNote: "La página de administración, con direcciones de ejemplo."
+---
+
+Entre mis proyectos tengo varias direcciones. El conector de Gmail que usaba solo gestionaba una. Escribí un pequeño servidor que las reúne: cada petición indica simplemente el buzón.
+
+## Qué hice
+
+- La conexión con Google para cada cuenta.
+- El acceso protegido con OAuth e invitaciones de un solo uso.
+- Una página de administración y la instalación en mi servidor.

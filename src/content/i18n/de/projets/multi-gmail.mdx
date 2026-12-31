@@ -1,0 +1,15 @@
+---
+period: "November 2026"
+kind: "Werkzeug"
+reason: "Claude Zugriff auf mehrere Gmail-Postfächer geben statt nur auf eines."
+description: "Multi-Gmail ist ein MCP-Server, der mehrere Gmail-Postfächer über einen einzigen Konnektor mit Claude verbindet, statt eines nach dem anderen."
+imageNote: "Die Verwaltungsseite mit Beispieladressen."
+---
+
+Für meine Projekte habe ich mehrere Adressen. Der Gmail-Konnektor, den ich nutzte, verwaltete nur eine. Also habe ich einen kleinen Server geschrieben, der sie zusammenführt: Jede Anfrage nennt einfach das gewünschte Postfach.
+
+## Was ich gemacht habe
+
+- Die Anmeldung bei Google für jedes Konto.
+- Den per OAuth geschützten Zugang mit Einmal-Einladungen.
+- Eine Verwaltungsseite und die Installation auf meinem Server.

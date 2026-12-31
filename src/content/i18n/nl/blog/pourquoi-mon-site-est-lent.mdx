@@ -1,0 +1,162 @@
+---
+slug: "website-traag-oorzaken"
+title: "Website traag? Oorzaken en oplossingen in 2026"
+seoTitle: "Website traag: 7 oorzaken en oplossingen"
+description: "De 7 meest voorkomende oorzaken van een trage website, hoe je ze vindt met PageSpeed en Lighthouse, en wat je doet om onder 2 seconden te komen."
+keywords: ["website traag", "website sneller maken", "laadtijd website verbeteren", "trage wordpress site"]
+coverAlt: "Lichte witte muur met een donkere open deur, als beeld van de weg naar een snellere website"
+faq:
+  - question: "Welke laadtijd is in 2026 acceptabel?"
+    answer: "Een LCP onder 2,5 seconden op mobiel, de grens van Google. Onder 1,5 seconde is uitstekend. Boven 4 seconden haken veel bezoekers af voor ze iets zien."
+  - question: "Hoe weet ik of mijn website traag is?"
+    answer: "Met drie gratis hulpmiddelen: PageSpeed Insights, Lighthouse in Chrome DevTools en het rapport Core Web Vitals in Search Console. Dat laatste geeft het beste beeld, want het meet echte bezoekers over 28 dagen."
+  - question: "Waarom blijft mijn WordPress-site traag ondanks cacheplug-ins?"
+    answer: "Cache helpt, maar neemt de oorzaak niet weg. Met 25 plug-ins, een volle database, trage query’s en een zwak thema blijft de site trager dan een statische site."
+  - question: "Optimaliseren of opnieuw bouwen?"
+    answer: "Bij een LCP van 2,5 tot 4 seconden en een site jonger dan vijf jaar loont optimaliseren (€ 1.000 tot € 3.000). Boven 5 seconden of met verouderde techniek is vernieuwen sneller en duurzamer."
+  - question: "Wat doet snelheid met mijn verkoop?"
+    answer: "Een trage webshop verkoopt meestal minder. Hoeveel, hangt van je site af: vergelijk de verkoop voor en na."
+  - question: "Hoe meet Google de snelheid?"
+    answer: "Met de Core Web Vitals: LCP (zichtbare snelheid), INP (reactie, de opvolger van FID) en CLS (stabiliteit). Sinds 2021 tellen ze officieel mee in de ranking."
+  - question: "Ligt het aan mijn hostingbedrijf?"
+    answer: "Deels. Goedkope gedeelde hosting voegt makkelijk veel servertijd toe. Overstappen naar Vercel, Netlify of een VPS kan die flink verkorten. Slechte code los je er niet mee op."
+  - question: "Wat kost een snelheidsoptimalisatie?"
+    answer: "€ 1.000 tot € 5.000 voor gericht werk (afbeeldingen, CSS en JS, cache, hosting). Daarboven is vernieuwen (€ 4.000 tot € 12.000) logischer."
+  - question: "Welke hulpmiddelen gebruik je?"
+    answer: "PageSpeed Insights en Lighthouse voor de diagnose en WebPageTest voor diepere analyse. In Next.js gebruik ik de ingebouwde optimalisatie van afbeeldingen, code splitting, prefetching en Vercel Edge."
+---
+
+Is je website traag, dan zijn er bijna altijd drie oorzaken: te zware afbeeldingen, te veel scripts of plug-ins en te zwakke hosting. Meet gratis met PageSpeed Insights: duurt de hoofdinhoud op mobiel langer dan 2,5 seconden, dan valt er iets te herstellen.
+
+Traagheid sluipt erin. Een plug-in erbij, een meettool, een grote foto, en twee jaar later vertrekken bezoekers voor ze de pagina zien.
+
+## Zo meet je de snelheid
+
+### PageSpeed Insights
+
+Ga naar `https://pagespeed.web.dev/`, vul je adres in en wacht 30 seconden. Je krijgt een score tot 100 voor mobiel en computer.
+
+- 90 of hoger: uitstekend
+- 50 tot 89: er is winst te halen
+- Onder 50: ernstig, [vernieuwen](/blog/refonte-site-web) of flink optimaliseren
+
+### Lighthouse
+
+Zit in Chrome. Klik rechts op de pagina, kies Inspecteren, open het tabblad Lighthouse en maak een rapport. Je ziet welke bestanden vertragen en hoeveel milliseconden elk kost.
+
+### Google Search Console
+
+Het betrouwbaarst. Het rapport Core Web Vitals toont hoeveel pagina’s goed, matig of slecht scoren bij echte Chrome-gebruikers over 28 dagen. Google gebruikt die gegevens voor de ranking. Is meer dan een kwart van je mobiele pagina’s slecht, dan heb je een SEO-probleem.
+
+## De 7 oorzaken
+
+Dit zijn de oorzaken die je het vaakst ziet.
+
+### 1. Niet geoptimaliseerde afbeeldingen
+
+**Symptoom:** LCP boven 4 seconden, beelden die zichtbaar in stappen laden.
+
+**Oorzaak:** een JPEG van 4.000 bij 3.000 pixels weegt al snel enkele MB, en dat duurt op 4G seconden.
+
+**Oplossing:** comprimeren (TinyPNG, Squoosh), omzetten naar WebP of AVIF (veel lichter), passende formaten met srcset en later laden wat buiten beeld staat.
+
+**Kosten:** € 200 tot € 800 voor 50 tot 200 beelden.
+
+### 2. Te veel WordPress-plug-ins
+
+**Symptoom:** de site wordt langzaam trager, ondanks cache.
+
+**Oorzaak:** elke plug-in laadt eigen CSS en JavaScript. Met veel plug-ins zijn dat soms tientallen bestanden per bezoek.
+
+**Oplossing:** nagaan wat echt wordt gebruikt, de rest verwijderen, zware plug-ins vervangen door lichte eigen code en bestanden per pagina uitschakelen (Asset CleanUp).
+
+**Kosten:** € 800 tot € 2.000.
+
+### 3. Zwakke hosting
+
+**Symptoom:** de server antwoordt pas na meer dan 1 seconde (TTFB).
+
+**Oorzaak:** goedkope gedeelde [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh) verdeelt de capaciteit over honderden sites.
+
+**Oplossing:** verhuizen naar Vercel (Pro-pakket van 20 dollar per maand voor een bedrijfssite), OVH Performance of Cloudways (€ 50 tot € 200 per maand), of bij grote sites een eigen VPS of Kubernetes (€ 200 tot € 1.000 per maand).
+
+De meerprijs wordt vaak deels goedgemaakt doordat cacheplug-ins vervallen. Controleer het actuele tarief bij de hostingpartij.
+
+### 4. Niet geoptimaliseerde JavaScript
+
+**Symptoom:** INP boven 200 ms, de pagina hapert bij de eerste klik of scroll.
+
+**Oorzaak:** de browser moet alle code verwerken voor hij reageert. Met 500 KB JavaScript hapert een goedkope telefoon.
+
+**Oplossing:** code opsplitsen, ongebruikte code schrappen, onderdelen later laden en oude bibliotheken (jQuery, Underscore, Moment.js) verwijderen.
+
+**Kosten:** € 1.500 tot € 4.000. In Next.js zit veel hiervan ingebouwd.
+
+### 5. Blokkerende CSS
+
+**Symptoom:** 1 tot 2 seconden een wit scherm.
+
+**Oorzaak:** de browser toont niets voor alle stijlen geladen zijn.
+
+**Oplossing:** kritieke CSS in de HTML, de rest uitstellen, ongebruikte plug-instijlen weg, verkleinen en Brotli-compressie.
+
+**Kosten:** € 500 tot € 1.500.
+
+### 6. Slecht geladen lettertypen
+
+**Symptoom:** tekst verschijnt eerst in een standaardletter en verspringt dan.
+
+**Oorzaak:** lettertypen van Google of Adobe komen van een externe server.
+
+**Oplossing:** zelf hosten (in Next.js met next/font), het hoofdlettertype vooraf laden, font-display: swap gebruiken en minder lettertypen.
+
+**Kosten:** € 200 tot € 500.
+
+### 7. Te veel externe scripts
+
+**Symptoom:** elke nieuwe marketingtool maakt de site trager.
+
+**Oorzaak:** chat, statistieken, advertenties en A/B-tests voegen elk verzoeken en code toe. Vijf tools samen merk je goed.
+
+**Oplossing:** schrappen wat niets oplevert, de rest uitgesteld laden, meten via Google Tag Manager Server-Side en zware chats (Intercom, Zendesk) vervangen door lichte (Crisp, Tawk).
+
+**Kosten:** € 500 tot € 1.500.
+
+Herken je meerdere symptomen? Een gerichte audit zet de taken op volgorde. [Laten we er gratis over praten](/contact) voor je geld uitgeeft aan de verkeerde verbetering.
+
+## WordPress tegenover Next.js
+
+| Meting | Gemiddeld WordPress | Statisch Next.js |
+|---|---|---|
+| Servertijd (TTFB) | Vaak lang | Meestal kort |
+| LCP mobiel | Vaak traag | Meestal snel |
+| INP | Vaak matig | Meestal goed |
+| PageSpeed mobiel | Vaak matig | Vaak hoog |
+| Technisch onderhoud | € 500 tot € 2.000 per jaar | € 0 tot € 240 per jaar |
+
+WordPress stelt elke pagina samen uit een database, Next.js levert kant-en-klare HTML. Meer in [Next.js of WordPress](/blog/next-js-vs-wordpress).
+
+## Optimaliseren of vernieuwen
+
+**Optimaliseren** bij een LCP van 2,5 tot 4 seconden, een PageSpeed-score van 50 tot 80, redelijk moderne techniek (PHP 8, weinig jQuery), een krap budget en geen nieuw ontwerp. Investering: **€ 1.000 tot € 3.000**. Vaak worden de [Core Web Vitals](/blog/core-web-vitals-2026) dan groen.
+
+**Vernieuwen** bij een LCP boven 4 seconden, een score onder 50, verouderde techniek (PHP 7, een thema van 5 jaar oud), de wens voor een nieuw ontwerp en een budget van € 4.000 tot € 12.000. Investering: **€ 4.000 tot € 12.000**. Je hebt dan een veel betere basis om groen te blijven.
+
+De werkwijze staat in [WordPress migreren naar Next.js](/blog/migrer-wordpress-vers-next-js).
+
+## Wat een trage site kost
+
+Hoe langer een pagina laadt, hoe meer bezoekers afhaken en hoe minder er kopen. Vergelijk voor jouw site de verkoop voor en na.
+
+## Waar ik op mik
+
+- PageSpeed-score op mobiel boven 90
+- LCP onder 1,5 seconde via 4G
+- Groene Core Web Vitals op alle pagina’s
+- Een Lighthouse-rapport bij de oplevering
+
+Wil je een bestaande site versnellen of vernieuwen en optimaliseren vergelijken, bekijk dan [de pagina over een website laten maken](/creation-site-internet-lyon).
+
+---
+
+Trage site en dalende verkoop? In een gratis gesprek van 30 minuten zoeken we de oorzaak en schatten we wat optimaliseren oplevert. [Neem contact op](/contact).

@@ -1,0 +1,197 @@
+{
+  "slugs": { "projects": "projecten", "contact": "contact" },
+  "nav": {
+    "projects": "Projecten",
+    "method": "Werkwijze",
+    "about": "Over mij",
+    "website": "Websites",
+    "modelling": "3D-modellering",
+    "blog": "Blog",
+    "contact": "Contact",
+    "main": "Hoofdmenu",
+    "open": "Menu openen",
+    "close": "Menu sluiten",
+    "skip": "Ga naar de inhoud",
+    "home": "Home",
+    "breadcrumb": "Kruimelpad"
+  },
+  "footer": {
+    "tagline": "Freelance web- en appontwikkelaar in Lyon, Frankrijk.",
+    "site": "Site",
+    "services": "Diensten",
+    "posts": "Nieuwste artikelen",
+    "legal": "Juridische informatie",
+    "privacy": "Privacy",
+    "terms": "Voorwaarden",
+    "cookies": "Cookie-instellingen",
+    "languages": "Talen"
+  },
+  "services": {
+    "creation-site-internet-lyon": "Website laten maken",
+    "modelisation-3d": "3D-modellering en animatie",
+    "configurateur-3d": "3D-productconfigurator",
+    "modelisation-3d-maison": "3D-model van je huis",
+    "visite-virtuelle-immobilier": "3D-bezichtiging voor vastgoed",
+    "site-internet-architecte": "Websites voor architecten",
+    "services/site-web-3d": "3D-websites",
+    "services/developpeur-shopify": "Shopify-expert",
+    "services/application-mobile": "App laten maken",
+    "services/application-web-sur-mesure": "Webapplicaties en MVP's",
+    "services/refonte-site-internet": "Website vernieuwen"
+  },
+  "cookies": {
+    "text": "Deze site gebruikt Google Analytics om bezoeken te meten. Er worden geen advertentiecookies geplaatst.",
+    "more": "Privacyverklaring",
+    "refuse": "Weigeren",
+    "accept": "Accepteren"
+  },
+  "identity": "Louis de Caumont is een freelance web- en appontwikkelaar uit Lyon, Frankrijk, actief sinds 2024. Hij bouwt websites, webshops, mobiele apps en interactieve 3D voor het web. Hij werkt voor zelfstandige professionals, vakmensen en kleine bedrijven, in Lyon en op afstand. Hij is afgestudeerd aan Epitech Lyon (vijfjarige opleiding, RNCP-niveau 7).",
+  "jobTitle": "Freelance web- en appontwikkelaar",
+  "home": {
+    "metaTitle": "Louis de Caumont, freelance webontwikkelaar",
+    "metaDescription": "Freelance web- en appontwikkelaar in Lyon, Frankrijk. Websites, webshops, apps en interactieve 3D: waarom elk project bestaat en wat ik eraan deed.",
+    "title": "Louis de Caumont, webontwikkelaar",
+    "text": "Ik bouw websites, webshops en apps. Hier lees je waarom elk project bestaat en wat ervoor opgelost moest worden.",
+    "seeProjects": "Bekijk mijn projecten",
+    "contactMe": "Neem contact op",
+    "portraitAlt": "Portret van Louis de Caumont op het scherm van een iPhone",
+    "introLabel": "Introductie",
+    "enter": "Naar de site",
+    "orScroll": "of scrol omlaag",
+    "selectedTitle": "Een paar projecten om mee te beginnen",
+    "allProjects": "Alle projecten, jaar na jaar",
+    "servicesTitle": "Wat ik voor je kan bouwen",
+    "allServices": "Alle diensten",
+    "journeyTitle": "Hoe ik hier kwam",
+    "projectsOf": "Projecten uit {year}",
+    "methodTitle": "AI schrijft snel. Mijn werk is zorgen dat het klopt.",
+    "methodText": "Ik ontwikkel met AI-agents die zich aan geschreven regels houden. Gevoelige code gaat langs drie controleurs.",
+    "methodEnd": "En niets gaat online zonder besluit van een mens.",
+    "methodButton": "Bekijk mijn werkwijze",
+    "blogTitle": "Nieuwste artikelen",
+    "allPosts": "Alle artikelen",
+    "contactTitle": "Heb je een project in gedachten?",
+    "contactText": "Vertel me wat je wilt bouwen, ook als het nog niet helder is. Ik antwoord binnen 48 uur.",
+    "contactButton": "Beschrijf je project",
+    "faq": [
+      { "question": "Wat kost een freelance webontwikkelaar?", "answer": "Bij mij kost een maatwerk bedrijfswebsite € 3.000 tot € 8.000, een webshop € 8.000 tot € 25.000 en een webapplicatie € 10.000 tot € 40.000. De offerte is gratis en de prijs staat vast." },
+      { "question": "Wat kost een mobiele app?", "answer": "€ 5.000 tot € 12.000 voor een eenvoudige app, € 12.000 tot € 30.000 met accounts en gedeelde gegevens, en tot € 60.000 met betalingen en een beheeromgeving." },
+      { "question": "Hoe lang duurt het om een website te bouwen?", "answer": "3 tot 6 weken voor een bedrijfswebsite, 4 tot 8 weken voor een webshop, 3 tot 6 maanden voor een webapplicatie." },
+      { "question": "Freelancer of webbureau?", "answer": "Een bureau past bij een groot project dat meerdere vakgebieden tegelijk vraagt. Bij een freelancer praat je met degene die de code schrijft, en je budget gaat naar de site." },
+      { "question": "Maatwerk website of WordPress?", "answer": "WordPress past bij veel sites en is snel te leren. Een maatwerk website opent sneller, vraagt minder updates en past zich aan bijzondere wensen aan. Is WordPress voor jou de betere keuze, dan zeg ik dat." },
+      { "question": "Kunnen we op afstand samenwerken?", "answer": "Ja. Ik zit in Lyon, Frankrijk, en werk op afstand, met elke week een videogesprek. Je volgt de voortgang op een privéadres dat steeds wordt bijgewerkt." },
+      { "question": "Wat gebeurt er na de livegang?", "answer": "Een uur uitleg en 30 dagen garantie op fouten zijn inbegrepen. Daarna is er een maandelijks onderhoudsabonnement, en dat is niet verplicht." }
+    ]
+  },
+  "reviewers": [
+    { "title": "De criticus", "text": "Leest mee zonder iets te wijzigen. Bij elke fout moet hij een concreet scenario geven waarin het misgaat." },
+    { "title": "De sloper", "text": "Schrijft vijandige tests en speelt de gehaaste, de onhandige en de kwaadwillende gebruiker." },
+    { "title": "De tester", "text": "Opent de applicatie, doorloopt de stappen, controleert de database en meldt wat hij zag." }
+  ],
+  "years": {
+    "2024": "Nog tijdens mijn studie leer ik Flutter op een echte applicatie met echte gebruikers.",
+    "2025": "Ik rond Epitech af en zet mijn eerste sites online. Ik ontdek dat online staan niet genoeg is: mensen moeten je ook vinden. Le Carnet en Ligne wordt mijn belangrijkste project.",
+    "2026": "Ik lanceer meer eigen dingen: native apps, hulpmiddelen voor mezelf, webshops. Le Carnet en Ligne en de opgeleverde sites lopen gewoon door."
+  },
+  "service": {
+    "quote": "Vraag een gratis offerte aan",
+    "faqTitle": "Je vragen",
+    "priceRange": "€ {min} tot € {max}",
+    "examples": "Voorbeelden: ",
+    "related": "Verwante pagina's",
+    "before": "Voor",
+    "after": "Na"
+  },
+  "offers": [
+    { "title": "Bedrijfswebsite", "description": "5 tot 15 pagina's om je werk te laten zien en aanvragen te ontvangen.", "delay": "3 tot 6 weken" },
+    { "title": "Webshop", "description": "Een winkel met catalogus, winkelmand en betaling, gekoppeld aan Shopify of Stripe.", "delay": "4 tot 8 weken" },
+    { "title": "Website vernieuwen", "description": "De site wordt opnieuw gebouwd en elk oud adres doorgestuurd, om je posities in Google te behouden.", "delay": "" },
+    { "title": "Webapplicatie", "description": "Accounts, dashboard, database: een hulpmiddel voor je klanten of je team.", "delay": "3 tot 6 maanden" }
+  ],
+  "appOffers": [
+    { "title": "Eenvoudige app", "description": "Een paar schermen, zonder accounts en zonder gedeelde gegevens." },
+    { "title": "App met accounts", "description": "Gebruikers, gedeelde gegevens en meldingen." },
+    { "title": "Volledige app", "description": "Betalingen, een beheeromgeving en regels die bij jouw bedrijf horen." }
+  ],
+  "floors": {
+    "legend": "Kies een materiaal",
+    "tile": "Oude tegels",
+    "concrete": "Gestort beton",
+    "gravel": "Uitgewassen beton",
+    "alt": "Terras in een 3D-model, materiaal: {name}"
+  },
+  "objects": { "padlock": "Een mechanisme", "release": "Een knop", "critic": "Een robot", "press": "Druk op de knop" },
+  "project": {
+    "alt": "Voorbeeld: {name}",
+    "visit": "Bezoek de site",
+    "beforeAlt": "Vorige versie van de site van {name}",
+    "beforeCaption": "De site voor de laatste vernieuwing.",
+    "newer": "Nieuwer project",
+    "older": "Ouder project",
+    "others": "Andere projecten"
+  },
+  "projectsPage": {
+    "metaTitle": "Projecten, jaar na jaar | Louis de Caumont",
+    "metaDescription": "Alle projecten sinds 2024, jaar na jaar: websites, webshops, apps en 3D. Waarom elk project bestaat, wat ik eraan deed en wat lastig was.",
+    "title": "Mijn projecten, jaar na jaar",
+    "text": "Websites, webshops, apps en hulpmiddelen. Elke pagina vertelt waarom het project bestaat en wat ik eraan deed.",
+    "jump": "Ga naar een jaar"
+  },
+  "blogPage": {
+    "metaTitle": "Blog: webontwikkeling, prijzen en SEO | Louis de Caumont",
+    "metaDescription": "Praktische gidsen over websitekosten, vernieuwen, Next.js, snelheid en SEO, geschreven door een freelance ontwikkelaar voor ondernemers.",
+    "title": "Blog: webontwikkeling, prijzen en SEO",
+    "text": "Praktische gidsen voor ondernemers die goede technische keuzes willen maken."
+  },
+  "post": {
+    "back": "Terug naar de blog",
+    "by": "Door",
+    "minutes": "{n} min lezen",
+    "next": "Lees ook",
+    "faqTitle": "Veelgestelde vragen",
+    "photoBy": "Foto van",
+    "photoOn": "op",
+    "ctaTitle": "Heb je een project in gedachten?",
+    "ctaText": "Ik bouw maatwerk websites die snel laden en die mensen kunnen vinden.",
+    "ctaButton": "Vertel me over je project",
+    "authorLabel": "Over de auteur",
+    "authorAlt": "Louis de Caumont, freelance webontwikkelaar in Lyon",
+    "authorLink": "Bekijk mijn achtergrond en werkwijze",
+    "table": "Vergelijkingstabel"
+  },
+  "contactPage": {
+    "metaTitle": "Contact met Louis de Caumont, webontwikkelaar",
+    "metaDescription": "Beschrijf je website-, webshop- of app-project. Antwoord binnen 48 uur, gratis offerte.",
+    "title": "Laten we samenwerken",
+    "text": "Antwoord binnen 48 uur, gratis offerte.",
+    "name": "Naam",
+    "namePlaceholder": "Je naam",
+    "email": "E-mail",
+    "emailPlaceholder": "jij@voorbeeld.nl",
+    "subject": "Onderwerp",
+    "subjectPlaceholder": "Waar gaat het over?",
+    "message": "Bericht",
+    "messagePlaceholder": "Beschrijf je project, je wensen, je planning...",
+    "send": "Bericht versturen",
+    "sending": "Bezig met versturen...",
+    "success": "Bericht verstuurd. Ik neem binnen 48 uur contact met je op.",
+    "missing": "Vul alle velden in.",
+    "failure": "Er ging iets mis. Probeer het opnieuw.",
+    "unavailable": "Het formulier is niet ingesteld.",
+    "phone": "Telefoon",
+    "location": "Plaats",
+    "availability": "Reactietijd",
+    "delay": "Binnen 48 uur",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      { "question": "Hoe verloopt een eerste gesprek?", "answer": "Een gesprek van 30 minuten, gratis en vrijblijvend." },
+      { "question": "Hoe lang duurt een project?", "answer": "3 tot 6 weken voor een bedrijfswebsite, 4 tot 8 voor een webshop, 3 tot 6 maanden voor een webapplicatie." },
+      { "question": "Wat zit er in de prijs?", "answer": "Ontwerp, ontwikkeling, tests, livegang, technische SEO en uitleg. Onderhoud is niet verplicht." }
+    ]
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet",
+    "text": "Misschien is het adres veranderd.",
+    "home": "Terug naar de homepage"
+  }
+}

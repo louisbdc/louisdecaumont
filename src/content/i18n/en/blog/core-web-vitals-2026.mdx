@@ -1,0 +1,215 @@
+---
+slug: "core-web-vitals-guide-2026"
+title: "Core Web Vitals in 2026: how to get your site into the green"
+seoTitle: "Core Web Vitals 2026: the complete guide"
+description: "Core Web Vitals in 2026 explained: LCP, INP and CLS, how to measure them properly and how to get into the green on PageSpeed and in Search Console."
+keywords: ["core web vitals", "website speed optimisation", "largest contentful paint", "interaction to next paint", "cumulative layout shift"]
+coverAlt: "Minimal white curved architecture, a picture of the smoothness of a well-optimised site"
+faq:
+  - question: "What are Core Web Vitals?"
+    answer: "They are three official Google metrics for the real experience of using a website: LCP (perceived loading speed), INP (response to interactions) and CLS (visual stability). They have been ranking factors since 2021."
+  - question: "What are the thresholds for passing?"
+    answer: "LCP under 2.5 seconds, INP under 200 milliseconds and CLS under 0.1. They apply to 75% of page loads. If only 50% of your visitors get a good LCP, Search Console marks the page as needing improvement."
+  - question: "Why is my Lighthouse score good but Search Console is not?"
+    answer: "Lighthouse measures in laboratory conditions, with a simulated network and processor. Search Console uses real visitors over 28 days (CrUX). A site that is quick in the lab can be slow for someone on a cheap phone with patchy 4G. Field data wins."
+  - question: "INP replaced FID in 2024. What changed?"
+    answer: "INP measures the delay on every interaction (clicks, taps, key presses), not only the first one as FID did. A site that freezes after five minutes of use would pass FID and fail INP. Fixing it often needs deeper JavaScript work."
+  - question: "How do I improve LCP?"
+    answer: "Three levers: optimise the main image or block (compression, modern format, explicit dimensions), get server response under 200ms (good hosting, caching) and preload critical resources. On a Next.js site, the Image component with priority and static rendering do most of the work."
+  - question: "How do I improve INP?"
+    answer: "Cut unnecessary JavaScript (code splitting, removing unused libraries), delay third-party scripts (tag manager, chat, analytics) and use useDeferredValue or startTransition on heavy React interactions. The aim is to keep the main thread free to answer clicks."
+  - question: "How do I improve CLS?"
+    answer: "Always declare the dimensions of images and iframes, reserve space for banners, pop-ups and adverts before they appear, and do not insert content above what is already visible. CLS is often the easiest one to fix."
+  - question: "Can my WordPress site pass Core Web Vitals?"
+    answer: "Yes, with good hosting, a light theme, few plugins and well-set caching. It takes constant attention, as any plugin update can break it. Next.js with static pages gets there far more easily."
+  - question: "How long does it take to get a site into the green?"
+    answer: "For a modern but poorly tuned site, 1 to 3 days of technical work. For an older WordPress site with structural problems, at least 1 to 2 weeks, or a full rebuild that will last longer."
+---
+
+Core Web Vitals are three Google measurements: how quickly the main content appears (LCP), how quickly the page responds (INP) and how stable it is (CLS). To pass, aim for under 2.5 seconds, under 200 milliseconds and under 0.1.
+
+They have counted towards Google rankings since 2021. INP replaced FID in March 2024.
+
+In this article:
+
+- **The three metrics**, their thresholds and their effect
+- **How to measure** them properly (lab and field)
+- **The main fixes** for each one
+- **An action plan** to reach the green and stay there
+
+## The three metrics
+
+### LCP: Largest Contentful Paint
+
+**What it measures:** the time the main element of the page (image, heading, video) takes to appear.
+
+- Good: under 2.5 seconds
+- Needs improvement: 2.5 to 4 seconds
+- Poor: over 4 seconds
+
+**Why it matters:** it is how fast the site feels. Someone who sees the content within a second finds the site quick, even if the rest takes five.
+
+### INP: Interaction to Next Paint
+
+**What it measures:** the delay between a click, tap or key press and the next change on screen.
+
+- Good: under 200 milliseconds
+- Needs improvement: 200 to 500ms
+- Poor: over 500ms
+
+**Why it matters:** a site that takes 600ms to answer a click seems broken, even if it loaded in a second.
+
+FID only measured the first interaction. INP measures all of them, and many sites that passed FID fail INP.
+
+### CLS: Cumulative Layout Shift
+
+**What it measures:** how much elements move around unexpectedly while the page loads.
+
+- Good: under 0.1
+- Needs improvement: 0.1 to 0.25
+- Poor: over 0.25
+
+**Why it matters:** text that jumps because an image arrives late, or a button that moves as you press it, frustrates people.
+
+## Lab or field: the great confusion
+
+The most common mistake is to think Lighthouse or PageSpeed Insights lab scores are your real Core Web Vitals. They are not.
+
+**Lab tools** (Lighthouse, PageSpeed lab data) simulate a mid-range phone on steady 4G. They are repeatable but not representative.
+
+**Field tools** (Search Console, the real user data in PageSpeed Insights, CrUX) come from actual visitors over 28 days. They are what Google uses for ranking.
+
+| Tool | Type | Use |
+|---|---|---|
+| Lighthouse in Chrome DevTools | Lab | One-off diagnosis |
+| PageSpeed Insights | Lab and field | Overview |
+| Search Console Core Web Vitals report | Field | Official reference |
+| Chrome User Experience Report (CrUX) | Field | Raw data for analysis |
+
+Never declare that a site passes without looking at field data. A Lighthouse score of 100 guarantees nothing.
+
+**Is your site slow in real life?** If Search Console shows poor scores on most pages, [let's talk, free of charge](/contact). Thirty minutes to find the root cause.
+
+## Five fixes for LCP
+
+### 1. Optimise the main image
+
+On most sites the LCP element is an image (hero, banner, product photo).
+
+- Convert to WebP or AVIF (much lighter)
+- Serve the right sizes with `srcset`
+- Use the Next.js `<Image priority>` component, which preloads it
+
+### 2. Shorten server response time (TTFB)
+
+A TTFB above 600ms ruins LCP.
+
+- Fast [hosting](/blog/hebergement-vercel-vs-netlify-vs-ovh) (Vercel, OVHcloud Performance, Cloudways)
+- Static generation (in Next.js, `export const dynamic = "force-static"`)
+- A CDN in front of dynamic pages
+
+### 3. Preload critical resources
+
+For fonts and critical CSS:
+
+```html
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+```
+
+In Next.js, `next/font` does this for you.
+
+### 4. Inline critical CSS
+
+The browser cannot show the page until the CSS has loaded. Putting the CSS for the first screen in the `<head>` saves precious time.
+
+### 5. Defer non-essential JavaScript
+
+Anything not needed for the first display should wait. Next.js splits client components automatically.
+
+## Five fixes for INP
+
+### 1. Shrink the JavaScript bundle
+
+The bigger it is, the longer the browser spends on it. Aim for:
+- Under 100KB of initial JavaScript, gzipped
+- Under 200KB of third-party scripts in total
+
+### 2. Delay third-party scripts
+
+Tag manager, chat widgets and A/B testing should load with `async` or on scroll. Loading them up front ruins INP.
+
+### 3. Use React scheduling APIs
+
+For heavy interactions (filters, sorting, search):
+- `useDeferredValue` for derived values
+- `startTransition` for updates that can wait
+
+### 4. Break up long tasks
+
+Any JavaScript task over 50ms blocks the main thread.
+- `requestIdleCallback` for non-urgent work
+- `setTimeout(fn, 0)` to split into chunks
+- Web Workers for heavy calculations
+
+### 5. Tune event handlers
+
+A click handler that runs a 200ms calculation hurts INP. Measure each one with a Performance Observer.
+
+## Three fixes for CLS
+
+### 1. Declare media dimensions
+
+Always:
+
+```html
+<img src="..." width="800" height="600" alt="..." />
+```
+
+The Next.js `<Image>` component requires them.
+
+### 2. Reserve space for late elements
+
+For cookie banners, adverts and embeds, use `min-height` or `aspect-ratio` so the space exists before they appear.
+
+### 3. Do not push content down
+
+A pop-up should not be inserted between blocks already on screen. Use an overlay with `position: fixed`.
+
+## A five-step action plan
+
+1. **Record where you start:** Search Console and PageSpeed Insights, with screenshots
+2. **Find the worst metric**, often LCP on mobile
+3. **List the three biggest possible gains**, usually images, TTFB and JavaScript
+4. **Change one thing at a time**
+5. **Measure again after seven days** to let field data come in
+
+Field data takes 28 days to refresh fully, so do not worry if nothing moves after three days.
+
+## The link with SEO
+
+Core Web Vitals are one ranking signal among hundreds. With equal content, a fast page has a slight edge. A fast page with weak content has none.
+
+The clearest effect is elsewhere: a visitor who waits too long leaves.
+
+For other causes of slowness, read [why your website is slow](/blog/pourquoi-mon-site-est-lent).
+
+## WordPress or Next.js
+
+The gap comes from architecture. Without caching, WordPress builds each page on request and every plugin can add its own scripts. Next.js can serve pages prepared in advance. A lean, well-set WordPress site can pass too, so measure yours before deciding.
+
+More in [Next.js vs WordPress](/blog/next-js-vs-wordpress).
+
+## What I aim for
+
+When I deliver a site, these are my targets:
+
+- Mobile LCP under 1.5 seconds on 4G
+- INP under 100ms, even with complex interactions
+- CLS under 0.05, thanks to explicit dimensions
+- A mobile PageSpeed score above 90 on every page
+
+For how I work, see [website design and development in Lyon](/creation-site-internet-lyon).
+
+---
+
+**Core Web Vitals in the red?** A free 30-minute call to find the cause and estimate the cost of fixing it. [Get in touch](/contact).

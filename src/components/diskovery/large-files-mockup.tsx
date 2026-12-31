@@ -29,21 +29,21 @@ export function LargeFilesMockup() {
           </span>
           <span className="flex items-center gap-1 rounded-md border border-black/10 bg-white px-2.5 py-1 text-[12px] text-zinc-700 shadow-sm">
             <span className="font-medium">Top 50</span>
-            <ChevronDown size={12} className="text-zinc-400" />
+            <ChevronDown size={12} className="text-zinc-600" />
           </span>
-          <span className="ml-auto font-mono text-[12px] text-zinc-400">
+          <span className="ml-auto font-mono text-[12px] text-zinc-600">
             50 fichiers · 41,7 Go
           </span>
         </div>
 
         {/* Search */}
         <div className="flex items-center gap-2 border-b border-black/5 px-4 py-1.5">
-          <Search size={13} className="text-zinc-400" />
-          <span className="text-[12px] text-zinc-400">Filtrer par chemin</span>
+          <Search size={13} className="text-zinc-600" />
+          <span className="text-[12px] text-zinc-600">Filtrer par chemin</span>
         </div>
 
         {/* Table header */}
-        <div className="flex items-center border-b border-black/5 bg-[#fafafa] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-zinc-400">
+        <div className="flex items-center border-b border-black/5 bg-[#fafafa] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-zinc-600">
           <span className="flex-1">Fichier</span>
           <span className="w-24 text-right">Taille</span>
         </div>
@@ -58,7 +58,7 @@ export function LargeFilesMockup() {
               }`}
             >
               <span className="flex min-w-0 flex-1 items-center gap-2">
-                <FileText size={14} className="shrink-0 text-zinc-400" />
+                <FileText size={14} className="shrink-0 text-zinc-600" />
                 <span className="truncate text-zinc-700">{row.path}</span>
               </span>
               <span className="w-24 text-right font-mono text-[12px] text-zinc-600">

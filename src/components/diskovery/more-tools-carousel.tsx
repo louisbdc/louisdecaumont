@@ -94,17 +94,21 @@ export function MoreToolsCarousel() {
           <ChevronLeft size={18} />
         </button>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center">
           {tools.map((tool, i) => (
             <button
               key={tool.title}
               type="button"
               onClick={() => scrollToIndex(i)}
               aria-label={`Aller à ${tool.title}`}
-              className={`h-2 rounded-full transition-all duration-300 ${
-                active === i ? "w-6 bg-foreground" : "w-2 bg-foreground/20"
-              }`}
-            />
+              className="flex h-11 items-center px-2"
+            >
+              <span
+                className={`h-2 rounded-full transition-all duration-300 ${
+                  active === i ? "w-6 bg-foreground" : "w-2 bg-foreground/20"
+                }`}
+              />
+            </button>
           ))}
         </div>
 

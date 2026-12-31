@@ -1,0 +1,85 @@
+---
+slug: "metodo"
+title: "Desarrollar con agentes de IA: mi método"
+heading: "Desarrollar con agentes de IA"
+description: "Mi método para desarrollar con agentes de IA: seis pasos, tres revisores, pruebas hechas para romper el código y una decisión humana antes de publicar."
+intro: "Un agente de IA se equivoca con el mismo aplomo con el que acierta. Por eso he construido un método a su alrededor para desarrollar con agentes de IA."
+image: "freelance"
+vignette: "team"
+related: ["services/application-web-sur-mesure", "creation-site-internet-lyon", "projets/le-carnet-en-ligne"]
+contactTitle: "Descríbeme tu proyecto"
+contactText: "El ritmo de un equipo pequeño, una sola persona con quien hablar y un código que sigue siendo tuyo."
+faq: []
+---
+
+## Seis pasos, desde la petición hasta la publicación
+
+1. **Acotar la petición.** Qué debe cambiar, para quién y cómo sabremos que está bien.
+2. **Dividir en tareas.** Una petición se convierte en varias tareas pequeñas, cada una con su agente. Cada agente tiene su rama y su copia del proyecto, y dos agentes nunca tocan los mismos archivos a la vez.
+3. **Programar y probar.** El agente escribe el código y sus pruebas, y las ejecuta.
+4. **Revisar el código.** Otros agentes, que no lo han escrito, buscan lo que falla. Cada defecto señalado se verifica antes de corregirlo.
+5. **Comprobar en pantalla.** Se recorre el camino real en la aplicación, en ordenador y móvil, incluidas la pantalla vacía y el acceso denegado: una página puede responder sin error y no mostrar nada.
+6. **Publicar.** Nada sale sin una decisión humana. Lo aprobado pasa primero por una versión de preparación.
+
+## Tres agentes revisan el código escrito por la IA
+
+Quien ha escrito el código está mal situado para ver sus fallos. Con una IA pasa lo mismo.
+
+<Columns>
+<Column title="El crítico">
+Lee sin cambiar nada. Por cada fallo debe dar un caso concreto en el que algo se rompe.
+</Column>
+<Column title="El saboteador">
+Escribe pruebas hostiles y hace de usuario con prisa, torpe o malintencionado.
+</Column>
+<Column title="El probador">
+Abre la aplicación, sigue el recorrido, comprueba la base de datos y cuenta lo que ha visto.
+</Column>
+</Columns>
+
+| Lo que cambia | Quién revisa |
+|---|---|
+| Permisos de acceso, pagos, datos personales, correos o borrados | Los tres |
+| Una pantalla o un comportamiento | El crítico y el probador |
+| Un texto o un estilo | Una simple relectura |
+
+## Pruebas escritas para romper el código
+
+- **Doble clic.** Dos clics en «Guardar», o volver atrás en mitad del formulario.
+- **Acentos.** «Peña», «D'Angelo», «Güell»: la eñe, las tildes y los apóstrofos.
+- **Medianoche.** Las doce de la noche en París cuando el servidor usa la hora universal.
+- **Cero resultados.** Ninguna respuesta, o una división por cero que muestra una cifra falsa sin error.
+- **Dos pestañas.** La misma ficha abierta dos veces.
+- **Curiosos.** El identificador de otro cliente escrito a mano en la dirección.
+
+El repositorio de Le Carnet en Ligne tiene más de 4.000 archivos de pruebas. Más de 1.200 se escribieron solo para hacer fallar el código.
+
+Una prueba que pasa a la primera no demuestra nada. Por eso se estropea el código a propósito y se comprueba que la prueba falla.
+
+## Lo que los agentes de IA no pueden hacer
+
+- Ningún correo sale de un equipo de desarrollo, ni «solo para probar».
+- Las tareas programadas están desactivadas allí.
+- Nada se escribe en los datos de producción sin una petición explícita.
+- Un script rechaza las órdenes destructivas antes de que se ejecuten.
+- Las contraseñas y las claves quedan fuera del código.
+
+## Reglas escritas en cada proyecto
+
+Cada repositorio contiene un archivo de reglas que el agente lee antes de empezar. Cuando un error llega a producción, se convierte en una regla para que no vuelva.
+
+- **Pensar antes de programar.** Decir las suposiciones. Si la petición se entiende de dos formas, preguntar en vez de decidir en silencio.
+- **Lo mínimo que resuelve el problema.** Ninguna opción ni función que nadie haya pedido. Si hay una solución más simple, proponerla.
+- **Cambios quirúrgicos.** Tocar solo lo necesario y respetar el estilo existente. Un defecto que se cruza se avisa, no se corrige a escondidas.
+- **Un éxito comprobable.** Un error se reproduce primero con una prueba que falla. Cuando la prueba pasa, está corregido.
+
+En [Le Carnet en Ligne](/projets/le-carnet-en-ligne), una veintena de documentos describen además cada función: dónde está el código, cómo funciona y qué trampas evitar. Si la función cambia, su documento cambia el mismo día.
+
+## Cuatro proyectos desarrollados así
+
+<Projects names="vauvel, oya, sparkhub, multi-gmail" />
+
+- **Vauvel.** Cada página apunta a una sola búsqueda de Google y no hay dos iguales. Si el título de un artículo supera la longitud prevista, la web no se construye.
+- **OYA.** La tienda y la herramienta de envíos comparten archivos de precios, productos y pagos. A la menor diferencia, el despliegue se detiene.
+- **SparkHub.** La herramienta de seguimiento que construí para mis proyectos. Claude lee en ella las peticiones y sus capturas, y una petición solo pasa a revisión cuando la corrección está demostrada.
+- **Multi-Gmail.** Cuando me falta una herramienta, la fabrico. Esta da a Claude acceso a varios buzones, con un nivel de permiso para cada uno.

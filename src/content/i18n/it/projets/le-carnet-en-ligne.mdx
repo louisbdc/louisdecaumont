@@ -1,0 +1,23 @@
+---
+period: "Da agosto 2025"
+kind: "Piattaforma web"
+reason: "Rifare un annuario di famiglie il cui sito PHP era diventato difficile da far evolvere."
+description: "La ricostruzione di Le Carnet en Ligne, annuario privato di famiglie: da PHP a Next.js, recupero dei dati genealogici, annunci e messaggistica."
+---
+
+Le Carnet en Ligne è un annuario privato in cui le famiglie tengono aggiornata la loro scheda, seguono il loro albero e pubblicano annunci: nascite, fidanzamenti, matrimoni, lutti. È il progetto a cui dedico più tempo, con oltre 5.000 commit a oggi.
+
+## Perché rifarlo
+
+Ho cominciato dall’app mobile nel 2024. Il sito poggiava su un vecchio server PHP e ogni novità costava cara. Invece di aggiungere strati, abbiamo ricostruito: un nuovo server in Node.js, una nuova interfaccia in Next.js e il recupero di ciò che esisteva.
+
+## Che cosa ho fatto
+
+- L’annuario e la ricerca, le schede di famiglia e l’albero degli antenati.
+- Il percorso di iscrizione, con verifica dell’identità prima di aprire l’accesso.
+- Gli annunci, le inserzioni, la messaggistica in tempo reale e la newsletter.
+- L’amministrazione, gli abbonamenti e le statistiche d’uso.
+
+## La parte più difficile
+
+Il recupero dei dati. Una stessa persona può comparire più volte, con un nome composto, una particella nobiliare o un cognome da coniugata scritti in modo diverso. Confrontare i nomi non basta. È stato necessario appoggiarsi a un identificativo genealogico stabile e trattare uno per uno i casi che creavano doppioni.

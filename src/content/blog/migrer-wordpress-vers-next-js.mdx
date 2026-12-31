@@ -1,7 +1,7 @@
 ---
 title: "Migrer un site WordPress vers Next.js : la méthode complète"
 seoTitle: "Migrer WordPress vers Next.js : la méthode"
-description: "Méthode pas à pas pour migrer un site WordPress vers Next.js sans perdre votre référencement. Étapes, pièges à éviter, délais et coûts réels."
+description: "Méthode pas à pas pour migrer un site WordPress vers Next.js en limitant le risque pour votre référencement. Étapes, pièges à éviter, délais et coûts réels."
 date: "2026-05-09"
 updated: "2026-12-31"
 keywords: ["migration wordpress next.js", "migrer wordpress vers next js", "refonte wordpress", "passer de wordpress à next.js", "wordpress vers nextjs"]
@@ -16,21 +16,21 @@ faq:
   - question: "Combien de temps prend une migration WordPress vers Next.js ?"
     answer: "Entre quatre et huit semaines pour un site vitrine de 10 à 30 pages. Trois semaines pour un petit site de cinq pages bien structuré. Jusqu'à six mois pour un site éditorial complexe avec plusieurs milliers d'articles. La phase la plus longue est l'export et la restructuration du contenu."
   - question: "Vais-je perdre mon référencement après la migration ?"
-    answer: "Pas si la migration est bien préparée. Les positions Google se maintiennent à 95 % près à condition de respecter trois règles : conserver les mêmes URLs (ou faire des redirections 301 systématiques), garder le contenu existant intact, et préserver la structure sémantique. Les chutes durent généralement deux à six semaines avant de revenir au niveau d'origine."
+    answer: "Le risque est limité si la migration respecte trois règles : conserver les mêmes URLs (ou faire des redirections 301 systématiques), garder le contenu existant intact, et préserver la structure sémantique. Une baisse temporaire reste possible."
   - question: "Mon contenu WordPress sera-t-il automatiquement transféré ?"
     answer: "Le contenu peut être exporté via l'API REST WordPress ou via un export XML. Pour un site avec moins de 100 articles, c'est rapide. Au-delà, il faut un script de migration personnalisé qui transforme le HTML WordPress en MDX ou en données structurées exploitables par Next.js."
   - question: "Faut-il garder WordPress comme back-office ?"
     answer: "C'est une option courante : le WordPress headless. Vous gardez l'interface d'édition familière, et Next.js consomme les données via l'API REST. Cette approche permet une migration progressive et limite la résistance au changement. Mais elle réduit certains gains de performance par rapport à un Next.js 100 % statique."
   - question: "Combien coûte une migration WordPress vers Next.js ?"
-    answer: "Entre 4 000 et 15 000 EUR selon la taille du site, le nombre de fonctionnalités à reproduire et le volume de contenu à migrer. Un site vitrine standard se situe autour de 6 000 à 9 000 EUR. La migration est plus chère qu'une création neuve à périmètre équivalent, à cause du travail de reverse engineering et de la préservation SEO."
+    answer: "Entre 4 000 et 12 000 EUR pour un site vitrine, davantage pour un gros site éditorial ou une boutique, selon les fonctionnalités à reproduire et le volume de contenu à migrer. Un site vitrine standard se situe autour de 6 000 à 9 000 EUR. La migration est plus chère qu'une création neuve à périmètre équivalent, à cause du travail de reverse engineering et de la préservation SEO."
   - question: "Que faire de mes plugins WordPress après la migration ?"
     answer: "Chaque plugin est remplacé par une fonction native Next.js ou un service tiers. Yoast SEO devient inutile car Next.js gère nativement les balises meta et le sitemap. Contact Form 7 est remplacé par un formulaire React + un service comme Resend ou EmailJS. WooCommerce devient Stripe ou Shopify Headless selon le besoin."
   - question: "Mon site sera-t-il vraiment plus rapide ?"
-    answer: "Oui, dans la quasi-totalité des cas. Un site WordPress moyen charge en 3 à 6 secondes. Le même contenu en Next.js avec génération statique charge en 0,5 à 1,5 seconde. Le score Lighthouse passe typiquement de 40-60 à 90+. Les Core Web Vitals deviennent verts d'office."
+    answer: "Le plus souvent, oui. Next.js avec génération statique sert des pages préparées à l'avance, sans requête à la base de données à chaque visite. Le score Lighthouse et les Core Web Vitals ont de bonnes chances de progresser, mais il faut mesurer avant et après."
   - question: "Puis-je migrer mon site moi-même ?"
-    answer: "Si vous êtes développeur, oui, en suivant la méthode ci-dessous. Mais la partie SEO (redirections, structure, audit avant/après) demande une expertise spécifique. Une mauvaise migration peut faire perdre 30 à 50 % du trafic organique pendant des mois. Pour un site qui génère du chiffre d'affaires, faire appel à un freelance spécialisé est souvent rentable."
+    answer: "Si vous êtes développeur, oui, en suivant la méthode ci-dessous. Mais la partie SEO (redirections, structure, audit avant/après) demande une expertise spécifique. Une mauvaise migration peut faire perdre une grande partie du trafic organique pendant des mois. Pour un site qui génère du chiffre d'affaires, faire appel à un freelance spécialisé est souvent rentable."
   - question: "Quand est-ce qu'il ne faut pas migrer ?"
-    answer: "Quand votre site est purement éditorial avec une équipe non technique de cinq rédacteurs ou plus, WordPress reste pertinent. Quand vous dépendez de plugins très spécifiques sans équivalent moderne. Quand votre budget est inférieur à 5 000 EUR : mieux vaut optimiser le WordPress existant. Et si votre site fonctionne bien et n'a pas de problème de performance ou de sécurité, la migration peut être prématurée."
+    answer: "Quand votre site est purement éditorial avec une équipe non technique de cinq rédacteurs ou plus, WordPress reste pertinent. Quand vous dépendez de plugins très spécifiques sans équivalent moderne. Quand votre budget est inférieur à 4 000 EUR : mieux vaut optimiser le WordPress existant. Et si votre site fonctionne bien et n'a pas de problème de performance ou de sécurité, la migration peut être prématurée."
 related: ["next-js-vs-wordpress", "refonte-site-web", "hebergement-vercel-vs-netlify-vs-ovh"]
 ---
 
@@ -51,11 +51,11 @@ Avant de toucher à quoi que ce soit, il faut être sûr que la migration en vau
 
 ### Les quatre bonnes raisons de migrer
 
-**1. La performance.** Un site WordPress avec dix plugins charge en 3 à 6 secondes. Le même contenu en Next.js charge en 0,5 à 1,5 seconde. Sur mobile, où 60 % du trafic web se passe en 2026, chaque seconde de chargement coûte 7 % de conversion selon une étude Akamai. Pour un e-commerce, c'est immédiatement chiffrable.
+**1. La performance.** Un site WordPress chargé d'extensions est souvent nettement plus lent que le même contenu en Next.js. Sur mobile, chaque seconde d'attente fait partir des visiteurs. Pour un e-commerce, cela se voit sur les ventes.
 
-**2. La sécurité.** WordPress est la cible de 90 % des attaques sur les CMS selon Sucuri. Les vecteurs sont connus : plugins obsolètes, base de données exposée, page d'administration publique, mise à jour PHP en retard. Un site Next.js statique sur Vercel n'a aucun de ces vecteurs : pas de base de données accessible, pas de PHP, pas d'admin public.
+**2. La sécurité.** WordPress, très répandu, est une cible privilégiée. Les vecteurs sont connus : plugins obsolètes, base de données exposée, page d'administration publique, mise à jour PHP en retard. Un site Next.js statique sur Vercel n'a aucun de ces vecteurs : pas de base de données accessible, pas de PHP, pas d'admin public.
 
-**3. Les coûts récurrents.** WordPress génère 500 à 2 500 EUR par an de maintenance (mises à jour, plugins premium, [hébergement](/blog/hebergement-vercel-vs-netlify-vs-ovh) performant, monitoring sécurité). Next.js sur Vercel : 0 à 240 EUR par an. Sur trois ans, l'écart paie une partie de la migration.
+**3. Les coûts récurrents.** WordPress génère 500 à 2 500 EUR par an de maintenance (mises à jour, plugins premium, [hébergement](/blog/hebergement-vercel-vs-netlify-vs-ovh) performant, monitoring sécurité). Next.js sur Vercel : 0 à 240 EUR par an (vérifiez le tarif du moment chez l'hébergeur). Sur trois ans, l'écart paie une partie de la migration.
 
 **4. Le SEO technique.** Next.js intègre nativement ce que WordPress demande dix plugins pour faire : sitemap automatique, balises meta dynamiques, données structurées JSON-LD, URLs propres, hreflang, canonical, performance. Ces signaux techniques pèsent dans le classement Google, surtout depuis l'introduction des [Core Web Vitals](/blog/core-web-vitals-2026) comme facteur de ranking.
 
@@ -71,7 +71,7 @@ Avant de toucher à quoi que ce soit, il faut être sûr que la migration en vau
 
 ## La méthode en six étapes
 
-Toutes mes migrations suivent la même séquence. Sauter une étape, c'est s'exposer à perdre du trafic ou du contenu.
+La migration suit toujours la même séquence. Sauter une étape, c'est s'exposer à perdre du trafic ou du contenu.
 
 ### Étape 1 : audit du site existant
 
@@ -95,9 +95,9 @@ Je conçois l'arborescence du nouveau site. Trois principes :
 
 - **Conserver les URLs existantes** quand c'est possible. Si l'ancien site a `/services/audit-strategique`, le nouveau aussi.
 - **Limiter les redirections** aux URLs qui changent vraiment (rares).
-- **Penser mobile-first** dès Figma, parce que 60 % des visiteurs scrollent au pouce.
+- **Penser mobile-first** dès Figma, parce qu'une grande partie des visiteurs naviguent au pouce.
 
-Le design est validé sur Figma avant tout développement. Cette discipline évite 80 % des allers-retours en cours de dev.
+Le design est validé sur Figma avant tout développement. Cette discipline évite beaucoup d'allers-retours en cours de dev.
 
 ### Étape 3 : export et migration du contenu
 
@@ -150,7 +150,7 @@ Le déploiement se fait en trois phases :
 2. **Tests grandeur nature** : valider chaque parcours utilisateur, chaque formulaire, chaque page
 3. **Bascule DNS** : le domaine principal pointe sur Vercel
 
-Dans les semaines suivantes, je surveille trois indicateurs dans Google Search Console : couverture (les pages doivent rester indexées), performance (les positions doivent revenir à leur niveau d'origine sous quatre semaines), Core Web Vitals (qui doivent passer au vert).
+Dans les semaines suivantes, je surveille trois indicateurs dans Google Search Console : couverture (les pages doivent rester indexées), performance (les positions, pour repérer vite une baisse), Core Web Vitals (à faire passer au vert).
 
 ## Les pièges SEO à éviter
 
@@ -179,15 +179,17 @@ Voici mes fourchettes. Le devis fixe le montant exact.
 | Site vitrine simple (5-10 pages) | 3-5 semaines | 4 000 - 7 000 EUR |
 | Site vitrine avancé (20-30 pages, blog) | 5-8 semaines | 7 000 - 12 000 EUR |
 | Site éditorial (100+ articles) | 8-16 semaines | 12 000 - 25 000 EUR |
-| E-commerce WooCommerce vers Next.js + Stripe | 8-12 semaines | 15 000 - 30 000 EUR |
+| E-commerce WooCommerce vers Next.js + Stripe | 8-12 semaines | 8 000 - 25 000 EUR |
+
+Une migration de boutique prend plus de temps qu'une création (4 à 8 semaines) : il faut reprendre les produits, les commandes et les adresses existantes.
 
 Pour comprendre comment se construisent ces tarifs, lisez [Prix d'un site internet en 2026](https://louisdecaumont.fr/blog/combien-coute-un-site-internet) qui détaille les fourchettes par type de prestataire.
 
-Le retour sur investissement se mesure sur deux axes : économies de maintenance (500 à 2 500 EUR par an) et gains de conversion liés à la performance (souvent +10 à +30 % sur les e-commerces dans les six mois). La migration s'amortit généralement entre 12 et 24 mois.
+Le retour sur investissement se mesure sur deux axes : économies de maintenance (500 à 2 500 EUR par an) et ventes supplémentaires si le site devient nettement plus rapide. Le délai d'amortissement dépend de votre trafic et de vos coûts actuels.
 
 ## Ce que je propose
 
-Je conçois et exécute des migrations WordPress vers Next.js avec un engagement clair : zéro perte de référencement organique. Chaque projet inclut :
+Je conçois et exécute des migrations WordPress vers Next.js avec une priorité : limiter au maximum le risque pour votre référencement. Chaque projet inclut :
 
 - L'audit complet de l'existant (URLs, plugins, intégrations)
 - Le design Figma de chaque écran

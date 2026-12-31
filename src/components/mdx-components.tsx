@@ -1,6 +1,9 @@
 import Link from "next/link"
+import type { Locale } from "@/i18n/config"
+import { localizeHref } from "@/i18n/paths"
+import { getUi } from "@/i18n/ui"
 
-export const mdxComponents = {
+const mdxComponents = {
   h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
     <h2
       className="mt-16 mb-5 text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
@@ -67,11 +70,6 @@ export const mdxComponents = {
     />
   ),
   hr: () => <hr className="my-10 border-border" />,
-  table: (props: React.HTMLAttributes<HTMLTableElement>) => (
-    <div className="my-6 overflow-x-auto rounded-xl border border-border" role="region" aria-label="Tableau comparatif">
-      <table className="w-full text-sm" {...props} />
-    </div>
-  ),
   thead: (props: React.HTMLAttributes<HTMLTableSectionElement>) => (
     <thead className="bg-secondary" {...props} />
   ),
@@ -99,4 +97,37 @@ export const mdxComponents = {
       {...props}
     />
   ),
+}
+
+type AnchorProps = React.AnchorHTMLAttributes<HTMLAnchorElement>
+
+/** Les textes traduits gardent les adresses françaises : elles sont traduites ici, et un lien sans traduction devient du texte. */
+export function localizedLink(locale: Locale) {
+  return function LocalizedLink({ href = "#", children, ...props }: AnchorProps) {
+    const target = localizeHref(locale, href)
+    if (!target) return <>{children}</>
+    return (
+      <mdxComponents.a href={target} {...props}>
+        {children}
+      </mdxComponents.a>
+    )
+  }
+}
+
+/** Mise en forme d'un article dans une langue. */
+export function articleComponents(locale: Locale) {
+  return {
+    ...mdxComponents,
+    a: localizedLink(locale),
+    table: (props: React.HTMLAttributes<HTMLTableElement>) => (
+      <div
+        className="my-6 overflow-x-auto rounded-xl border border-border"
+        role="region"
+        aria-label={getUi(locale).post.table}
+        tabIndex={0}
+      >
+        <table className="w-full text-sm" {...props} />
+      </div>
+    ),
+  }
 }

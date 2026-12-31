@@ -1,48 +1,28 @@
 import type { MetadataRoute } from "next"
+import { LOCALES, SITE_URL } from "@/i18n/config"
+import { getPaths, languagesFor, type PageKey } from "@/i18n/paths"
 import { getAllPosts } from "@/lib/blog"
-import { getArticleProjects } from "@/lib/projects"
 
-const BASE_URL = "https://louisdecaumont.fr"
+const UPDATED = "2026-12-31"
 
-const STATIC_LAST_MOD = new Date("2026-12-31")
-const SERVICES_LAST_MOD = new Date("2026-12-31")
+/** Importance d'une page d'après sa place dans le site. */
+function priorityOf(key: PageKey) {
+  if (key === "") return 1
+  if (["conditions", "confidentialite", "mentions-legales"].includes(key)) return 0.3
+  if (key.startsWith("blog/")) return 0.8
+  if (key.startsWith("projets/")) return 0.7
+  return 0.9
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const posts = getAllPosts()
-
-  const latestPostDate = posts.length > 0 ? new Date(posts[0].date) : STATIC_LAST_MOD
-
-  const staticRoutes: MetadataRoute.Sitemap = [
-    { url: BASE_URL, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 1 },
-    { url: `${BASE_URL}/creation-site-internet-lyon`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.95 },
-    { url: `${BASE_URL}/modelisation-3d`, lastModified: new Date("2026-12-31"), changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/modelisation-3d-maison`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/visite-virtuelle-immobilier`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/site-internet-architecte`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/configurateur-3d`, lastModified: SERVICES_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/a-propos`, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/blog`, lastModified: latestPostDate, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/contact`, lastModified: STATIC_LAST_MOD, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/methode`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/projets`, changeFrequency: "monthly", priority: 0.9 },
-    { url: `${BASE_URL}/projets/diskovery`, lastModified: new Date("2026-06-22"), changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/conditions`, lastModified: STATIC_LAST_MOD, changeFrequency: "yearly", priority: 0.5 },
-    { url: `${BASE_URL}/confidentialite`, lastModified: STATIC_LAST_MOD, changeFrequency: "yearly", priority: 0.3 },
-    { url: `${BASE_URL}/mentions-legales`, lastModified: STATIC_LAST_MOD, changeFrequency: "yearly", priority: 0.3 },
-  ]
-
-  const blogRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
-    url: `${BASE_URL}/blog/${post.slug}`,
-    lastModified: new Date(post.updated ?? post.date),
-    changeFrequency: "monthly" as const,
-    priority: 0.8,
-  }))
-
-  const projectRoutes: MetadataRoute.Sitemap = getArticleProjects().map((project) => ({
-    url: `${BASE_URL}/projets/${project.slug}`,
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }))
-
-  return [...staticRoutes, ...projectRoutes, ...blogRoutes]
+  const postDates = new Map(getAllPosts().map((post) => [`blog/${post.key}`, post.updated ?? post.date]))
+  return LOCALES.flatMap((locale) =>
+    [...getPaths(locale)].map(([key, pathname]) => ({
+      url: pathname === "/" ? SITE_URL : `${SITE_URL}${pathname}`,
+      lastModified: new Date((locale === "fr" && postDates.get(key)) || UPDATED),
+      changeFrequency: "monthly" as const,
+      priority: priorityOf(key),
+      alternates: { languages: languagesFor(key) },
+    })),
+  )
 }

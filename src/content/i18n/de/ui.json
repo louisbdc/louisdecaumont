@@ -1,0 +1,269 @@
+{
+  "slugs": {
+    "projects": "projekte",
+    "contact": "kontakt"
+  },
+  "nav": {
+    "projects": "Projekte",
+    "method": "Arbeitsweise",
+    "about": "Über mich",
+    "website": "Websites",
+    "modelling": "3D-Modellierung",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "main": "Hauptmenü",
+    "open": "Menü öffnen",
+    "close": "Menü schließen",
+    "skip": "Zum Inhalt springen",
+    "home": "Startseite",
+    "breadcrumb": "Brotkrumennavigation"
+  },
+  "footer": {
+    "tagline": "Freiberuflicher Web- und App-Entwickler in Lyon, Frankreich.",
+    "site": "Website",
+    "services": "Leistungen",
+    "posts": "Neue Artikel",
+    "legal": "Impressum",
+    "privacy": "Datenschutz",
+    "terms": "Bedingungen",
+    "cookies": "Cookie-Einstellungen",
+    "languages": "Sprachen"
+  },
+  "services": {
+    "creation-site-internet-lyon": "Website erstellen lassen",
+    "modelisation-3d": "3D-Modellierung und Animation",
+    "configurateur-3d": "3D-Produktkonfigurator",
+    "modelisation-3d-maison": "3D-Hausmodelle",
+    "visite-virtuelle-immobilier": "Virtuelle 3D-Besichtigungen",
+    "site-internet-architecte": "Websites für Architekten",
+    "services/site-web-3d": "3D-Websites",
+    "services/developpeur-shopify": "Shopify-Entwickler",
+    "services/application-mobile": "App-Entwicklung",
+    "services/application-web-sur-mesure": "Webanwendungen und MVPs",
+    "services/refonte-site-internet": "Website-Relaunch"
+  },
+  "cookies": {
+    "text": "Diese Website nutzt Google Analytics zur Reichweitenmessung. Werbe-Cookies werden nicht gesetzt.",
+    "more": "Zur Datenschutzerklärung",
+    "refuse": "Ablehnen",
+    "accept": "Akzeptieren"
+  },
+  "identity": "Louis de Caumont ist freiberuflicher Web- und App-Entwickler aus Lyon, Frankreich, und seit 2024 selbstständig. Er entwickelt Websites, Onlineshops, Apps und interaktive 3D-Inhalte für das Web. Er arbeitet für Selbstständige, Handwerker und kleine Unternehmen, in Lyon und aus der Ferne. Er ist Absolvent der Epitech Lyon (fünfjähriges Studium, französisches Qualifikationsniveau RNCP 7).",
+  "jobTitle": "Freiberuflicher Web- und App-Entwickler",
+  "home": {
+    "metaTitle": "Louis de Caumont, freier Web- und App-Entwickler",
+    "metaDescription": "Freiberuflicher Web- und App-Entwickler in Lyon. Websites, Onlineshops, Apps und interaktives 3D: warum es jedes Projekt gibt und was ich daran gemacht habe.",
+    "title": "Louis de Caumont, freier Web- und App-Entwickler",
+    "text": "Ich baue Websites, Shops und Apps. Hier erkläre ich, warum es jedes Projekt gibt und was dafür zu lösen war.",
+    "seeProjects": "Meine Projekte ansehen",
+    "contactMe": "Kontakt aufnehmen",
+    "portraitAlt": "Porträt von Louis de Caumont auf dem Bildschirm eines iPhones",
+    "introLabel": "Einleitung",
+    "enter": "Zur Website",
+    "orScroll": "oder nach unten scrollen",
+    "selectedTitle": "Ein paar Projekte zum Einstieg",
+    "allProjects": "Alle Projekte nach Jahren ansehen",
+    "servicesTitle": "Was ich für Sie bauen kann",
+    "allServices": "Alle Leistungen ansehen",
+    "journeyTitle": "Mein Weg bis hierher",
+    "projectsOf": "Projekte aus {year}",
+    "methodTitle": "KI schreibt schnell. Meine Aufgabe ist, dass es stimmt.",
+    "methodText": "Ich entwickle mit KI-Agenten, die festen schriftlichen Regeln folgen. Sensibler Code geht durch drei Prüfinstanzen.",
+    "methodEnd": "Und nichts geht ohne die Entscheidung eines Menschen online.",
+    "methodButton": "Meine Arbeitsweise",
+    "blogTitle": "Neue Artikel",
+    "allPosts": "Alle Artikel",
+    "contactTitle": "Haben Sie ein Projekt im Kopf?",
+    "contactText": "Erzählen Sie mir, was Sie bauen möchten, auch wenn es noch nicht ganz klar ist. Ich antworte innerhalb von 48 Stunden.",
+    "contactButton": "Projekt beschreiben",
+    "faq": [
+      {
+        "question": "Was kostet ein freiberuflicher Webentwickler?",
+        "answer": "Bei mir kostet eine individuelle Firmenwebsite 3.000 € bis 8.000 €, ein Onlineshop 8.000 € bis 25.000 € und eine Webanwendung 10.000 € bis 40.000 €. Das Angebot ist kostenlos und der Preis darin ist fest."
+      },
+      {
+        "question": "Was kostet eine App?",
+        "answer": "5.000 € bis 12.000 € für eine einfache App, 12.000 € bis 30.000 € mit Benutzerkonten und gemeinsamen Daten und bis zu 60.000 € mit Bezahlung und Verwaltungsbereich."
+      },
+      {
+        "question": "Wie lange dauert es, eine Website zu bauen?",
+        "answer": "3 bis 6 Wochen für eine Firmenwebsite, 4 bis 8 Wochen für einen Onlineshop, 3 bis 6 Monate für eine Webanwendung."
+      },
+      {
+        "question": "Freelancer oder Agentur?",
+        "answer": "Eine Agentur passt zu einem großen Projekt, das mehrere Fachrichtungen gleichzeitig braucht. Beim Freelancer sprechen Sie mit der Person, die den Code schreibt, und Ihr Budget fließt in die Website."
+      },
+      {
+        "question": "Individuelle Website oder WordPress?",
+        "answer": "WordPress passt zu vielen Websites und ist schnell gelernt. Eine individuelle Website öffnet sich schneller, braucht weniger Updates und lässt sich an besondere Anforderungen anpassen. Wenn WordPress für Sie die bessere Wahl ist, sage ich es Ihnen."
+      },
+      {
+        "question": "Können wir aus der Ferne zusammenarbeiten?",
+        "answer": "Ja. Ich sitze in Lyon und arbeite ortsunabhängig, mit einem Videogespräch pro Woche. Den Fortschritt sehen Sie unter einer privaten Adresse, die laufend aktualisiert wird."
+      },
+      {
+        "question": "Was passiert nach dem Start?",
+        "answer": "Eine Stunde Schulung und 30 Tage Gewährleistung für Fehlerbehebungen sind inbegriffen. Danach gibt es auf Wunsch eine monatliche Wartung."
+      }
+    ]
+  },
+  "reviewers": [
+    {
+      "title": "Der Kritiker",
+      "text": "Er liest, ohne etwas zu ändern. Zu jedem Mangel muss er ein konkretes Szenario nennen, in dem etwas bricht."
+    },
+    {
+      "title": "Der Störer",
+      "text": "Er schreibt feindselige Tests und spielt den eiligen, den ungeschickten und den böswilligen Nutzer."
+    },
+    {
+      "title": "Der Tester",
+      "text": "Er öffnet die Anwendung, geht den Ablauf durch, prüft die Datenbank und berichtet, was er gesehen hat."
+    }
+  ],
+  "years": {
+    "2024": "Noch im Studium lerne ich Flutter an einer echten App mit echten Nutzern.",
+    "2025": "Ich schließe die Epitech ab und bringe meine ersten Websites online. Dabei merke ich, dass online sein nicht reicht: Man muss auch gefunden werden. Le Carnet en Ligne wird mein Hauptprojekt.",
+    "2026": "Ich starte mehr eigene Vorhaben: native Apps, Werkzeuge für mich selbst, Onlineshops. Le Carnet en Ligne und die ausgelieferten Websites laufen nebenher weiter."
+  },
+  "service": {
+    "quote": "Kostenloses Angebot anfordern",
+    "faqTitle": "Ihre Fragen",
+    "priceRange": "{min} € bis {max} €",
+    "examples": "Beispiele: ",
+    "related": "Passende Seiten",
+    "before": "Vorher",
+    "after": "Nachher"
+  },
+  "offers": [
+    {
+      "title": "Firmenwebsite",
+      "description": "5 bis 15 Seiten, die Ihre Arbeit zeigen und Anfragen bringen.",
+      "delay": "3 bis 6 Wochen"
+    },
+    {
+      "title": "Onlineshop",
+      "description": "Ein Shop mit Katalog, Warenkorb und Bezahlung, angebunden an Shopify oder Stripe.",
+      "delay": "4 bis 8 Wochen"
+    },
+    {
+      "title": "Website-Relaunch",
+      "description": "Die Website wird neu gebaut und jede alte Adresse weitergeleitet, damit Ihre Google-Positionen erhalten bleiben.",
+      "delay": ""
+    },
+    {
+      "title": "Webanwendung",
+      "description": "Benutzerkonten, Dashboard, Datenbank: ein Werkzeug für Ihre Kunden oder Ihr Team.",
+      "delay": "3 bis 6 Monate"
+    }
+  ],
+  "appOffers": [
+    {
+      "title": "Einfache App",
+      "description": "Wenige Ansichten, ohne Konten und ohne gemeinsame Daten."
+    },
+    {
+      "title": "App mit Konten",
+      "description": "Nutzer, gemeinsame Daten und Benachrichtigungen."
+    },
+    {
+      "title": "Komplette App",
+      "description": "Bezahlung, Verwaltungsbereich und Regeln, die zu Ihrem Betrieb passen."
+    }
+  ],
+  "floors": {
+    "legend": "Material wählen",
+    "tile": "Alte Fliesen",
+    "concrete": "Gegossener Beton",
+    "gravel": "Waschbeton",
+    "alt": "Terrasse in einem 3D-Modell, Material: {name}"
+  },
+  "objects": {
+    "padlock": "Ein Mechanismus",
+    "release": "Ein Knopf",
+    "critic": "Ein Roboter",
+    "press": "Knopf drücken"
+  },
+  "project": {
+    "alt": "Vorschau: {name}",
+    "visit": "Website besuchen",
+    "beforeAlt": "Frühere Version der Website {name}",
+    "beforeCaption": "Die Website vor der letzten Neugestaltung.",
+    "newer": "Neueres Projekt",
+    "older": "Älteres Projekt",
+    "others": "Weitere Projekte"
+  },
+  "projectsPage": {
+    "metaTitle": "Projekte nach Jahren | Louis de Caumont",
+    "metaDescription": "Alle Projekte seit 2024, Jahr für Jahr: Websites, Shops, Apps und 3D. Warum es jedes gibt, was ich daran gemacht habe und was dabei schwierig war.",
+    "title": "Meine Projekte, Jahr für Jahr",
+    "text": "Websites, Shops, Apps und Werkzeuge. Jede Seite erzählt, warum es das Projekt gibt und was ich daran gemacht habe.",
+    "jump": "Zu einem Jahr springen"
+  },
+  "blogPage": {
+    "metaTitle": "Blog: Webentwicklung, Kosten, SEO | Louis de Caumont",
+    "metaDescription": "Praktische Ratgeber zu Website-Kosten, Relaunch, Next.js, Ladezeit und SEO, von einem freiberuflichen Entwickler für Unternehmerinnen und Unternehmer.",
+    "title": "Blog: Webentwicklung, Kosten und SEO",
+    "text": "Praktische Ratgeber für alle, die ein Unternehmen führen und gute technische Entscheidungen treffen wollen."
+  },
+  "post": {
+    "back": "Zurück zum Blog",
+    "by": "Von",
+    "minutes": "{n} Min. Lesezeit",
+    "next": "Als Nächstes lesen",
+    "faqTitle": "Häufige Fragen",
+    "photoBy": "Foto von",
+    "photoOn": "auf",
+    "ctaTitle": "Haben Sie ein Projekt im Kopf?",
+    "ctaText": "Ich baue individuelle Websites, die schnell laden und gefunden werden.",
+    "ctaButton": "Erzählen Sie mir von Ihrem Projekt",
+    "authorLabel": "Über den Autor",
+    "authorAlt": "Louis de Caumont, freiberuflicher Webentwickler in Lyon",
+    "authorLink": "Werdegang und Arbeitsweise ansehen",
+    "table": "Vergleichstabelle"
+  },
+  "contactPage": {
+    "metaTitle": "Kontakt zu Louis de Caumont, freier Webentwickler",
+    "metaDescription": "Beschreiben Sie Ihr Projekt für Website, Shop oder App. Antwort innerhalb von 48 Stunden, das Angebot ist kostenlos.",
+    "title": "Arbeiten wir zusammen",
+    "text": "Antwort innerhalb von 48 Stunden, das Angebot ist kostenlos.",
+    "name": "Name",
+    "namePlaceholder": "Ihr Name",
+    "email": "E-Mail",
+    "emailPlaceholder": "sie@beispiel.de",
+    "subject": "Betreff",
+    "subjectPlaceholder": "Worum geht es?",
+    "message": "Nachricht",
+    "messagePlaceholder": "Beschreiben Sie Ihr Projekt, Ihren Bedarf und Ihren Zeitplan ...",
+    "send": "Nachricht senden",
+    "sending": "Wird gesendet ...",
+    "success": "Nachricht gesendet. Ich melde mich innerhalb von 48 Stunden.",
+    "missing": "Bitte füllen Sie alle Felder aus.",
+    "failure": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "unavailable": "Das Formular ist nicht eingerichtet.",
+    "phone": "Telefon",
+    "location": "Standort",
+    "availability": "Antwortzeit",
+    "delay": "Innerhalb von 48 Std.",
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      {
+        "question": "Wie läuft ein erstes Gespräch ab?",
+        "answer": "Ein Anruf von 30 Minuten, kostenlos und unverbindlich."
+      },
+      {
+        "question": "Wie lange dauert ein Projekt?",
+        "answer": "3 bis 6 Wochen für eine Firmenwebsite, 4 bis 8 für einen Onlineshop, 3 bis 6 Monate für eine Webanwendung."
+      },
+      {
+        "question": "Was ist im Preis enthalten?",
+        "answer": "Design, Entwicklung, Tests, Veröffentlichung, technisches SEO und Schulung. Die Wartung ist freiwillig."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Diese Seite gibt es nicht",
+    "text": "Vielleicht hat sich die Adresse geändert.",
+    "home": "Zurück zur Startseite"
+  }
+}

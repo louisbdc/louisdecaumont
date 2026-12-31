@@ -1,0 +1,197 @@
+{
+  "slugs": { "projects": "proyectos", "contact": "contacto" },
+  "nav": {
+    "projects": "Proyectos",
+    "method": "Método",
+    "about": "Sobre mí",
+    "website": "Páginas web",
+    "modelling": "Modelado 3D",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "main": "Menú principal",
+    "open": "Abrir menú",
+    "close": "Cerrar menú",
+    "skip": "Saltar al contenido principal",
+    "home": "Inicio",
+    "breadcrumb": "Ruta de navegación"
+  },
+  "footer": {
+    "tagline": "Desarrollador web y móvil freelance en Lyon, Francia.",
+    "site": "Sitio",
+    "services": "Servicios",
+    "posts": "Últimos artículos",
+    "legal": "Aviso legal",
+    "privacy": "Privacidad",
+    "terms": "Condiciones",
+    "cookies": "Configurar cookies",
+    "languages": "Idiomas"
+  },
+  "services": {
+    "creation-site-internet-lyon": "Diseño web a medida",
+    "modelisation-3d": "Modelado y animación 3D",
+    "configurateur-3d": "Configurador 3D de productos",
+    "modelisation-3d-maison": "Modelos 3D de casas",
+    "visite-virtuelle-immobilier": "Tour virtual inmobiliario",
+    "site-internet-architecte": "Páginas web para arquitectos",
+    "services/site-web-3d": "Páginas web en 3D",
+    "services/developpeur-shopify": "Desarrollador Shopify",
+    "services/application-mobile": "Desarrollo de apps móviles",
+    "services/application-web-sur-mesure": "Aplicaciones web y MVP",
+    "services/refonte-site-internet": "Rediseño web"
+  },
+  "cookies": {
+    "text": "Este sitio usa Google Analytics para medir su audiencia. No se instala ninguna cookie publicitaria.",
+    "more": "Política de privacidad",
+    "refuse": "Rechazar",
+    "accept": "Aceptar"
+  },
+  "identity": "Louis de Caumont es un desarrollador web y móvil freelance de Lyon, Francia, en activo desde 2024. Crea páginas web, tiendas online, apps móviles y 3D interactivo para la web. Trabaja para autónomos, oficios y pequeñas empresas, en Lyon y a distancia. Está titulado por Epitech Lyon (cinco años de estudios, nivel RNCP 7).",
+  "jobTitle": "Desarrollador web y móvil freelance",
+  "home": {
+    "metaTitle": "Louis de Caumont, desarrollador web y móvil freelance",
+    "metaDescription": "Desarrollador web y móvil freelance en Lyon, Francia. Webs, tiendas online, apps y 3D interactivo: por qué existe cada proyecto y qué hice en él.",
+    "title": "Louis de Caumont, desarrollador web y móvil",
+    "text": "Creo páginas web, tiendas y apps. Aquí cuento por qué existe cada una y qué hubo que resolver.",
+    "seeProjects": "Ver mis proyectos",
+    "contactMe": "Escríbeme",
+    "portraitAlt": "Retrato de Louis de Caumont en la pantalla de un iPhone",
+    "introLabel": "Presentación",
+    "enter": "Entrar en el sitio",
+    "orScroll": "o baja con el ratón",
+    "selectedTitle": "Algunos proyectos para empezar",
+    "allProjects": "Ver todos los proyectos, año por año",
+    "servicesTitle": "Lo que puedo crear para ti",
+    "allServices": "Ver todos los servicios",
+    "journeyTitle": "Cómo he llegado hasta aquí",
+    "projectsOf": "Proyectos de {year}",
+    "methodTitle": "La IA escribe rápido. Mi trabajo es asegurarme de que acierta.",
+    "methodText": "Desarrollo con agentes de IA sujetos a reglas escritas. El código sensible pasa por tres revisores.",
+    "methodEnd": "Y nada se publica sin una decisión humana.",
+    "methodButton": "Ver mi método",
+    "blogTitle": "Últimos artículos",
+    "allPosts": "Todos los artículos",
+    "contactTitle": "¿Tienes un proyecto en mente?",
+    "contactText": "Cuéntame qué quieres crear, aunque todavía no lo tengas claro. Respondo en 48 horas.",
+    "contactButton": "Describe tu proyecto",
+    "faq": [
+      { "question": "¿Cuánto cuesta un desarrollador web freelance?", "answer": "Conmigo, una web de empresa a medida cuesta de 3.000 € a 8.000 €, una tienda online de 8.000 € a 25.000 € y una aplicación web de 10.000 € a 40.000 €. El presupuesto es gratis y su precio es cerrado." },
+      { "question": "¿Cuánto cuesta crear una app?", "answer": "De 5.000 € a 12.000 € una app sencilla, de 12.000 € a 30.000 € con cuentas y datos compartidos, y hasta 60.000 € con pagos y panel de administración." },
+      { "question": "¿Cuánto se tarda en crear una página web?", "answer": "De 3 a 6 semanas una web de empresa, de 4 a 8 semanas una tienda online, de 3 a 6 meses una aplicación web." },
+      { "question": "¿Freelance o agencia web?", "answer": "Una agencia encaja en un proyecto grande que necesita varios perfiles a la vez. Con un freelance hablas con la persona que escribe el código, y tu presupuesto va a la web." },
+      { "question": "¿Web a medida o WordPress?", "answer": "WordPress sirve para muchas webs y se aprende rápido. Una web a medida carga antes, pide menos actualizaciones y se adapta a necesidades concretas. Si WordPress te conviene más, te lo diré." },
+      { "question": "¿Podemos trabajar a distancia?", "answer": "Sí. Estoy en Lyon, Francia, y trabajo a distancia, con una videollamada cada semana. Sigues los avances en una dirección privada que se actualiza continuamente." },
+      { "question": "¿Qué pasa después de la publicación?", "answer": "Se incluyen una hora de formación y 30 días de garantía de correcciones. Después hay un plan de mantenimiento mensual, que es opcional." }
+    ]
+  },
+  "reviewers": [
+    { "title": "El crítico", "text": "Lee sin cambiar nada. Por cada fallo debe dar un caso concreto en el que algo se rompe." },
+    { "title": "El saboteador", "text": "Escribe pruebas hostiles y hace de usuario con prisa, torpe o malintencionado." },
+    { "title": "El probador", "text": "Abre la aplicación, sigue el recorrido, comprueba la base de datos y cuenta lo que ha visto." }
+  ],
+  "years": {
+    "2024": "Todavía estudiante, aprendo Flutter en una aplicación real con usuarios reales.",
+    "2025": "Termino Epitech y publico mis primeras webs. Descubro que estar en internet no basta: también tienen que encontrarte. Le Carnet en Ligne pasa a ser mi proyecto principal.",
+    "2026": "Lanzo más cosas propias: apps nativas, herramientas para mi uso, tiendas online. Le Carnet en Ligne y las webs ya entregadas siguen en paralelo."
+  },
+  "service": {
+    "quote": "Pide presupuesto gratis",
+    "faqTitle": "Tus preguntas",
+    "priceRange": "De {min} € a {max} €",
+    "examples": "Ejemplos: ",
+    "related": "Páginas relacionadas",
+    "before": "Antes",
+    "after": "Después"
+  },
+  "offers": [
+    { "title": "Web de empresa", "description": "De 5 a 15 páginas para presentar tu actividad y recibir contactos.", "delay": "De 3 a 6 semanas" },
+    { "title": "Tienda online", "description": "Una tienda con catálogo, cesta y pago, conectada a Shopify o Stripe.", "delay": "De 4 a 8 semanas" },
+    { "title": "Rediseño web", "description": "Se rehace la web y se redirige cada dirección antigua, para conservar el posicionamiento ganado.", "delay": "" },
+    { "title": "Aplicación web", "description": "Cuentas, panel de control, base de datos: una herramienta para tus clientes o tu equipo.", "delay": "De 3 a 6 meses" }
+  ],
+  "appOffers": [
+    { "title": "App sencilla", "description": "Pocas pantallas, sin cuentas ni datos compartidos." },
+    { "title": "App con cuentas", "description": "Usuarios, datos compartidos y notificaciones." },
+    { "title": "App completa", "description": "Pagos, panel de administración y reglas propias de tu negocio." }
+  ],
+  "floors": {
+    "legend": "Elige un material",
+    "tile": "Baldosas antiguas",
+    "concrete": "Hormigón vertido",
+    "gravel": "Árido visto",
+    "alt": "Terraza en un modelo 3D, material: {name}"
+  },
+  "objects": { "padlock": "Un mecanismo", "release": "Un botón", "critic": "Un robot", "press": "Pulsa el botón" },
+  "project": {
+    "alt": "Vista previa: {name}",
+    "visit": "Visitar la web",
+    "beforeAlt": "Versión anterior de la web de {name}",
+    "beforeCaption": "La web antes de su último rediseño.",
+    "newer": "Proyecto más reciente",
+    "older": "Proyecto más antiguo",
+    "others": "Otros proyectos"
+  },
+  "projectsPage": {
+    "metaTitle": "Proyectos, año por año | Louis de Caumont",
+    "metaDescription": "Todos los proyectos desde 2024, año por año: webs, tiendas, apps y 3D. Por qué existe cada uno, qué hice en él y qué fue difícil.",
+    "title": "Mis proyectos, año por año",
+    "text": "Webs, tiendas, apps y herramientas. Cada página cuenta por qué existe el proyecto y qué hice en él.",
+    "jump": "Ir a un año"
+  },
+  "blogPage": {
+    "metaTitle": "Blog: desarrollo web, precios y SEO | Louis de Caumont",
+    "metaDescription": "Guías prácticas sobre el precio de una web, rediseños, Next.js, velocidad y SEO, escritas por un desarrollador freelance para dueños de empresa.",
+    "title": "Blog: desarrollo web, precios y SEO",
+    "text": "Guías prácticas para quien dirige una empresa y quiere decidir bien en lo técnico."
+  },
+  "post": {
+    "back": "Volver al blog",
+    "by": "Por",
+    "minutes": "{n} min de lectura",
+    "next": "Sigue leyendo",
+    "faqTitle": "Preguntas frecuentes",
+    "photoBy": "Foto de",
+    "photoOn": "en",
+    "ctaTitle": "¿Tienes un proyecto en mente?",
+    "ctaText": "Creo webs a medida que cargan rápido y que la gente puede encontrar.",
+    "ctaButton": "Cuéntame tu proyecto",
+    "authorLabel": "Sobre el autor",
+    "authorAlt": "Louis de Caumont, desarrollador web freelance en Lyon",
+    "authorLink": "Ver mi trayectoria y mi método",
+    "table": "Tabla comparativa"
+  },
+  "contactPage": {
+    "metaTitle": "Contacto: Louis de Caumont, desarrollador web freelance",
+    "metaDescription": "Describe tu proyecto de página web, tienda online o app. Respuesta en 48 horas y presupuesto gratis.",
+    "title": "Trabajemos juntos",
+    "text": "Respuesta en 48 horas y presupuesto gratis.",
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "tu@ejemplo.com",
+    "subject": "Asunto",
+    "subjectPlaceholder": "¿De qué se trata?",
+    "message": "Mensaje",
+    "messagePlaceholder": "Describe tu proyecto, lo que necesitas y tus plazos...",
+    "send": "Enviar mensaje",
+    "sending": "Enviando...",
+    "success": "Mensaje enviado. Te responderé en 48 horas.",
+    "missing": "Rellena todos los campos.",
+    "failure": "Algo ha fallado. Vuelve a intentarlo.",
+    "unavailable": "El formulario no está configurado.",
+    "phone": "Teléfono",
+    "location": "Ubicación",
+    "availability": "Plazo de respuesta",
+    "delay": "En 48 h",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      { "question": "¿Cómo es la primera conversación?", "answer": "Una llamada de 30 minutos, gratis y sin compromiso." },
+      { "question": "¿Cuánto dura un proyecto?", "answer": "De 3 a 6 semanas una web de empresa, de 4 a 8 una tienda online, de 3 a 6 meses una aplicación web." },
+      { "question": "¿Qué incluye el precio?", "answer": "Diseño, desarrollo, pruebas, publicación, SEO técnico y formación. El mantenimiento es opcional." }
+    ]
+  },
+  "notFound": {
+    "title": "Esta página no existe",
+    "text": "Puede que la dirección haya cambiado.",
+    "home": "Volver al inicio"
+  }
+}

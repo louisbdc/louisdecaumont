@@ -1,0 +1,129 @@
+---
+slug: "nextjs-vs-wordpress"
+title: "Next.js vs WordPress: la guía de 2026"
+seoTitle: "Next.js vs WordPress: comparativa 2026"
+description: "Comparativa Next.js vs WordPress: rendimiento, SEO, seguridad y coste a tres años. Una guía para elegir la solución adecuada para tu página web."
+keywords: ["next.js vs wordpress", "alternativa a wordpress", "comparativa wordpress", "web rápida para empresas"]
+coverAlt: "Arquitectura moderna en grises con fuerte contraste, imagen de los dos enfoques de Next.js y WordPress"
+faq:
+  - question: "¿Next.js es gratis?"
+    answer: "Sí, es de código abierto y el alojamiento en Vercel es gratis para uso personal y de pago para una empresa (20 USD al mes). El coste está en el desarrollo, no en la tecnología."
+  - question: "¿Se puede pasar de WordPress a Next.js?"
+    answer: "Sí. El contenido se exporta y se reorganiza. Suele llevar de tres a ocho semanas según el tamaño."
+  - question: "¿WordPress está muerto?"
+    answer: "No. Sigue siendo válido para blogs, medios y pequeñas tiendas. Cuando importan la velocidad y la seguridad, alternativas como Next.js ganan terreno."
+  - question: "¿Hace falta un programador para mantener Next.js?"
+    answer: "Para cambiar contenidos se puede conectar un gestor headless como Strapi o Sanity: editas en una interfaz visual y la web se actualiza sola."
+  - question: "¿Next.js es bueno para el SEO?"
+    answer: "Muy bueno. Renderiza en servidor o genera páginas estáticas, así que Google recibe el HTML completo. Metadatos, sitemap y datos estructurados van integrados."
+  - question: "¿Cuánto tarda en cargar cada una?"
+    answer: "Depende de cada web. Una web a medida en Next.js suele ser más rápida que un WordPress cargado de plugins, porque sirve páginas ya preparadas sin consultar la base de datos."
+  - question: "¿WordPress es menos seguro?"
+    answer: "Es un blanco muy frecuente y tiene más puntos débiles: plugins, base de datos y acceso de administración público."
+  - question: "¿Cuál es más caro?"
+    answer: "WordPress cuesta de 3.000 a 8.000 € al principio y de 1.000 a 2.500 € al año. Una web corporativa a medida en Next.js, de 3.000 a 8.000 € y poco después. A tres años los rangos se solapan."
+  - question: "¿Puedo usar WordPress como gestor con Next.js?"
+    answer: "Sí, es el WordPress headless: WordPress gestiona el contenido y Next.js lo muestra."
+  - question: "¿Next.js sirve para una tienda online?"
+    answer: "Sí. Se conecta con Shopify, Stripe o Snipcart, y la velocidad ayuda a convertir."
+---
+
+En el duelo Next.js vs WordPress, WordPress conviene si publicas a menudo y el presupuesto es corto. Next.js, si pesan más la velocidad, la seguridad y un diseño a medida. El primero cuesta menos al principio y el segundo pide menos mantenimiento.
+
+WordPress mueve una parte muy grande de la web y es una buena herramienta. No es la mejor para todos. Yo programo en Next.js a diario y también he trabajado con WordPress.
+
+## Qué es cada uno
+
+**WordPress** es un gestor de contenidos creado en 2003. Permite montar webs con una interfaz visual, temas y plugins, sin programar.
+
+**Next.js** es un framework sobre React creado por Vercel en 2016. Hay que escribir código, a cambio de un control total sobre rendimiento y arquitectura.
+
+WordPress es un producto terminado que personalizas. Next.js es una herramienta para construir un producto a medida.
+
+## Rendimiento
+
+Cuanto más tarda en cargar una página, más visitas se van antes de verla.
+
+### WordPress
+
+Sin plugins es razonablemente rápido, pero nadie lo usa así. Una web típica carga un tema con mucho CSS sin usar, numerosos plugins, consultas PHP en cada visita y una base de datos MySQL. Sin optimizar, tarda varios segundos y su [lentitud](/blog/pourquoi-mon-site-est-lent) se nota. Un plugin de caché ayuda, pero es un parche.
+
+### Next.js
+
+Genera páginas estáticas o las prepara en el servidor. No consulta la base de datos en cada visita, carga solo el JavaScript necesario, optimiza las imágenes y distribuye el contenido por CDN. Con este enfoque, mi objetivo es superar 90 en Lighthouse.
+
+| Criterio | WordPress con plugins | Next.js a medida |
+|---|---|---|
+| Tiempo de carga | A menudo lento | Rápido |
+| Puntuación Lighthouse | Media | Alta |
+| Peso de página | Pesado | Ligero |
+| Peticiones | Muchas | Pocas |
+
+## SEO
+
+**WordPress** posiciona bien con plugins como Yoast o Rank Math. Cada uno añade código, no hay renderizado moderno de serie, las [Core Web Vitals](/blog/core-web-vitals-2026) sufren y la estructura depende del tema.
+
+**Next.js** lo trae integrado: HTML completo para Google, metadatos propios en cada página, datos estructurados, sitemap y robots.txt automáticos.
+
+En la web de [Joconde Retraite](https://www.joconderetraite.com/), cada página tiene sus metadatos, datos estructurados y URL limpia, sin plugins.
+
+## Seguridad
+
+WordPress es, con diferencia, un blanco habitual de los ataques. Las vías habituales son plugins sin actualizar, temas mal programados, base de datos expuesta y ataques de fuerza bruta a `/wp-admin`. Exige actualizaciones semanales, vigilancia y copias de seguridad.
+
+Una web estática en Next.js no tiene base de datos expuesta, ni panel público, ni plugins. Ningún sistema es invulnerable, y hay que proteger las API y las variables de entorno. Vercel añade HTTPS y protección frente a ataques DDoS.
+
+## Coste a tres años
+
+| Partida | WordPress | Next.js a medida |
+|---|---|---|
+| Desarrollo inicial | 3.000 a 8.000 € | 3.000 a 8.000 € |
+| Alojamiento al año | 100 a 500 € | unos 240 USD (Vercel Pro) |
+| Plugins de pago al año | 300 a 800 € | 0 € |
+| Mantenimiento al año | 500 a 1.500 € | 0 a 500 € |
+| **Total a 3 años** | **5.700 a 16.400 €** | **3.700 a 10.200 €** |
+
+Son rangos para una web corporativa. Los precios de alojamiento cambian: comprueba la tarifa del momento en la web del proveedor.
+
+A tres años **los rangos se solapan**. Cambia sobre todo el reparto: WordPress cuesta menos al empezar y sigue costando. Next.js se paga sobre todo al principio.
+
+## Capacidad de crecer
+
+**WordPress** se amplía con plugins y va bien para necesidades estándar. Se complica con funciones a medida, picos de tráfico e integraciones con CRM o ERP.
+
+**Next.js** no tiene ese techo: funciones propias, cualquier API y escalado automático. [SparkHub](https://www.sparkhub.fr/) pasó de un panel sencillo a una herramienta con analítica, usuarios y API REST sin rehacerse.
+
+## Cómo decidir
+
+### Elige WordPress si
+
+- Tu presupuesto no llega a 3.000 €
+- Quieres gestionar el contenido sin tocar código
+- Es un blog o una web sencilla
+- No necesitas funciones a medida y la velocidad no es crítica
+
+### Elige Next.js si
+
+- Quieres una web rápida y preparada para posicionar desde el primer día
+- Necesitas funciones a medida
+- La seguridad es prioritaria
+- Piensas a largo plazo
+
+| Criterio | WordPress | Next.js |
+|---|---|---|
+| Facilidad de uso | Excelente | Necesita programador |
+| Rendimiento | Medio | Excelente |
+| SEO técnico | Bueno con plugins | Excelente |
+| Riesgo de seguridad | Alto | Bajo |
+| Coste inicial | Bajo | Medio a alto |
+| Coste a 3 años | Medio a alto | Bajo a medio |
+| Crecimiento | Limitado | Muy amplio |
+| Autonomía del cliente | Alta | Variable |
+
+## Mi recomendación
+
+Si tu web es una herramienta de negocio, invierte en algo pensado para rendir. Si es un blog personal o temporal, WordPress cumple. Puedes juzgarlo tú: abre [las webs que he publicado](/projets) y mídelas con PageSpeed Insights.
+
+---
+
+**¿Quieres empezar tu proyecto?** [Escríbeme y lo hablamos](/contact).

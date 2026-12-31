@@ -1,0 +1,83 @@
+---
+slug: "werkwijze"
+title: "Werkwijze: ontwikkelen met AI-agents"
+heading: "Ontwikkelen met AI-agents"
+description: "Zo ontwikkel ik met AI-agents: zes stappen, drie controleurs, tests die de code proberen te breken en niets online zonder besluit van een mens."
+intro: "Een AI-agent zit er met evenveel overtuiging naast als dat hij gelijk heeft. Daarom heb ik er een werkwijze omheen gebouwd."
+image: "freelance"
+vignette: "team"
+related: ["a-propos", "services/application-web-sur-mesure", "creation-site-internet-lyon", "services/application-mobile"]
+contactTitle: "Wat betekent dit voor jouw site"
+contactText: "Het tempo van een klein team, één aanspreekpunt en code die van jou blijft. Beschrijf je project."
+faq:
+  - question: "Hoe verloopt ontwikkelen met AI-agents?"
+    answer: "In zes stappen: de vraag afbakenen, in taken verdelen, coderen en testen, de code laten nakijken, op het scherm controleren en live zetten. Niets gaat online zonder besluit van een mens."
+  - question: "Wie controleert code die door AI is geschreven?"
+    answer: "Andere agents die de code niet schreven: een criticus, een sloper en een tester. Wie iets schreef, ziet de fouten slecht. Dat geldt ook voor AI."
+  - question: "Hoe test je code van een AI?"
+    answer: "Met tests die de code moeten laten falen. Slaagt een test meteen, dan beschadig ik de code expres en controleer ik of de test dan faalt."
+  - question: "Welke grenzen heeft een AI-agent?"
+    answer: "Geen e-mail vanaf een ontwikkelcomputer, niets schrijven in productiegegevens zonder uitdrukkelijke vraag, en een script weigert vernielende commando's voor ze draaien."
+---
+
+## Zes stappen, van vraag tot livegang
+
+1. **De vraag afbakenen.** Wat moet veranderen, voor wie, en waaraan zien we dat het gelukt is.
+2. **In taken verdelen.** Eén vraag wordt meerdere kleine taken, elk met een eigen agent. Elke agent heeft zijn eigen tak en kopie van het project. Twee agents raken nooit tegelijk dezelfde bestanden aan.
+3. **Coderen en testen.** De agent schrijft code en tests en voert ze uit.
+4. **De code nakijken.** Andere agents, die de code niet schreven, zoeken wat niet klopt. Elke gemelde fout wordt eerst nagegaan.
+5. **Op het scherm controleren.** De echte stappen worden in de applicatie doorlopen, op computer en telefoon, ook met lege schermen en geweigerde toegang. Een pagina kan zonder foutmelding niets tonen.
+6. **Live zetten.** Niets vertrekt zonder besluit van een mens. Goedgekeurd werk gaat eerst naar een testversie.
+
+## Drie agents controleren de code
+
+| Controleur | Wat hij doet |
+|---|---|
+| De criticus | Leest mee zonder te wijzigen en geeft bij elke fout een concreet scenario waarin het misgaat |
+| De sloper | Schrijft vijandige tests en speelt de gehaaste, onhandige en kwaadwillende gebruiker |
+| De tester | Opent de applicatie, doorloopt de stappen, controleert de database en meldt wat hij zag |
+
+| Soort wijziging | Controle |
+|---|---|
+| Toegangsrechten, betaling, persoonsgegevens, e-mails, verwijderen | Alle drie |
+| Een scherm of gedrag dat verandert | Criticus en tester |
+| Een tekst of stijl | Eén keer nalezen |
+
+## Tests geschreven om de code te breken
+
+- Dubbelklik op “Opslaan”, of terug midden in een formulier.
+- Accenten, ligaturen en de twee soorten apostrofs.
+- Middernacht in Parijs, terwijl de server op wereldtijd loopt.
+- Nul resultaten, of delen door nul dat zonder fout een verkeerd getal toont.
+- Twee tabbladen op dezelfde fiche.
+- Het nummer van een andere klant, met de hand in het adres getypt.
+
+De repository van Le Carnet en Ligne telt meer dan 4.000 testbestanden. Meer dan 1.200 zijn alleen geschreven om de code te laten falen.
+
+## Wat AI-agents niet mogen
+
+- Geen e-mail vertrekt vanaf een ontwikkelcomputer, ook niet “om even te proberen”.
+- Geplande taken staan daar uit.
+- Niets wordt in productiegegevens geschreven zonder uitdrukkelijke vraag.
+- Een script weigert vernielende commando's voor ze draaien.
+- Wachtwoorden en sleutels blijven buiten de code.
+
+## Geschreven coderegels in elk project
+
+Elke repository heeft een regelbestand dat de agent leest voor hij begint. Komt er een fout in productie, dan wordt die een regel.
+
+- **Denken voor coderen.** Aannames uitspreken. Kan een vraag op twee manieren, dan vragen in plaats van stil kiezen.
+- **Het minimum dat het oplost.** Geen optie of functie waar niemand om vroeg. Is er iets eenvoudigers, dan dat voorstellen.
+- **Gerichte wijzigingen.** Alleen aanraken wat nodig is en de bestaande stijl volgen. Een fout onderweg melden, niet stiekem herstellen.
+- **Controleerbaar succes.** Een bug eerst nadoen met een test die faalt. Slaagt die test, dan is de bug opgelost.
+
+Bij [Le Carnet en Ligne](/projets/le-carnet-en-ligne) beschrijven zo'n twintig documenten elke functie: waar de code staat, hoe ze werkt en welke valkuilen er zijn. Verandert de functie, dan verandert het document dezelfde dag.
+
+## Vier projecten zo ontwikkeld
+
+<Projects names="vauvel, oya, sparkhub, multi-gmail" />
+
+- Bij Vauvel richt een pagina zich op één zoekvraag in Google, en twee pagina's nooit op dezelfde. Is een artikeltitel te lang, dan weigert de site te bouwen.
+- Bij OYA delen webshop en verzendtool bestanden voor prijzen, producten en betaling. Wijken ze af, dan stopt de uitrol.
+- In SparkHub leest Claude de verzoeken en schermafbeeldingen. Een verzoek gaat pas naar controle als de oplossing bewezen is.
+- Multi-Gmail maakte ik omdat ik het miste: het geeft Claude toegang tot meerdere mailboxen, elk met een eigen machtigingsniveau.

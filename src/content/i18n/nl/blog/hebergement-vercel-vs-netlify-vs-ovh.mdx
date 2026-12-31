@@ -1,0 +1,161 @@
+---
+slug: "hosting-vercel-netlify-ovh"
+title: "Website hosting in 2026: Vercel, Netlify of OVH?"
+seoTitle: "Vercel, Netlify of OVH: hosting vergeleken"
+description: "Vercel, Netlify en OVH vergeleken voor je website in 2026: snelheid, prijs, gemak en opslag in Europa. Zo kies je de hosting die bij je project past."
+keywords: ["website hosting", "vercel vs netlify", "next.js hosting", "wordpress hosting"]
+coverAlt: "Twee moderne gebouwen van zwart en wit glas tegenover elkaar, als beeld van de keuze tussen hostingbedrijven"
+faq:
+  - question: "Wat is de beste hosting voor een Next.js-site?"
+    answer: "Vercel, vanwege het gemak en de ingebouwde optimalisatie: het bedrijf maakt Next.js zelf. Netlify is een sterk alternatief. OVH kan passen als je de server volledig zelf wilt beheren, maar vraagt handmatige instelling."
+  - question: "Is Vercel gratis?"
+    answer: "Ja, voor persoonlijk of niet-commercieel gebruik: dat is de voorwaarde van het gratis Hobby-pakket, met 100 GB dataverkeer en 100 GB-uur serverless rekenkracht per maand. Een bedrijfssite heeft Pro nodig, 20 dollar per maand, genoeg voor de meeste zakelijke sites."
+  - question: "Moeten mijn gegevens in Nederland staan voor de AVG?"
+    answer: "Niet per se. De AVG eist bescherming van persoonsgegevens, niet opslag in een bepaald land. Vercel en Netlify kunnen in een Europese regio draaien, wat meestal volstaat. In sterk gereguleerde sectoren kunnen strengere eisen gelden, controleer die."
+  - question: "Wat is het verschil tussen Vercel en Netlify?"
+    answer: "Vercel is afgestemd op Next.js en React. Netlify is breder en werkt goed met allerlei frameworks, en heeft een toegankelijke interface. Voor Next.js kies ik Vercel, voor statische sites met andere frameworks is Netlify sterk."
+  - question: "Kan OVH een Next.js-site hosten?"
+    answer: "Ja, op een VPS of eigen server waarop je zelf Node.js, PM2 en Nginx installeert. Dat geeft volledige controle, maar begin er niet aan zonder DevOps-ervaring."
+  - question: "Welke hosting voor een WordPress-blog?"
+    answer: "OVH of Cloudways. Vercel en Netlify zijn niet geschikt omdat ze geen PHP ondersteunen. WP Engine en Kinsta zijn de luxe keuzes, voor € 30 tot € 200 per maand."
+  - question: "Wat kost hosting voor een zakelijke website?"
+    answer: "Ongeveer 240 dollar per jaar voor Next.js op Vercel Pro, € 50 tot € 500 voor WordPress bij een snel pakket en € 600 tot € 3.000 voor een drukke webshop of SaaS."
+  - question: "Moet ik apart voor een CDN betalen?"
+    answer: "Meestal niet. Vercel en Netlify leveren een wereldwijd CDN mee. Bij klassieke hosting voeg je Cloudflare toe (voor de meeste sites gratis) of Bunny CDN (€ 1 tot € 10 per maand)."
+---
+
+Voor een site in Next.js is Vercel de eenvoudigste website hosting. Netlify past goed bij statische sites. OVH is logisch als je WordPress gebruikt of bij een Europese host met Franse datacenters wilt zitten.
+
+Je keuze bepaalt de snelheid, de veiligheid en de tijd die je kwijt bent aan onderhoud.
+
+## Vergelijking in het kort
+
+| Criterium | Vercel | Netlify | OVH |
+|---|---|---|---|
+| Soort | Platform voor Next.js | Platform voor veel frameworks | Gedeeld, VPS of eigen server |
+| Instapprijs | Gratis (niet-commercieel) | Gratis | Vanaf € 4 per maand |
+| Pro | 20 dollar per maand | 19 dollar per maand | € 30 tot € 200 per maand |
+| Past bij | Next.js, React | Diverse frameworks | WordPress, maatwerk |
+| Snelheid | Zeer goed | Zeer goed | Matig (gedeeld) tot zeer goed (eigen server) |
+| Gemak | Zeer makkelijk | Zeer makkelijk | Zelf instellen |
+| CDN inbegrepen | Ja | Ja | Cloudflare toevoegen |
+| Opslag in de EU | Ja (Frankfurt) | Ja (Frankfurt) | Ja (Roubaix, Straatsburg) |
+| Automatisch bouwen vanuit Git | Ja | Ja | Zelf instellen |
+
+Prijzen en limieten veranderen. Controleer het actuele tarief bij de hostingpartij.
+
+## Vercel: de standaard voor Next.js
+
+### Sterke punten
+
+- **Gemaakt voor Next.js.** Afbeeldingsoptimalisatie, ISR, edge functions en middleware werken zonder instellingen.
+- **Snel wereldwijd.** Regio’s over de hele wereld, een CDN en automatische SSL-certificaten.
+- **Eenvoudig publiceren.** Koppel GitHub en elke commit wordt gebouwd en online gezet, met een voorbeeldlink per pull request en terugdraaien in één klik.
+- **Ruim gratis pakket** voor persoonlijke projecten. Het is [alleen bedoeld voor niet-commercieel gebruik](https://vercel.com/legal/terms).
+
+### Zwakke punten
+
+- Vue, Svelte en Astro werken, maar met minder optimalisatie
+- Geen PHP, dus geen WordPress
+- Betalen naar verbruik kan verrassen bij een drukke, slecht afgestelde site
+- Ondersteuning in het Engels
+
+**Voor wie:** Next.js- en React-sites, startups zonder eigen serverbeheer, projecten die moeten meeschalen en headless webshops (bijvoorbeeld met de Shopify Storefront API).
+
+### Pakketten
+
+- **Hobby (gratis, niet-commercieel):** 100 GB verkeer, 100 GB-uur functies, 1 build tegelijk, geen ondersteuning
+- **Pro (20 dollar per maand):** 1 TB verkeer, 1.000 GB-uur, 12 builds tegelijk, hulp per e-mail
+- **Enterprise (op offerte):** 99,99 % SLA, eigen ondersteuning, vanaf 1.200 dollar per maand
+
+## Netlify: het veelzijdige alternatief
+
+### Sterke punten
+
+- Werkt met Next.js, Vue, Svelte, Astro, Hugo, Jekyll en Gatsby
+- Ingebouwd inloggen (Netlify Identity) en serverless functies
+- Heldere interface, ook voor niet-technische teams, met slepen of via Git
+- HTML-formulieren worden zonder backend verzameld en gemaild
+
+### Zwakke punten
+
+- Bij Next.js is Vercel vaak sneller
+- Pro kost ongeveer evenveel, met minder Next.js-optimalisatie
+- Kleinere community, minder koppelingen en sjablonen
+
+**Voor wie:** sites met andere frameworks, projecten met veel formulieren en zuivere Jamstack-sites.
+
+### Pakketten
+
+- **Starter (gratis):** 100 GB verkeer, 300 bouwminuten, 1 gelijktijdige functie
+- **Pro (19 dollar per maand):** 400 GB verkeer, 1.000 bouwminuten, 10 gelijktijdige functies, hulp per e-mail
+- **Enterprise (op offerte):** vanaf 1.500 dollar per maand
+
+## OVH: de Europese klassieker
+
+### Sterke punten
+
+- Datacenters in Roubaix, Straatsburg en Gravelines
+- Van gedeelde hosting voor € 4 tot een eigen server voor € 200 per maand, plus VPS en cloud
+- Volledige controle mogelijk bij zware eisen
+
+### Zwakke punten
+
+- Goedkope gedeelde pakketten (€ 4 tot € 8) zijn traag, met een lange servertijd. Goed voor een persoonlijk blog, niet voor een bedrijf.
+- Next.js moet je zelf op een VPS installeren
+- Geen CDN inbegrepen
+- De beheeromgeving voelt verouderd
+
+**Voor wie:** WordPress, webshops met veel opslag en bedrijven met speciale wensen, zoals een eigen firewall of vast IP-adres.
+
+### Pakketten
+
+- **Web Starter (€ 4 per maand):** 250 GB opslag, onbeperkt sites, gedeeld
+- **Performance (€ 12 per maand):** deels eigen capaciteit, sneller
+- **VPS (€ 10 tot € 100 per maand):** virtuele server
+- **Bare Metal (€ 100 tot meer dan € 500 per maand):** eigen fysieke server
+
+## Zo kies je
+
+- **Next.js of React:** Vercel. In 5 minuten ingesteld via GitHub. Pro volstaat voor de meeste zakelijke projecten.
+- **Vue, Svelte of Astro:** Netlify.
+- **WordPress:** OVH Performance, Cloudways (beheerde cloud op AWS, GCP of DigitalOcean), of WP Engine en Kinsta bij veel bezoek.
+- **Zware maatwerkeisen:** een eigen OVH-server of een cloud zoals AWS, GCP of Azure.
+
+Twijfel je? [In een gratis gesprek van 30 minuten](/contact) bepalen we de beste keuze voor jouw techniek en eisen.
+
+## Vier voorbeeldsituaties
+
+| Situatie | Advies | Kosten per jaar |
+|---|---|---|
+| Freelancer met een portfolio in Next.js | Vercel Pro (een portfolio dat klanten zoekt is commercieel gebruik), domein via Cloudflare of OVH | ongeveer 240 dollar plus het domein |
+| Mkb-bedrijf vernieuwt een WordPress-site | OVH Performance of Cloudways | € 100 tot € 300 |
+| SaaS-startup met Next.js, PostgreSQL en Stripe | Vercel Pro met Supabase of Railway | € 600 tot € 1.500 in het eerste jaar |
+| Headless webshop | Vercel Pro, Shopify voor producten en bestellingen, Stripe of Mollie voor betalen | € 600 tot € 6.000 |
+
+## Kosten over drie jaar
+
+| Combinatie | Start | Terugkerend | Onderhoud per jaar |
+|---|---|---|---|
+| Vercel Pro met Next.js | € 0 | ongeveer 240 dollar | € 0 |
+| Netlify met Astro | € 0 | € 0 tot € 228 | € 0 |
+| OVH met WordPress | € 4 per maand | € 50 tot € 150 | € 500 tot € 2.000 |
+| Eigen OVH-server met maatwerk | € 100 per maand | € 1.200 | € 1.000 tot € 5.000 |
+
+Zie ook [wat een website kost](/blog/combien-coute-un-site-internet) en [waarom je website traag is](/blog/pourquoi-mon-site-est-lent).
+
+## Mijn standaardkeuze
+
+Deze site draait bij Vercel. Meestal kies ik:
+
+- **Vercel** voor Next.js
+- **Een eigen OVH-server** voor zware projecten
+- **Cloudways** voor een WordPress-site die niet kan verhuizen
+
+De hostingkeuze zit in mijn offerte. Ik regel het online zetten, DNS, SSL en de koppeling met Google Analytics en Search Console.
+
+Meer over mijn aanpak lees je op [de pagina over een website laten maken](/creation-site-internet-lyon).
+
+---
+
+Start je een webproject? In een gratis gesprek van 30 minuten kiezen we de techniek en hosting die passen. [Neem contact op](/contact).

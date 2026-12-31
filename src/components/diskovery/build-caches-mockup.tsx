@@ -49,19 +49,19 @@ export function BuildCachesMockup() {
             <Trash2 size={13} />
             Tout supprimer
           </span>
-          <span className="ml-auto font-mono text-[12px] text-zinc-400">
+          <span className="ml-auto font-mono text-[12px] text-zinc-600">
             7 trouvés · 13,8 Go
           </span>
         </div>
 
         {/* Search */}
         <div className="flex items-center gap-2 border-b border-black/5 px-4 py-1.5">
-          <Search size={13} className="text-zinc-400" />
-          <span className="text-[12px] text-zinc-400">Filtrer par chemin</span>
+          <Search size={13} className="text-zinc-600" />
+          <span className="text-[12px] text-zinc-600">Filtrer par chemin</span>
         </div>
 
         {/* Table header */}
-        <div className="flex items-center border-b border-black/5 bg-[#fafafa] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-zinc-400">
+        <div className="flex items-center border-b border-black/5 bg-[#fafafa] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-zinc-600">
           <span className="flex-1">Chemin</span>
           <span className="w-32 text-right">Taille</span>
         </div>

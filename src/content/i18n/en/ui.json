@@ -1,0 +1,197 @@
+{
+  "slugs": { "projects": "projects", "contact": "contact" },
+  "nav": {
+    "projects": "Projects",
+    "method": "Method",
+    "about": "About",
+    "website": "Websites",
+    "modelling": "3D modelling",
+    "blog": "Blog",
+    "contact": "Contact",
+    "main": "Main menu",
+    "open": "Open menu",
+    "close": "Close menu",
+    "skip": "Skip to main content",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb"
+  },
+  "footer": {
+    "tagline": "Freelance web and mobile developer in Lyon, France.",
+    "site": "Site",
+    "services": "Services",
+    "posts": "Latest articles",
+    "legal": "Legal notice",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookie settings",
+    "languages": "Languages"
+  },
+  "services": {
+    "creation-site-internet-lyon": "Website development",
+    "modelisation-3d": "3D modelling and animation",
+    "configurateur-3d": "3D product configurator",
+    "modelisation-3d-maison": "3D house models",
+    "visite-virtuelle-immobilier": "3D virtual tours for property",
+    "site-internet-architecte": "Websites for architects",
+    "services/site-web-3d": "3D websites",
+    "services/developpeur-shopify": "Shopify developer",
+    "services/application-mobile": "Mobile app development",
+    "services/application-web-sur-mesure": "Web apps and MVPs",
+    "services/refonte-site-internet": "Website redesign"
+  },
+  "cookies": {
+    "text": "This site uses Google Analytics to measure its audience. No advertising cookies are set.",
+    "more": "Privacy policy",
+    "refuse": "Decline",
+    "accept": "Accept"
+  },
+  "identity": "Louis de Caumont is a freelance web and mobile developer based in Lyon, France, in business since 2024. He builds websites, online shops, mobile apps and interactive 3D for the web. He works for independent professionals, tradespeople and small businesses, in Lyon and remotely. He is a graduate of Epitech Lyon (five-year degree, RNCP level 7).",
+  "jobTitle": "Freelance web and mobile developer",
+  "home": {
+    "metaTitle": "Louis de Caumont, freelance web and mobile developer",
+    "metaDescription": "Freelance web and mobile developer in Lyon, France. Websites, online shops, apps and interactive 3D: why each project exists, and what I did on it.",
+    "title": "Louis de Caumont, freelance web and mobile developer",
+    "text": "I build websites, shops and apps. Here I explain why each one exists and what it took to solve.",
+    "seeProjects": "See my projects",
+    "contactMe": "Get in touch",
+    "portraitAlt": "Portrait of Louis de Caumont on the screen of an iPhone",
+    "introLabel": "Introduction",
+    "enter": "Enter the site",
+    "orScroll": "or scroll down",
+    "selectedTitle": "A few projects to read first",
+    "allProjects": "See every project, year by year",
+    "servicesTitle": "What I can build for you",
+    "allServices": "See all services",
+    "journeyTitle": "How I got here",
+    "projectsOf": "Projects from {year}",
+    "methodTitle": "AI writes fast. My job is to make sure it is right.",
+    "methodText": "I develop with AI agents, held to written rules. Sensitive code goes past three reviewers.",
+    "methodEnd": "And nothing goes live without a human decision.",
+    "methodButton": "See my method",
+    "blogTitle": "Latest articles",
+    "allPosts": "All articles",
+    "contactTitle": "Have a project in mind?",
+    "contactText": "Tell me what you want to build, even if it is not clear yet. I reply within 48 hours.",
+    "contactButton": "Describe your project",
+    "faq": [
+      { "question": "How much does a freelance web developer cost?", "answer": "With me, a custom business website costs €3,000 to €8,000, an online shop €8,000 to €25,000 and a web application €10,000 to €40,000. The quote is free and its price is fixed." },
+      { "question": "How much does a mobile app cost?", "answer": "€5,000 to €12,000 for a simple app, €12,000 to €30,000 with accounts and shared data, and up to €60,000 with payments and an admin area." },
+      { "question": "How long does it take to build a website?", "answer": "3 to 6 weeks for a business website, 4 to 8 weeks for an online shop, 3 to 6 months for a web application." },
+      { "question": "Freelancer or web agency?", "answer": "An agency suits a large project that needs several trades at once. With a freelancer, you talk to the person who writes the code, and your budget goes into the site." },
+      { "question": "Custom website or WordPress?", "answer": "WordPress suits many sites and is quick to learn. A custom site opens faster, needs fewer updates and adapts to particular needs. If WordPress is the better choice for you, I will say so." },
+      { "question": "Can we work together remotely?", "answer": "Yes. I am based in Lyon, France, and I work remotely, with a video call every week. You follow progress on a private address that is updated continuously." },
+      { "question": "What happens after launch?", "answer": "One hour of training and a 30-day fix guarantee are included. After that, a monthly maintenance plan is available, and it is optional." }
+    ]
+  },
+  "reviewers": [
+    { "title": "The critic", "text": "It reads without changing anything. For every flaw, it must give a concrete scenario where things break." },
+    { "title": "The breaker", "text": "It writes hostile tests and plays the user in a hurry, the clumsy one and the malicious one." },
+    { "title": "The tester", "text": "It opens the application, follows the journey, checks the database and reports what it saw." }
+  ],
+  "years": {
+    "2024": "Still a student, I learn Flutter on a real application with real users.",
+    "2025": "I finish Epitech and put my first sites online. I discover that being online is not enough: people also have to find you. Le Carnet en Ligne becomes my main project.",
+    "2026": "I launch more things of my own: native apps, tools for my own use, online shops. Le Carnet en Ligne and the sites already delivered carry on alongside."
+  },
+  "service": {
+    "quote": "Get a free quote",
+    "faqTitle": "Your questions",
+    "priceRange": "€{min} to €{max}",
+    "examples": "Examples: ",
+    "related": "Related pages",
+    "before": "Before",
+    "after": "After"
+  },
+  "offers": [
+    { "title": "Business website", "description": "5 to 15 pages to present your work and receive enquiries.", "delay": "3 to 6 weeks" },
+    { "title": "Online shop", "description": "A shop with a catalogue, basket and payment, connected to Shopify or Stripe.", "delay": "4 to 8 weeks" },
+    { "title": "Website redesign", "description": "The site is rebuilt and every old address is redirected, to keep the rankings you have earned.", "delay": "" },
+    { "title": "Web application", "description": "Accounts, dashboard, database: a tool for your customers or your team.", "delay": "3 to 6 months" }
+  ],
+  "appOffers": [
+    { "title": "Simple app", "description": "A few screens, with no accounts and no shared data." },
+    { "title": "App with accounts", "description": "Users, shared data and notifications." },
+    { "title": "Full app", "description": "Payments, an admin area and rules specific to your business." }
+  ],
+  "floors": {
+    "legend": "Choose a material",
+    "tile": "Old tiles",
+    "concrete": "Poured concrete",
+    "gravel": "Exposed aggregate",
+    "alt": "Terrace in a 3D model, material: {name}"
+  },
+  "objects": { "padlock": "A mechanism", "release": "A button", "critic": "A robot", "press": "Press the button" },
+  "project": {
+    "alt": "Preview: {name}",
+    "visit": "Visit the site",
+    "beforeAlt": "Previous version of the {name} site",
+    "beforeCaption": "The site before its latest redesign.",
+    "newer": "Newer project",
+    "older": "Older project",
+    "others": "Other projects"
+  },
+  "projectsPage": {
+    "metaTitle": "Projects, year by year | Louis de Caumont",
+    "metaDescription": "Every project since 2024, year by year: websites, shops, apps and 3D. Why each one exists, what I did on it and what was difficult.",
+    "title": "My projects, year by year",
+    "text": "Websites, shops, apps and tools. Each page tells why the project exists and what I did on it.",
+    "jump": "Go to a year"
+  },
+  "blogPage": {
+    "metaTitle": "Blog: web development, prices and SEO | Louis de Caumont",
+    "metaDescription": "Practical guides on website costs, redesigns, Next.js, speed and SEO, written by a freelance developer for business owners.",
+    "title": "Blog: web development, prices and SEO",
+    "text": "Practical guides for business owners who want to make sound technical choices."
+  },
+  "post": {
+    "back": "Back to the blog",
+    "by": "By",
+    "minutes": "{n} min read",
+    "next": "Read next",
+    "faqTitle": "Frequently asked questions",
+    "photoBy": "Photo by",
+    "photoOn": "on",
+    "ctaTitle": "Have a project in mind?",
+    "ctaText": "I build custom websites that load fast and that people can find.",
+    "ctaButton": "Tell me about your project",
+    "authorLabel": "About the author",
+    "authorAlt": "Louis de Caumont, freelance web developer in Lyon",
+    "authorLink": "See my background and method",
+    "table": "Comparison table"
+  },
+  "contactPage": {
+    "metaTitle": "Contact Louis de Caumont, freelance web developer",
+    "metaDescription": "Describe your website, shop or app project. Reply within 48 hours, free quote.",
+    "title": "Let's work together",
+    "text": "Reply within 48 hours, free quote.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "What is it about?",
+    "message": "Message",
+    "messagePlaceholder": "Describe your project, your needs, your timing...",
+    "send": "Send message",
+    "sending": "Sending...",
+    "success": "Message sent. I will get back to you within 48 hours.",
+    "missing": "Please fill in every field.",
+    "failure": "Something went wrong. Please try again.",
+    "unavailable": "The form is not configured.",
+    "phone": "Phone",
+    "location": "Location",
+    "availability": "Reply time",
+    "delay": "Within 48 h",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      { "question": "How does a first conversation work?", "answer": "A 30-minute call, free and with no obligation." },
+      { "question": "How long does a project take?", "answer": "3 to 6 weeks for a business website, 4 to 8 for an online shop, 3 to 6 months for a web application." },
+      { "question": "What does the price include?", "answer": "Design, development, testing, launch, technical SEO and training. Maintenance is optional." }
+    ]
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The address may have changed.",
+    "home": "Back to the home page"
+  }
+}

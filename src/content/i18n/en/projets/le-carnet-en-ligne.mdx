@@ -1,0 +1,23 @@
+---
+period: "Since August 2025"
+kind: "Web platform"
+reason: "Rebuilding a family directory whose PHP site had become hard to develop."
+description: "Rebuilding Le Carnet en Ligne, a private family directory: moving from PHP to Next.js, migrating genealogy data, announcements and messaging."
+---
+
+Le Carnet en Ligne is a private directory where families keep their records up to date, follow their tree and post announcements: births, engagements, weddings, deaths. It is the project I spend most time on, with more than 5,000 commits to date.
+
+## Why rebuild it
+
+I started with the mobile app in 2024. The site still ran on an old PHP server, and every new feature was expensive. Rather than pile more on top, we rebuilt: a new Node.js server, a new Next.js interface, and migration of what existed.
+
+## What I did
+
+- The directory and its search, family records and the ancestor tree.
+- Sign-up, with identity checks before access is opened.
+- Announcements, classified ads, real-time messaging and the newsletter.
+- The admin area, subscriptions and usage statistics.
+
+## The hardest part
+
+Migrating the data. The same person can appear several times, with a double first name, a surname prefix or a married name written differently. Comparing names is not enough. We had to rely on a stable genealogical identifier and handle one by one the cases that created duplicates.

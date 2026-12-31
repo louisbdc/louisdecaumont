@@ -237,7 +237,7 @@ body {
     & h1 { font-size: 2rem; }
     & p { margin-top: 1rem; font-size: 1.0625rem; }
     & h1 ~ div { margin-top: 1.25rem; }
-    & img { order: -1; width: 5.5rem; }
+    & > :last-child { order: -1; width: 5.5rem; }
   }
 }
 

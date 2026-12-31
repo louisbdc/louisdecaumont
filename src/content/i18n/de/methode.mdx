@@ -1,0 +1,92 @@
+---
+slug: "arbeitsweise"
+title: "Entwickeln mit KI-Agenten: meine Arbeitsweise"
+heading: "Entwickeln mit KI-Agenten"
+description: "Wie ich Websites und Apps mit KI-Agenten entwickle: sechs Schritte, drei Prüfinstanzen, Tests, die den Code brechen sollen, und feste Sperren."
+intro: "Ein KI-Agent irrt mit derselben Sicherheit, mit der er recht hat. Deshalb habe ich um das Entwickeln mit KI-Agenten eine Arbeitsweise gebaut."
+image: "freelance"
+vignette: "team"
+related: ["a-propos", "services/application-web-sur-mesure", "creation-site-internet-lyon", "services/application-mobile"]
+contactTitle: "Was das für Ihr Projekt bedeutet"
+contactText: "Das Tempo eines kleinen Teams, ein einziger Ansprechpartner und Code, der Ihnen gehört. Beschreiben Sie mir Ihr Vorhaben."
+faq:
+  - question: "Wer prüft den von der KI geschriebenen Code?"
+    answer: "Wer Code geschrieben hat, sieht dessen Fehler schlecht, das gilt auch für eine KI. Deshalb suchen andere Agenten nach Fehlern, und jeder gemeldete Mangel wird vor der Korrektur geprüft."
+  - question: "Geht etwas automatisch online?"
+    answer: "Nein. Nichts geht ohne die Entscheidung eines Menschen raus. Freigegebene Änderungen landen zuerst in einer Vorabversion."
+---
+
+## Sechs Schritte von der Anfrage bis online
+
+1. **Die Anfrage klären.** Was sich ändern soll, für wen und woran man den Erfolg erkennt.
+2. **In Aufgaben zerlegen.** Aus einer Anfrage werden mehrere kleine Aufgaben, jede mit eigenem Agenten, eigenem Zweig und eigener Kopie des Projekts. Zwei Agenten ändern nie gleichzeitig dieselben Dateien.
+3. **Programmieren und testen.** Der Agent schreibt den Code und die Tests und führt sie aus.
+4. **Den Code prüfen.** Andere Agenten, die ihn nicht geschrieben haben, suchen nach Fehlern. Jeder Befund wird vor der Korrektur überprüft.
+5. **Am Bildschirm kontrollieren.** Der echte Ablauf wird in der Anwendung durchgespielt, am Computer und am Handy, inklusive leerer Ansicht und verweigertem Zugriff: Eine Seite kann fehlerfrei antworten und trotzdem nichts anzeigen.
+6. **Veröffentlichen.** Nichts geht ohne die Entscheidung eines Menschen raus.
+
+## Drei Agenten prüfen den Code
+
+<Columns>
+<Column title="Der Kritiker">
+Er liest, ohne etwas zu ändern. Zu jedem Mangel muss er ein konkretes Szenario nennen, in dem etwas bricht.
+</Column>
+<Column title="Der Störer">
+Er schreibt feindselige Tests und spielt den eiligen, den ungeschickten und den böswilligen Nutzer.
+</Column>
+<Column title="Der Tester">
+Er öffnet die Anwendung, geht den Ablauf durch, prüft die Datenbank und berichtet, was er gesehen hat.
+</Column>
+</Columns>
+
+| Änderung | Prüfung |
+|---|---|
+| Zugriffsrechte, Zahlung, personenbezogene Daten, E-Mails, Löschen | Alle drei |
+| Eine Ansicht oder ein Verhalten ändert sich | Kritiker und Tester |
+| Ein Text oder eine Gestaltung | Einfache Durchsicht |
+
+## Tests, die den Code brechen sollen
+
+- **Doppelklick:** zweimal auf „Speichern“ oder mitten im Formular zurückgehen.
+- **Sonderzeichen:** Umlaute, Akzente, Ligaturen und beide Arten von Apostrophen.
+- **Mitternacht:** Mitternacht vor Ort, während der Server in Weltzeit läuft.
+- **Kein Ergebnis:** eine leere Liste oder eine Division durch null, die ohne Fehler eine falsche Zahl zeigt.
+- **Zwei Tabs:** derselbe Datensatz zweimal geöffnet.
+- **Neugier:** die Kennung eines anderen Kunden von Hand in die Adresszeile getippt.
+
+Das Repository von Le Carnet en Ligne enthält über 4.000 Testdateien. Mehr als 1.200 davon wurden nur geschrieben, um den Code scheitern zu lassen. Ein Test, der sofort besteht, beweist nichts: Dann beschädigt man den Code absichtlich und prüft, ob der Test anschlägt.
+
+## Was KI-Agenten nicht dürfen
+
+- Von einem Entwicklungsrechner geht keine E-Mail raus, auch nicht „nur zum Ausprobieren“.
+- Geplante Aufgaben sind dort abgeschaltet.
+- In Produktivdaten wird nichts ohne ausdrückliche Anweisung geschrieben.
+- Ein Skript blockiert zerstörerische Befehle, bevor sie ausgeführt werden.
+- Passwörter und Schlüssel stehen nicht im Code.
+
+## Schriftliche Regeln in jedem Projekt
+
+Jedes Repository enthält eine Regeldatei, die der Agent vor Beginn liest. Tritt ein Fehler im Betrieb auf, wird daraus eine Regel, damit er nicht wiederkommt.
+
+<Columns>
+<Column title="Erst denken, dann programmieren">
+Annahmen aussprechen. Ist eine Anfrage doppeldeutig, nachfragen statt still zu entscheiden.
+</Column>
+<Column title="Das Minimum, das das Problem löst">
+Keine Option und keine Funktion, die niemand verlangt hat. Gibt es eine einfachere Lösung, wird sie vorgeschlagen.
+</Column>
+<Column title="Gezielte Änderungen">
+Nur das Nötige anfassen und dem vorhandenen Stil folgen. Nebenbei entdeckte Mängel werden gemeldet, nicht heimlich behoben.
+</Column>
+<Column title="Überprüfbarer Erfolg">
+Ein Fehler wird zuerst durch einen fehlschlagenden Test nachgestellt. Besteht der Test, ist der Fehler behoben.
+</Column>
+</Columns>
+
+Bei [Le Carnet en Ligne](/projets/le-carnet-en-ligne) beschreiben außerdem rund zwanzig Dokumente jede Funktion: wo der Code liegt, wie er arbeitet, welche Fallen es gibt. Ändert sich die Funktion, ändert sich das Dokument am selben Tag.
+
+## Vier Projekte, die so entstanden sind
+
+<Projects names="vauvel, oya, sparkhub, multi-gmail" />
+
+Bei Vauvel zielt jede Seite auf genau eine Google-Suche, und ein zu langer Artikeltitel stoppt den Build. Bei OYA teilen Shop und Versandwerkzeug Dateien, und bei der kleinsten Abweichung wird nicht veröffentlicht. In SparkHub liest Claude Anfragen samt Screenshots, und eine Anfrage geht erst zur Abnahme, wenn die Korrektur belegt ist. Multi-Gmail ist ein Werkzeug, das mir fehlte und Claude mehrere Postfächer mit je eigener Berechtigung öffnet.

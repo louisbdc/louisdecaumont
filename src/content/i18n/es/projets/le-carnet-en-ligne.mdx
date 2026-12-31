@@ -1,0 +1,23 @@
+---
+period: "Desde agosto de 2025"
+kind: "Plataforma web"
+reason: "Rehacer un directorio de familias cuya web en PHP ya era difícil de ampliar."
+description: "La reconstrucción de Le Carnet en Ligne, directorio privado de familias: de PHP a Next.js, migración de datos genealógicos, anuncios y mensajería."
+---
+
+Le Carnet en Ligne es un directorio privado donde las familias mantienen su ficha al día, siguen su árbol y publican sus anuncios: nacimientos, compromisos, bodas y fallecimientos. Es el proyecto al que más tiempo dedico, con más de 5.000 commits hasta hoy.
+
+## Por qué rehacerlo
+
+Empecé por la app móvil en 2024. La web se apoyaba en un viejo servidor PHP y cada novedad costaba cara. En vez de seguir apilando, reconstruimos: un servidor nuevo en Node.js, una interfaz nueva en Next.js y la migración de lo que había.
+
+## Qué hice
+
+- El directorio y su buscador, las fichas de familia y el árbol de antepasados.
+- El proceso de alta, con verificación de identidad antes de dar acceso.
+- Los anuncios, los clasificados, la mensajería en tiempo real y el boletín.
+- La administración, las suscripciones y las estadísticas de uso.
+
+## Lo más difícil
+
+Migrar los datos. Una misma persona puede aparecer varias veces, con un nombre compuesto, una partícula o un apellido de casada escritos de forma distinta. Comparar nombres no basta. Hubo que apoyarse en un identificador genealógico estable y tratar uno a uno los casos que creaban duplicados.

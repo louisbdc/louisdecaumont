@@ -2,6 +2,9 @@ import fs from "fs"
 import path from "path"
 import matter from "gray-matter"
 import readingTime from "reading-time"
+import type { Locale } from "@/i18n/config"
+import { pathFor } from "@/i18n/paths"
+import { fill, getUi } from "@/i18n/ui"
 
 const BLOG_DIR = path.join(process.cwd(), "src/content/blog")
 
@@ -19,6 +22,10 @@ export interface PhotoCredit {
 
 export interface BlogPost {
   slug: string
+  /** Nom du fichier français, commun à toutes les langues. */
+  key: string
+  /** Adresse complète, langue comprise. */
+  path: string
   title: string
   seoTitle?: string
   description: string
@@ -31,12 +38,14 @@ export interface BlogPost {
   cover?: string
   coverAlt?: string
   coverCredit?: PhotoCredit
-  /** Slugs des articles proposés en fin de lecture. */
+  /** Clés des articles proposés en fin de lecture. */
   related: string[]
 }
 
 export interface BlogPostMeta {
   slug: string
+  key: string
+  path: string
   title: string
   seoTitle?: string
   description: string
@@ -48,66 +57,63 @@ export interface BlogPostMeta {
   coverAlt?: string
 }
 
-function getPostFiles(): string[] {
-  if (!fs.existsSync(BLOG_DIR)) return []
-  return fs.readdirSync(BLOG_DIR).filter((file) => file.endsWith(".mdx"))
-}
-
-export function getPostBySlug(slug: string): BlogPost | null {
-  const filePath = path.join(BLOG_DIR, `${slug}.mdx`)
+/** Un article traduit garde la clé, la date et la photo de l'original ; ses textes viennent du fichier de sa langue. */
+function readPost(key: string, locale: Locale): BlogPost | null {
+  const folder = locale === "fr" ? BLOG_DIR : path.join(process.cwd(), "src/content/i18n", locale, "blog")
+  const filePath = path.join(folder, `${key}.mdx`)
   if (!fs.existsSync(filePath)) return null
 
-  const fileContent = fs.readFileSync(filePath, "utf-8")
-  const { data, content } = matter(fileContent)
-  const stats = readingTime(content)
+  const { data: own, content } = matter(fs.readFileSync(filePath, "utf-8"))
+  const originalPath = path.join(BLOG_DIR, `${key}.mdx`)
+  const original = locale !== "fr" && fs.existsSync(originalPath) ? matter(fs.readFileSync(originalPath, "utf-8")).data : {}
+  const data = { ...original, ...own }
 
   return {
-    slug,
-    title: data.title ?? "",
-    seoTitle: data.seoTitle,
-    description: data.description ?? "",
+    slug: own.slug ?? key,
+    path: pathFor(locale, `blog/${key}`) ?? "",
+    title: own.title ?? "",
+    seoTitle: own.seoTitle,
+    description: own.description ?? "",
     date: data.date ?? "",
     updated: data.updated,
-    keywords: data.keywords ?? [],
-    faq: data.faq ?? [],
-    readingTime: stats.text.replace("read", "de lecture"),
+    keywords: own.keywords ?? [],
+    faq: own.faq ?? [],
+    readingTime: fill(getUi(locale).post.minutes, { n: Math.ceil(readingTime(content).minutes) }),
     content,
     cover: data.cover,
-    coverAlt: data.coverAlt,
+    coverAlt: own.coverAlt,
     coverCredit: data.coverCredit,
     related: data.related ?? [],
+    key,
   }
 }
 
-export function getAllPosts(): BlogPostMeta[] {
-  const files = getPostFiles()
-
-  const posts = files.map((file) => {
-    const slug = file.replace(".mdx", "")
-    const filePath = path.join(BLOG_DIR, file)
-    const fileContent = fs.readFileSync(filePath, "utf-8")
-    const { data, content } = matter(fileContent)
-    const stats = readingTime(content)
-
-    return {
-      slug,
-      title: data.title ?? "",
-      seoTitle: data.seoTitle,
-      description: data.description ?? "",
-      date: data.date ?? "",
-      updated: data.updated,
-      keywords: data.keywords ?? [],
-      readingTime: stats.text.replace("read", "de lecture"),
-      cover: data.cover,
-      coverAlt: data.coverAlt,
-    }
-  })
-
-  return posts.sort(
-    (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
-  )
+function getKeys(locale: Locale): readonly string[] {
+  const folder = locale === "fr" ? BLOG_DIR : path.join(process.cwd(), "src/content/i18n", locale, "blog")
+  if (!fs.existsSync(folder)) return []
+  return fs
+    .readdirSync(folder)
+    .filter((file) => file.endsWith(".mdx"))
+    .map((file) => file.replace(".mdx", ""))
 }
 
-export function getAllSlugs(): string[] {
-  return getPostFiles().map((file) => file.replace(".mdx", ""))
+export function getPostBySlug(slug: string, locale: Locale = "fr"): BlogPost | null {
+  if (locale === "fr") return readPost(slug, locale)
+  return getPosts(locale).find((post) => post.slug === slug) ?? null
+}
+
+export const getPostByKey = readPost
+
+function getPosts(locale: Locale): readonly BlogPost[] {
+  return getKeys(locale)
+    .map((key) => readPost(key, locale))
+    .filter((post) => post !== null)
+}
+
+export function getAllPosts(locale: Locale = "fr"): readonly BlogPostMeta[] {
+  return [...getPosts(locale)].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+}
+
+export function getAllSlugs(locale: Locale = "fr"): string[] {
+  return getPosts(locale).map((post) => post.slug)
 }

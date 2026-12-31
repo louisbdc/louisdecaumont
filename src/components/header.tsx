@@ -4,22 +4,20 @@ import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Menu, X } from "lucide-react"
+import type { MenuLink } from "@/i18n/menus"
+import type { Ui } from "@/i18n/ui"
 
-const navLinks = [
-  { href: "/projets", label: "Projets" },
-  { href: "/methode", label: "Méthode" },
-  { href: "/a-propos", label: "À propos" },
-  { href: "/creation-site-internet-lyon", label: "Création de site" },
-  { href: "/modelisation-3d", label: "Modélisation 3D" },
-  { href: "/blog", label: "Blog" },
-  { href: "/contact", label: "Contact" },
-] as const
+interface HeaderProps {
+  readonly home: string
+  readonly links: readonly MenuLink[]
+  readonly text: Ui["nav"]
+}
 
-export function Header() {
+export function Header({ home, links: navLinks, text }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false)
   const pathname = usePathname()
   const headerRef = useRef<HTMLElement>(null)
-  const [onLight, setOnLight] = useState(pathname === "/")
+  const [onLight, setOnLight] = useState(pathname === home)
 
   // L'en-tête prend la couleur de la surface qui passe dessous : écran allumé ou pièce noire.
   useEffect(() => {
@@ -75,18 +73,18 @@ export function Header() {
         href="#main-content"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
       >
-        Aller au contenu principal
+        {text.skip}
       </a>
-      <nav aria-label="Menu principal" className="mx-auto max-w-7xl px-6 py-3">
+      <nav aria-label={text.main} className="mx-auto max-w-7xl px-6 py-3">
         <div className="flex items-center justify-between">
-          <Link href="/" onClick={() => setMenuOpen(false)} className="flex min-h-11 items-center text-lg font-semibold text-foreground">
+          <Link href={home} onClick={() => setMenuOpen(false)} className="flex min-h-11 items-center text-lg font-semibold text-foreground">
             Louis de Caumont
           </Link>
           <ul className="hidden gap-6 lg:flex">{links}</ul>
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
-            aria-label={menuOpen ? "Fermer le menu" : "Ouvrir le menu"}
+            aria-label={menuOpen ? text.close : text.open}
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
             className="-mr-2.5 flex size-11 cursor-pointer items-center justify-center text-foreground lg:hidden"
@@ -103,7 +101,7 @@ export function Header() {
 }
 
 /** Image de l'en-tête affichée dans l'écran du Mac pendant l'intro ; le vrai prend le relais à l'arrivée. */
-export function HeaderPreview() {
+export function HeaderPreview({ links: navLinks }: Pick<HeaderProps, "links">) {
   return (
     <div aria-hidden="true" className="absolute inset-x-0 top-0 bg-background">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
