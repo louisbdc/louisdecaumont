@@ -1,0 +1,55 @@
+---
+slug: "3d-model-maken-van-foto"
+title: "3D-model maken van een foto: wat wel en niet werkt"
+seoTitle: "3D-model maken van een foto: wat werkt echt"
+description: "Een 3D-model maken van een foto: fotogrammetrie, kunstmatige intelligentie of handmatig modelleren. De grenzen van elke methode en welke foto's je neemt."
+keywords: ["3d model maken van foto", "foto naar 3d model", "3d scannen met telefoon", "object 3d scannen", "fotogrammetrie", "image to 3d"]
+coverAlt: "Draagbare speaker in terracotta, volledig in 3D gemodelleerd"
+faq:
+  - question: "Kun je een 3D-model maken van één foto?"
+    answer: "Ja, met kunstmatige intelligentie of handmatig, maar wat de foto niet toont wordt verzonnen. Voor een object dat je wilt maken of verkopen heb je beelden van elke kant en een paar maten nodig."
+  - question: "Hoeveel foto's zijn nodig voor fotogrammetrie?"
+    answer: "Er is geen vast aantal: elk punt van het object moet op meerdere foto's staan die elkaar ruim overlappen. Apple raadt minstens 70 % overlap aan. In de praktijk zijn dat tientallen foto's."
+  - question: "Waarom lukt het scannen van een glanzend object slecht?"
+    answer: "De software herkent dezelfde punten van foto tot foto. Op chroom of glas bewegen de spiegelingen mee met de camera: er is geen vast punt om te herkennen."
+  - question: "Is een telefoon genoeg?"
+    answer: "Ja, voor een mat, goed verlicht object. Apps zoals RealityScan voegen de foto's samen. Het resultaat moet vaak worden opgeschoond voor je het op een site gebruikt."
+  - question: "Heeft het model de juiste grootte?"
+    answer: "Niet vanzelf. Foto's geven geen schaal: je hebt minstens één echte afstand nodig, gemeten op het object, om het model op maat te brengen."
+---
+
+Ja, je kunt een 3D-model maken op basis van foto's. Er zijn drie methodes: fotogrammetrie, kunstmatige intelligentie en handmatig modelleren. Welke past, hangt af van het object en vooral van wat je ermee wilt.
+
+| Methode | Nodig | Geschikt voor | Mislukt bij |
+|---|---|---|---|
+| Fotogrammetrie | Tientallen overlappende foto's | Steen, beeldhouwwerk, een mat object met textuur | Glas, chroom, egale oppervlakken |
+| Kunstmatige intelligentie | Eén of enkele foto's | Een schets, een decorstuk | Maten, achterkant, fijne details |
+| Handmatig | Enkele foto's en maten | Product, huis, mechanisme | Heel organische vormen, die meer tijd kosten |
+
+## Fotogrammetrie: veel foto's, een mat object
+
+Software zoekt dezelfde punten op verschillende foto's en leidt daar de vorm uit af. Apple raadt [minstens 70 % overlap](https://developer.apple.com/documentation/realitykit/capturing-photographs-for-realitykit-object-capture) aan tussen twee foto's. De maker van Metashape [raadt glanzende of transparante objecten af](https://agisoft.freshdesk.com/support/solutions/articles/31000149340).
+
+Het resultaat is realistisch, maar zwaar: het moet lichter worden gemaakt voor het op een site kan.
+
+## Kunstmatige intelligentie: snel, maar ze verzint
+
+Tools zoals Meshy maken een volume uit één beeld. Hun [eigen documentatie](https://docs.meshy.ai/en/webapp/image-to-3d) waarschuwt voor fouten: een ontbrekende of verkeerde achterkant, verhoudingen die door het perspectief vervormen, schaduwen die als vlekken worden gezien.
+
+Handig voor een schets of een object achter in een decor. Op een productpagina zou de klant iets anders krijgen dan wat hij zag.
+
+## Handmatig: foto's en een rolmaat
+
+Dit is mijn methode voor een product of gebouw. De foto's geven vorm en materialen, de maten geven de grootte. Elk onderdeel blijft los, dus je kunt het openen, een andere kleur geven of [animeren](/services/animation-3d).
+
+Voor het [OYA](/projets/oya)-alarm heb ik de modellen bijgewerkt naar het echte product. Voor een [terrein](/projets/modelisation-3d) zijn de gevels van foto's overgenomen en komt het reliëf uit openbare gegevens van het Franse IGN.
+
+## Welke foto's je neemt
+
+1. **Eén beeld per kant**, camera recht, op voldoende afstand om vervorming te beperken.
+2. **Schuine beelden**, om de volumes te begrijpen.
+3. **Close-ups** van materialen, naden en knoppen.
+4. **Zacht licht**, in de schaduw of bij bewolkt weer.
+5. **Een zichtbare rolmaat** op minstens één foto, of een apart genoteerde maat.
+
+Neem bij een huis ook een foto van elke gevel vanaf dezelfde hoogte en, als je die hebt, een tekening, ook een oude. De pagina [3D-model van je huis](/modelisation-3d-maison) geeft de volledige lijst. Voor een object dat je verkoopt, zie [3D-productvisualisatie](/services/modelisation-3d-produit).

@@ -1,0 +1,55 @@
+---
+slug: "modello-3d-da-foto"
+title: "Modello 3D da foto: che cosa funziona davvero"
+seoTitle: "Modello 3D da foto: che cosa funziona davvero"
+description: "Creare un modello 3D da foto: fotogrammetria, intelligenza artificiale o modellazione a mano. I limiti di ogni metodo e quali foto scattare."
+keywords: ["modello 3d da foto", "creare modello 3d da foto", "da foto a 3d", "scansione 3d di un oggetto", "fotogrammetria", "immagine in 3d"]
+coverAlt: "Cassa audio portatile color terracotta, interamente modellata in 3D"
+faq:
+  - question: "Si può fare un modello 3D da una sola foto?"
+    answer: "Sì, con un’intelligenza artificiale o a mano, ma ciò che la foto non mostra è inventato. Per un oggetto da produrre o da vendere servono viste di ogni lato e qualche misura."
+  - question: "Quante foto servono per la fotogrammetria?"
+    answer: "Non c’è un numero fisso: ogni punto dell’oggetto deve comparire in più foto che si sovrappongono ampiamente. Apple consiglia una sovrapposizione di almeno il 70%. In pratica significa decine di foto."
+  - question: "Perché un oggetto lucido si scansiona male?"
+    answer: "Il programma riconosce gli stessi punti da una foto all’altra. Sul cromo o sul vetro i riflessi si spostano con la fotocamera: non c’è un punto stabile da riconoscere."
+  - question: "Basta un telefono?"
+    answer: "Sì, per un oggetto opaco e ben illuminato. Applicazioni come RealityScan uniscono le foto. Il risultato richiede spesso una pulizia prima di essere usato su un sito."
+  - question: "Il modello ottenuto ha le dimensioni giuste?"
+    answer: "Non da solo. Le foto non danno la scala: serve almeno una distanza reale, misurata sull’oggetto, per portare il modello alla giusta dimensione."
+---
+
+Sì, si può ottenere un modello 3D da foto. I metodi sono tre: fotogrammetria, intelligenza artificiale e modellazione a mano. Quello giusto dipende dall’oggetto, e soprattutto da che cosa vuole farne.
+
+| Metodo | Servono | Va bene per | Fallisce con |
+|---|---|---|---|
+| Fotogrammetria | Decine di foto sovrapposte | Pietra, sculture, oggetti opachi con trama | Vetro, cromo, superfici uniformi |
+| Intelligenza artificiale | Una o più foto | Una bozza, un oggetto di sfondo | Le misure, il retro, i dettagli fini |
+| A mano | Qualche foto e le misure | Prodotti, case, meccanismi | Forme molto organiche, più lunghe da fare |
+
+## La fotogrammetria: molte foto, un oggetto opaco
+
+Un programma ritrova gli stessi punti da una foto all’altra e ne ricava la forma. Apple raccomanda [almeno il 70% di sovrapposizione](https://developer.apple.com/documentation/realitykit/capturing-photographs-for-realitykit-object-capture) tra due foto. Il produttore di Metashape [sconsiglia gli oggetti lucidi o trasparenti](https://agisoft.freshdesk.com/support/solutions/articles/31000149340).
+
+Il risultato è realistico, ma pesante: va alleggerito prima di metterlo su un sito.
+
+## L’intelligenza artificiale: veloce, ma inventa
+
+Strumenti come Meshy creano un volume da una sola immagine. La loro [stessa documentazione](https://docs.meshy.ai/en/webapp/image-to-3d) avverte dei difetti: un retro mancante o sbagliato, proporzioni deformate dalla prospettiva, ombre scambiate per macchie.
+
+È utile per una bozza o un oggetto in fondo a una scena. Per una scheda prodotto, il cliente riceverebbe qualcosa di diverso da ciò che ha visto.
+
+## A mano: foto e un metro
+
+È il mio metodo per un prodotto o un edificio. Le foto danno la forma e i materiali, le misure danno le dimensioni. Ogni pezzo resta separato, quindi si può aprire, ricolorare o [animare](/services/animation-3d).
+
+Per l’allarme [OYA](/projets/oya) ho corretto i modelli sulla base del prodotto reale. Per un [terreno](/projets/modelisation-3d) le facciate sono state rilevate dalle foto, e il rilievo del suolo viene dai dati pubblici dell’IGN, l’istituto geografico francese.
+
+## Le foto da scattare
+
+1. **Una vista per lato**, con la fotocamera ben dritta, a buona distanza per limitare la deformazione.
+2. **Viste di tre quarti**, per capire i volumi.
+3. **Primi piani** di materiali, giunzioni e pulsanti.
+4. **Una luce morbida**, all’ombra o con il cielo coperto.
+5. **Un metro visibile** in almeno una foto, oppure una misura annotata a parte.
+
+Per una casa, aggiunga una foto di ogni facciata scattata dallo stesso livello e, se ce l’ha, una pianta, anche vecchia. La pagina [modellazione 3D di una casa](/modelisation-3d-maison) dà l’elenco completo. Per un oggetto da vendere, veda il [rendering 3D di prodotto](/services/modelisation-3d-produit).

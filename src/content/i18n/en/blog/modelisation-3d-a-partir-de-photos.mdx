@@ -1,0 +1,55 @@
+---
+slug: "3d-model-from-photos"
+title: "3D model from photos: what actually works"
+seoTitle: "3D model from photos: what actually works"
+description: "How to make a 3D model from photos: photogrammetry, AI or modelling by hand. The limits of each method and which photos you need to take."
+keywords: ["3d model from photos", "photo to 3d model", "image to 3d", "scan an object in 3d", "photogrammetry", "3d modelling from pictures"]
+coverAlt: "Terracotta portable speaker, modelled entirely in 3D"
+faq:
+  - question: "Can you make a 3D model from a single photo?"
+    answer: "Yes, with artificial intelligence or by hand, but whatever the photo does not show is invented. For an object to be made or sold, you need views of every side and a few measurements."
+  - question: "How many photos does photogrammetry need?"
+    answer: "There is no fixed number: every point of the object must appear in several photos that overlap generously. Apple advises at least 70% overlap. In practice, that means dozens of photos."
+  - question: "Why do shiny objects scan badly?"
+    answer: "The software recognises the same points from one photo to the next. On chrome or glass, reflections move with the camera: there is no stable point to recognise."
+  - question: "Is a phone enough?"
+    answer: "Yes, for a matt, well-lit object. Apps such as RealityScan stitch the photos together. The result often needs cleaning up before it can be used on a website."
+  - question: "Is the resulting model the right size?"
+    answer: "Not on its own. Photos do not give scale: you need at least one real distance, measured on the object, to size the model correctly."
+---
+
+Yes, you can get a 3D model from photos. There are three methods: photogrammetry, artificial intelligence and modelling by hand. The right one depends on the object, and above all on what you want to do with it.
+
+| Method | What it needs | Good for | Fails on |
+|---|---|---|---|
+| Photogrammetry | Dozens of overlapping photos | Stone, sculpture, matt textured objects | Glass, chrome, plain surfaces |
+| Artificial intelligence | One or several photos | A rough draft, a background object | Dimensions, the back, fine detail |
+| By hand | A few photos and measurements | Products, houses, mechanisms | Very organic shapes, which take longer |
+
+## Photogrammetry: lots of photos, a matt object
+
+Software finds the same points from one photo to another and works out the shape. Apple recommends [at least 70% overlap](https://developer.apple.com/documentation/realitykit/capturing-photographs-for-realitykit-object-capture) between two photos. The maker of Metashape [advises against shiny or transparent objects](https://agisoft.freshdesk.com/support/solutions/articles/31000149340).
+
+The result is realistic but heavy: it has to be lightened before going on a website.
+
+## Artificial intelligence: fast, but it makes things up
+
+Tools such as Meshy create a shape from a single image. Their [own documentation](https://docs.meshy.ai/en/webapp/image-to-3d) warns of faults: a missing or wrong back, proportions distorted by perspective, shadows mistaken for marks.
+
+It is useful for a rough draft or an object in the background of a scene. For a product page, the customer would receive something different from what they saw.
+
+## By hand: photos and a tape measure
+
+This is my method for a product or a building. The photos give the shape and materials, the measurements give the size. Each part stays separate, so it can be opened, recoloured or [animated](/services/animation-3d).
+
+For the [OYA](/projets/oya) alarm, I corrected the models against the real product. For a [plot of land](/projets/modelisation-3d), the facades were taken from photos, and the terrain comes from public data from IGN, the French national mapping agency.
+
+## The photos to take
+
+1. **One view per side**, camera held straight, far enough away to limit distortion.
+2. **Three-quarter views**, to understand the volumes.
+3. **Close-ups** of materials, joints and buttons.
+4. **Soft light**, in the shade or on an overcast day.
+5. **A tape measure visible** in at least one photo, or a measurement noted separately.
+
+For a house, add a photo of each facade taken from the same level and, if you have one, a plan, even an old one. The [3D house model](/modelisation-3d-maison) page gives the full list. For an object you sell, see [3D product modelling](/services/modelisation-3d-produit).

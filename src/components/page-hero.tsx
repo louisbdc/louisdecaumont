@@ -62,7 +62,7 @@ export function PageHero({
       {compact && <div className="absolute inset-0 -z-10 bg-linear-to-r from-background/80 via-background/65 via-45% to-transparent to-80%" />}
       <div className={`mx-auto w-full max-w-7xl px-6 ${compact ? "pt-24 pb-10 md:pb-14" : `pb-14 md:pt-32 md:pb-20 ${spacious ? "pt-[44svh]" : "pt-32"}`}`}>
         <Breadcrumb items={breadcrumb} locale={locale} />
-        <h1 className="titre-page max-w-4xl">{title}</h1>
+        <h1 className="titre-page max-w-4xl break-words hyphens-auto [hyphenate-limit-chars:15_6_6] sm:max-w-5xl sm:hyphens-manual">{title}</h1>
         {children && <div className="mt-7 max-w-xl text-lg leading-relaxed text-foreground/85 sm:text-xl sm:leading-relaxed">{children}</div>}
       </div>
     </header>
