@@ -151,7 +151,7 @@ const review: Build = (materials) => {
   const root = new THREE.Group()
   const { tile, lines, mark } = codeTile()
   tile.position.set(0.75, -0.25, 0)
-  const agent = createAgent("single", new THREE.Vector3(-1.35, -1.5, -0.1), 1.35, materials)
+  const agent = createAgent("single", new THREE.Vector3(-1.35, -1.5, -0.1), 1.65, materials)
   root.add(tile, agent.root)
   return {
     root, size: [5, 4.4], yaw: 0.12,
