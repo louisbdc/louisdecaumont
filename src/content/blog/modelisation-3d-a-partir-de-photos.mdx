@@ -1,0 +1,57 @@
+---
+title: "Modélisation 3D à partir de photos : ce qui marche"
+seoTitle: "Modélisation 3D à partir de photos : ce qui marche"
+description: "Faire un modèle 3D à partir de photos : photogrammétrie, intelligence artificielle ou modélisation à la main. Limites de chaque méthode et photos à prendre."
+date: "2027-01-01"
+keywords: ["modélisation 3d à partir de photo", "modéliser une photo en 3d", "modélisation 3d photo", "scanner un objet en 3d", "photogrammétrie", "image vers 3d"]
+cover: "/screenshots/enceinte-terre.webp"
+coverAlt: "Enceinte portable couleur terre cuite, entièrement modélisée en 3D"
+faq:
+  - question: "Peut-on faire un modèle 3D à partir d'une seule photo ?"
+    answer: "Oui, avec une intelligence artificielle ou à la main, mais ce que la photo ne montre pas est inventé. Pour un objet à fabriquer ou à vendre, il faut des vues de chaque côté et quelques cotes."
+  - question: "Combien de photos faut-il pour la photogrammétrie ?"
+    answer: "Il n'y a pas de nombre fixe : chaque point de l'objet doit apparaître sur plusieurs photos qui se recouvrent largement. Apple conseille un recouvrement d'au moins 70 %. En pratique, cela donne des dizaines de photos."
+  - question: "Pourquoi un objet brillant ne se scanne-t-il pas bien ?"
+    answer: "Le logiciel reconnaît les mêmes points d'une photo à l'autre. Sur du chrome ou du verre, les reflets bougent avec l'appareil : il n'y a pas de point stable à reconnaître."
+  - question: "Un téléphone suffit-il ?"
+    answer: "Oui, pour un objet mat et bien éclairé. Des applications comme RealityScan assemblent les photos. Le résultat demande souvent un nettoyage avant d'être utilisé sur un site."
+  - question: "Le modèle obtenu est-il à la bonne taille ?"
+    answer: "Pas tout seul. Des photos ne donnent pas l'échelle : il faut au moins une distance réelle, mesurée sur l'objet, pour mettre le modèle à la bonne taille."
+related: ["prix-modelisation-3d", "logiciel-plan-jardin-3d-gratuit"]
+---
+
+Oui, on peut obtenir un modèle 3D à partir de photos. Il existe trois méthodes : la photogrammétrie, l'intelligence artificielle et la modélisation à la main. La bonne dépend de l'objet, et surtout de ce que vous voulez en faire.
+
+| Méthode | Il faut | Elle convient à | Elle échoue sur |
+|---|---|---|---|
+| Photogrammétrie | Des dizaines de photos qui se recouvrent | Pierre, sculpture, objet mat et texturé | Verre, chrome, surfaces unies |
+| Intelligence artificielle | Une ou plusieurs photos | Une ébauche, un objet de décor | Les cotes, le dos, les détails fins |
+| À la main | Quelques photos et des cotes | Produit, maison, mécanisme | Les formes très organiques, plus longues à faire |
+
+## La photogrammétrie : beaucoup de photos, un objet mat
+
+Un logiciel retrouve les mêmes points d'une photo à l'autre et en déduit la forme. Apple recommande [au moins 70 % de recouvrement](https://developer.apple.com/documentation/realitykit/capturing-photographs-for-realitykit-object-capture) entre deux photos. L'éditeur de Metashape [déconseille les objets brillants ou transparents](https://agisoft.freshdesk.com/support/solutions/articles/31000149340).
+
+Le résultat est réaliste, mais lourd : il faut l'alléger avant de le mettre sur un site.
+
+## L'intelligence artificielle : rapide, mais elle invente
+
+Des outils comme Meshy créent un volume à partir d'une seule image. Leur [propre documentation](https://docs.meshy.ai/en/webapp/image-to-3d) prévient des défauts : un dos manquant ou faux, des proportions déformées par la perspective, des ombres prises pour des taches.
+
+C'est utile pour une ébauche ou un objet au fond d'un décor. Pour une fiche produit, le client recevrait autre chose que ce qu'il a vu.
+
+## À la main : des photos et un mètre
+
+C'est ma méthode pour un produit ou un bâtiment. Les photos donnent la forme et les matières, les cotes donnent la taille. Chaque pièce reste séparée, on peut donc l'ouvrir, la recolorer ou l'[animer](/services/animation-3d).
+
+Pour l'alarme [OYA](/projets/oya), j'ai corrigé les modèles d'après le produit réel. Pour un [terrain](/projets/modelisation-3d), les façades ont été relevées sur des photos, et le relief vient des données publiques de l'IGN.
+
+## Les photos à prendre
+
+1. **Une vue par face**, appareil bien droit, à bonne distance pour limiter la déformation.
+2. **Des vues de trois quarts**, pour comprendre les volumes.
+3. **Des gros plans** des matières, des joints et des boutons.
+4. **Une lumière douce**, à l'ombre ou par temps couvert.
+5. **Un mètre visible** sur au moins une photo, ou une cote notée à part.
+
+Pour une maison, ajoutez une photo de chaque façade prise du même niveau et, si vous l'avez, un plan, même ancien. La page [modélisation 3D de maison](/modelisation-3d-maison) donne la liste complète. Pour un objet à vendre, voyez la [modélisation 3D de produit](/services/modelisation-3d-produit).

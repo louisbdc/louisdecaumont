@@ -56,6 +56,14 @@ function getOffers(locale: Locale, kind: ServiceContent["prices"]): readonly Off
   })
 }
 
+interface CompareProps {
+  readonly label: string
+  readonly before: string
+  readonly after: string
+  readonly beforelabel?: string
+  readonly afterlabel?: string
+}
+
 function PriceList({ locale, offers }: { readonly locale: Locale; readonly offers: readonly Offer[] }) {
   const { service } = getUi(locale)
   const amount = (value: number) => value.toLocaleString(locale, { useGrouping: "always" })
@@ -159,12 +167,24 @@ function contentComponents(locale: Locale, offers: readonly Offer[]) {
         </li>
       </ul>
     ),
-    Compare: ({ label, before, after }: { readonly label: string; readonly before: string; readonly after: string }) => (
+    Compare: ({ label, before, after, beforelabel = service.before, afterlabel = service.after }: CompareProps) => (
       <div className="mb-10">
         <ImageCompare
           label={label}
-          before={{ src: before, alt: service.before, label: service.before }}
-          after={{ src: after, alt: service.after, label: service.after }}
+          before={{ src: before, alt: beforelabel, label: beforelabel }}
+          after={{ src: after, alt: afterlabel, label: afterlabel }}
+        />
+      </div>
+    ),
+    /** options : « Nom|/image.webp; Nom|/image.webp » (MDX ne transmet ici que du texte). */
+    Picker: ({ legend, options, alt }: { readonly legend: string; readonly options: string; readonly alt: string }) => (
+      <div className="mb-10">
+        <ImagePicker
+          legend={legend}
+          options={options.split(";").map((option) => {
+            const [label, src] = option.trim().split("|")
+            return { label, src, alt: `${alt} ${label.toLocaleLowerCase(locale)}` }
+          })}
         />
       </div>
     ),

@@ -144,7 +144,16 @@ export default function ModelisationMaisonPage() {
             <div>
               <h3 className="text-2xl font-semibold tracking-tight">Se mettre d&apos;accord</h3>
               <p className="mt-3 text-lg leading-relaxed text-foreground/80">
-                En famille, en copropriété ou avec un artisan, chacun ouvre le même lien et parle de la même image.
+                En famille, en copropriété ou avec un artisan, chacun ouvre le même lien et parle de la même image. Pour
+                l&apos;extérieur seul, voyez le{" "}
+                <Link href="/services/plan-3d-jardin" className={linkClass}>
+                  plan 3D de jardin
+                </Link>{" "}
+                ; pour la mairie,{" "}
+                <Link href="/services/insertion-paysagere" className={linkClass}>
+                  l&apos;insertion paysagère
+                </Link>
+                .
               </p>
             </div>
           </div>

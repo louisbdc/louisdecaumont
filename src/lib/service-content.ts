@@ -16,6 +16,8 @@ export interface ServiceContent {
   readonly heading: string
   readonly description: string
   readonly intro: string
+  /** Date de dernière modification, pour le plan du site. */
+  readonly updated?: string
   readonly image: HeroImage
   /** Objet 3D affiché à la place de l'image. */
   readonly vignette?: "exploded" | "team"

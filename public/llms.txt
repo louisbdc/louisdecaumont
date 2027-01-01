@@ -18,6 +18,12 @@ Prix pratiqués : site vitrine 3 000 à 8 000 €, refonte 4 000 à 12 000 €, 
 - [Création de site internet à Lyon](https://louisdecaumont.fr/creation-site-internet-lyon): prix, délais, déroulement et réalisations
 - [Modélisation et animation 3D pour le web](https://louisdecaumont.fr/modelisation-3d): objets, produits, mécanismes et lieux en 3D, animés et intégrés à un site
 - [Modélisation 3D de maison](https://louisdecaumont.fr/modelisation-3d-maison): maquettes explorables dans le navigateur, ce qu'il faut fournir
+- [Perspective 3D d'architecture](https://louisdecaumont.fr/services/perspective-3d-architecture): rendus extérieurs et intérieurs à partir de plans
+- [Insertion paysagère en 3D](https://louisdecaumont.fr/services/insertion-paysagere): image PCMI6, PC6 ou DP6 pour un dossier d'urbanisme
+- [Plan 3D de jardin](https://louisdecaumont.fr/services/plan-3d-jardin): terrasse, piscine, plantations et ombres
+- [Modélisation 3D de produit](https://louisdecaumont.fr/services/modelisation-3d-produit): packshots, coloris et vues éclatées
+- [Animation 3D](https://louisdecaumont.fr/services/animation-3d): mécanismes, produits et logos en mouvement
+- [Prix d'une modélisation 3D](https://louisdecaumont.fr/blog/prix-modelisation-3d): tarifs publiés par des prestataires français, avec sources
 - [Visite virtuelle immobilière en 3D](https://louisdecaumont.fr/visite-virtuelle-immobilier): comparaison entre photo 360°, home staging virtuel et maquette 3D
 - [Site internet pour architecte](https://louisdecaumont.fr/site-internet-architecte): contenu d'un site d'architecte, prix, maquettes intégrées
 - [Configurateur 3D](https://louisdecaumont.fr/configurateur-3d): configurateurs sur mesure, compatibles Shopify

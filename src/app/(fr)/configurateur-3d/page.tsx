@@ -156,7 +156,11 @@ export default function ConfigurateurPage() {
               <Link href="/visite-virtuelle-immobilier" className={linkClass}>
                 visite virtuelle immobilière
               </Link>
-              .
+              . Si des images suffisent, la{" "}
+              <Link href="/services/modelisation-3d-produit" className={linkClass}>
+                modélisation 3D de produit
+              </Link>{" "}
+              demande moins de travail qu&apos;un configurateur.
             </p>
           </Prose>
         </ServiceSection>

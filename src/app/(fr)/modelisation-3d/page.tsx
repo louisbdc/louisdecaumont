@@ -5,10 +5,10 @@ import { HammerVignette, ReleaseVignette, Vignette } from "@/components/vignette
 
 const info: ServiceInfo = {
   path: "/modelisation-3d",
-  title: "Modélisation 3D et animation 3D pour site web",
+  title: "Modélisation 3D : infographiste 3D freelance à Lyon",
   heading: "Modélisation et animation 3D",
   description:
-    "Modélisation 3D freelance à Lyon : objets, produits, mécanismes et lieux, animés et intégrés à votre site. Rien à installer pour vos visiteurs. Devis gratuit.",
+    "Modélisation 3D à Lyon et à distance : maison, architecture, jardin, produit, mécanisme. Images, animations et maquettes interactives. Devis gratuit.",
   image: "objets-3d",
   visual: (
     <Vignette
@@ -29,7 +29,18 @@ const examples = [
   { href: "/modelisation-3d-maison", title: "Maison et terrain", image: "/screenshots/3d-maquette-devant.webp" },
   { href: "/visite-virtuelle-immobilier", title: "Visite virtuelle immobilière", image: "/screenshots/3d-cour.webp" },
   { href: "/configurateur-3d", title: "Configurateur 3D", image: "/screenshots/3d-terrasse-gravillons.webp" },
+  { href: "/services/perspective-3d-architecture", title: "Perspective 3D d'architecture", image: "/screenshots/villa-soir.webp" },
+  { href: "/services/modelisation-3d-produit", title: "Produit, packshot et vue éclatée", image: "/screenshots/enceinte-eclatee.webp" },
+  { href: "/services/plan-3d-jardin", title: "Jardin, terrasse et piscine", image: "/screenshots/villa-jardin.webp" },
+  { href: "/services/insertion-paysagere", title: "Insertion paysagère pour un permis", image: "/screenshots/villa-terrain.webp" },
   { href: "/projets/vauvel", title: "Produit dans une boutique en ligne", image: "/screenshots/vauvel.webp" },
+] as const
+
+const readings = [
+  { href: "/projets/modelisation-3d", label: "Lire le projet Modélisation 3D" },
+  { href: "/services/animation-3d", label: "Animation 3D pour un produit, un mécanisme ou un logo" },
+  { href: "/blog/prix-modelisation-3d", label: "Les prix d'une modélisation 3D" },
+  { href: "/blog/modelisation-3d-a-partir-de-photos", label: "Faire un modèle 3D à partir de photos" },
 ] as const
 
 const faq = [
@@ -41,7 +52,7 @@ const faq = [
   {
     question: "Combien coûte une modélisation 3D ?",
     answer:
-      "Le prix se fixe sur devis, gratuitement. Il dépend du nombre d'objets, du niveau de détail et des animations. Une photo et une phrase sur ce que vous voulez montrer suffisent pour commencer.",
+      "Les tarifs publiés par des prestataires français vont de 150 à 600 € pour un packshot de produit et d'environ 400 à 2 500 € HT pour une perspective de bâtiment. Chez moi, le prix se fixe sur devis gratuit, selon le nombre d'objets, le niveau de détail et les animations.",
   },
   {
     question: "La 3D ralentit-elle un site internet ?",
@@ -94,7 +105,7 @@ export default function ModelisationPage() {
   return (
     <ServicePage
       info={info}
-      intro="Un objet, un produit, un mécanisme ou un lieu. Je le modélise, je l'anime et je l'intègre à votre site."
+      intro="Un objet, un produit, un bâtiment ou un jardin. Je le modélise, je l'anime et je vous livre des images ou une maquette à explorer."
       secondaryLink={{ href: "#objets", label: "Voir des objets" }}
       faq={faq}
       contactTitle="Que voulez-vous montrer en 3D ?"
@@ -143,9 +154,15 @@ export default function ModelisationPage() {
               </li>
             ))}
           </ul>
-          <Link href="/projets/modelisation-3d" className={`mt-10 inline-flex min-h-11 items-center text-lg ${linkClass}`}>
-            Lire le projet Modélisation 3D
-          </Link>
+          <ul className="mt-10 space-y-1 text-lg">
+            {readings.map(({ href, label }) => (
+              <li key={href}>
+                <Link href={href} className={`inline-flex min-h-11 items-center ${linkClass}`}>
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </ServiceSection>
       </div>
     </ServicePage>

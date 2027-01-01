@@ -126,8 +126,12 @@ export default function SiteArchitectePage() {
               maquette que votre client explore lui-même
             </Link>
             , sur votre site ou en rendez-vous. Vous restez l&apos;auteur du projet, je le rends visible. Je fais aussi des{" "}
-            <Link href="/modelisation-3d" className={linkClass}>
-              animations 3D pour site web
+            <Link href="/services/perspective-3d-architecture" className={linkClass}>
+              perspectives 3D
+            </Link>{" "}
+            et des{" "}
+            <Link href="/services/insertion-paysagere" className={linkClass}>
+              insertions paysagères
             </Link>
             .
           </p>
