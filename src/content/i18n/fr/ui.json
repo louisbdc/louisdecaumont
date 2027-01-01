@@ -40,7 +40,7 @@
     "services/refonte-site-internet": "Refonte de site internet"
   },
   "cookies": {
-    "text": "Ce site utilise Google Analytics pour mesurer l'audience. Aucun cookie publicitaire n'est déposé.",
+    "text": "Ce site utilise Google Analytics et PostHog pour mesurer l'audience. Aucun cookie publicitaire n'est déposé.",
     "more": "Politique de confidentialité",
     "refuse": "Refuser",
     "accept": "Accepter"

@@ -40,7 +40,7 @@
     "services/refonte-site-internet": "Rediseño web"
   },
   "cookies": {
-    "text": "Este sitio usa Google Analytics para medir su audiencia. No se instala ninguna cookie publicitaria.",
+    "text": "Este sitio usa Google Analytics y PostHog para medir su audiencia. No se instala ninguna cookie publicitaria.",
     "more": "Política de privacidad",
     "refuse": "Rechazar",
     "accept": "Aceptar"

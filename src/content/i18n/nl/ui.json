@@ -40,7 +40,7 @@
     "services/refonte-site-internet": "Website vernieuwen"
   },
   "cookies": {
-    "text": "Deze site gebruikt Google Analytics om bezoeken te meten. Er worden geen advertentiecookies geplaatst.",
+    "text": "Deze site gebruikt Google Analytics en PostHog om bezoeken te meten. Er worden geen advertentiecookies geplaatst.",
     "more": "Privacyverklaring",
     "refuse": "Weigeren",
     "accept": "Accepteren"

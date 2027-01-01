@@ -19,7 +19,7 @@ const sections = [
   },
   {
     title: "La mesure d'audience",
-    text: "Le site utilise Google Analytics 4 pour compter les visites. Les cookies _ga ne sont déposés que si vous acceptez. Si vous refusez, Google peut recevoir un signal technique sans cookie. Aucun cookie publicitaire n'est utilisé.",
+    text: "Le site utilise Google Analytics 4 et PostHog pour compter les visites et comprendre quelles pages sont utiles : pages vues, clics, lenteurs et erreurs. Les cookies _ga et ph_ ne sont déposés que si vous acceptez. Si vous refusez, PostHog n'est pas chargé, et Google peut recevoir un signal technique sans cookie. PostHog conserve ces données dans l'Union européenne, sans votre adresse IP. Votre visite n'est pas filmée et ce que vous écrivez dans le formulaire ne lui est pas envoyé. Aucun cookie publicitaire n'est utilisé.",
   },
   {
     title: "La langue du site",

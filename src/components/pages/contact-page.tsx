@@ -3,6 +3,7 @@
 import { useState, useRef, type ComponentType, type SVGProps, type FormEvent, type ReactNode } from "react"
 import { buttonClass } from "@/components/button-class"
 import type { Ui } from "@/i18n/ui"
+import { track } from "@/lib/posthog"
 import { Mail, Phone, ArrowUpRight, MapPin, Clock, Loader2, CheckCircle, AlertCircle } from "lucide-react"
 import emailjs from "@emailjs/browser"
 
@@ -94,6 +95,7 @@ export function ContactPage({ text, hero }: { readonly text: Ui["contactPage"]; 
       await emailjs.send(serviceId, adminTemplateId, templateParams, publicKey)
 
       setStatus("success")
+      track("contact_form_sent")
       formRef.current.reset()
     } catch (err) {
       setStatus("error")

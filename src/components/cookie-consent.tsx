@@ -3,8 +3,12 @@
 import { useEffect, useState, useCallback } from "react"
 import Link from "next/link"
 import type { Ui } from "@/i18n/ui"
+import { startPostHog, stopPostHog } from "@/lib/posthog"
 
 const STORAGE_KEY = "cookie-consent"
+// L'ancienne valeur « granted » ne couvrait que Google Analytics : ces visiteurs sont interrogés à nouveau.
+const GRANTED = "granted-posthog"
+const DENIED = "denied"
 
 declare global {
   interface Window {
@@ -19,13 +23,15 @@ function updateConsent(granted: boolean) {
     ad_personalization: "denied",
     analytics_storage: granted ? "granted" : "denied",
   })
+  if (granted) void startPostHog()
+  else stopPostHog()
 }
 
 export function CookieConsent({ text, privacyHref }: { readonly text: Ui["cookies"]; readonly privacyHref: string }) {
   const [visible, setVisible] = useState(false)
 
   const handleChoice = useCallback((granted: boolean) => {
-    localStorage.setItem(STORAGE_KEY, granted ? "granted" : "denied")
+    localStorage.setItem(STORAGE_KEY, granted ? GRANTED : DENIED)
     updateConsent(granted)
     setVisible(false)
   }, [])
@@ -33,9 +39,9 @@ export function CookieConsent({ text, privacyHref }: { readonly text: Ui["cookie
   useEffect(() => {
     const stored = localStorage.getItem(STORAGE_KEY)
 
-    if (stored === "granted") {
+    if (stored === GRANTED) {
       updateConsent(true)
-    } else if (!stored) {
+    } else if (stored !== DENIED) {
       setVisible(true)
     }
 

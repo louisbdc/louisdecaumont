@@ -40,7 +40,7 @@
     "services/refonte-site-internet": "Website-Relaunch"
   },
   "cookies": {
-    "text": "Diese Website nutzt Google Analytics zur Reichweitenmessung. Werbe-Cookies werden nicht gesetzt.",
+    "text": "Diese Website nutzt Google Analytics und PostHog zur Reichweitenmessung. Werbe-Cookies werden nicht gesetzt.",
     "more": "Zur Datenschutzerklärung",
     "refuse": "Ablehnen",
     "accept": "Akzeptieren"
