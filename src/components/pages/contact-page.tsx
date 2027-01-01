@@ -4,8 +4,8 @@ import { useState, useRef, type ComponentType, type SVGProps, type FormEvent, ty
 import { buttonClass } from "@/components/button-class"
 import type { Ui } from "@/i18n/ui"
 import { track } from "@/lib/posthog"
+import { sendEmail } from "@/lib/send-email"
 import { Mail, Phone, ArrowUpRight, MapPin, Clock, Loader2, CheckCircle, AlertCircle } from "lucide-react"
-import emailjs from "@emailjs/browser"
 
 function GithubIcon(props: SVGProps<SVGSVGElement>) {
   return (
@@ -92,10 +92,11 @@ export function ContactPage({ text, hero }: { readonly text: Ui["contactPage"]; 
     }
 
     try {
-      await emailjs.send(serviceId, adminTemplateId, templateParams, publicKey)
+      await sendEmail({ serviceId, templateId: adminTemplateId, publicKey, params: templateParams })
 
       setStatus("success")
       track("contact_form_sent")
+      window.gtag?.("event", "generate_lead")
       formRef.current.reset()
     } catch (err) {
       setStatus("error")

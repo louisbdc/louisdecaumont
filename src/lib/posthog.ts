@@ -1,4 +1,5 @@
 import type { PostHog } from "posthog-js"
+import { storage } from "@/lib/storage"
 
 /** Chemin du site qui relaie vers PostHog (voir next.config.ts) : les bloqueurs coupent son domaine. */
 const RELAY_PATH = "/relais"
@@ -20,7 +21,7 @@ async function load(token: string, host: string) {
   return posthog
 }
 
-export const isPostHogRefused = () => localStorage.getItem(REFUSED_KEY) !== null
+export const isPostHogRefused = () => storage.get(REFUSED_KEY) !== null
 
 /** Charge PostHog dès l'arrivée, sauf si le visiteur l'a coupé. */
 export async function startPostHog() {
@@ -44,11 +45,11 @@ export async function startPostHog() {
 /** Coupe la mesure et efface ses cookies, ou la rétablit. */
 export function setPostHogRefused(refused: boolean) {
   if (refused) {
-    localStorage.setItem(REFUSED_KEY, "1")
+    storage.set(REFUSED_KEY, "1")
     client?.then((posthog) => posthog.opt_out_capturing()).catch(() => undefined)
     return
   }
-  localStorage.removeItem(REFUSED_KEY)
+  storage.set(REFUSED_KEY, null)
   void startPostHog()
 }
 

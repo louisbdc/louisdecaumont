@@ -4,6 +4,7 @@ import { useEffect, useState, useCallback } from "react"
 import Link from "next/link"
 import type { Ui } from "@/i18n/ui"
 import { isPostHogRefused, setPostHogRefused, startPostHog } from "@/lib/posthog"
+import { storage } from "@/lib/storage"
 
 const STORAGE_KEY = "cookie-consent"
 const GRANTED = "granted"
@@ -14,7 +15,7 @@ const OLD_DENIED = "denied"
 
 declare global {
   interface Window {
-    gtag: (...args: unknown[]) => void
+    gtag?: (...args: unknown[]) => void
   }
 }
 
@@ -33,19 +34,19 @@ export function CookieConsent({ text, privacyHref }: { readonly text: Ui["cookie
   const [settings, setSettings] = useState<{ readonly refused: boolean } | null>(null)
 
   const handleChoice = useCallback((granted: boolean) => {
-    localStorage.setItem(STORAGE_KEY, granted ? GRANTED : DENIED)
+    storage.set(STORAGE_KEY, granted ? GRANTED : DENIED)
     updateConsent(granted)
     setVisible(false)
     setSettings(null)
   }, [])
 
   useEffect(() => {
-    const stored = localStorage.getItem(STORAGE_KEY)
+    const stored = storage.get(STORAGE_KEY)
 
     if (stored === OLD_DENIED) {
       // Cette personne a refusé toute mesure : son refus vaut aussi pour PostHog.
       setPostHogRefused(true)
-      localStorage.setItem(STORAGE_KEY, DENIED)
+      storage.set(STORAGE_KEY, DENIED)
     } else {
       void startPostHog()
     }
