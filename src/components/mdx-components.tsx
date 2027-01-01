@@ -1,7 +1,41 @@
+import Image from "next/image"
 import Link from "next/link"
+import { Film } from "@/components/film"
+import { ImageCompare } from "@/components/image-compare"
+import { ImagePicker } from "@/components/image-picker"
+import { ImageSteps } from "@/components/image-steps"
 import type { Locale } from "@/i18n/config"
 import { localizeHref } from "@/i18n/paths"
 import { getUi } from "@/i18n/ui"
+
+interface CompareProps {
+  readonly label: string
+  readonly before: string
+  readonly after: string
+  readonly beforelabel?: string
+  readonly afterlabel?: string
+}
+
+interface StepsProps {
+  readonly label: string
+  readonly alt: string
+  /** Chemin des images, {n} tenant la place du numéro : « /3d/demontage-{n}.webp ». */
+  readonly src: string
+  readonly count?: string
+  /** Noms des étapes séparés par « ; ». Sans eux, count donne le nombre d'images. */
+  readonly names?: string
+  /** Numéro de l'image affichée à l'arrivée, à partir de 0. */
+  readonly start?: string
+}
+
+interface FilmTagProps {
+  readonly name: string
+  readonly description: string
+  readonly src: string
+  readonly poster: string
+  readonly duration: string
+  readonly date: string
+}
 
 const mdxComponents = {
   h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
@@ -127,6 +161,66 @@ export function articleComponents(locale: Locale) {
         tabIndex={0}
       >
         <table className="w-full text-sm" {...props} />
+      </div>
+    ),
+  }
+}
+
+/** Images, curseurs et vidéos des fichiers MDX (qui ne transmettent ici que du texte). */
+export function mediaComponents(locale: Locale, { className, sizes }: { readonly className: string; readonly sizes: string }) {
+  const { service } = getUi(locale)
+  return {
+    Picture: ({ src, alt, caption }: { readonly src: string; readonly alt: string; readonly caption?: string }) => (
+      <figure className={className}>
+        <Image
+          src={src}
+          alt={alt}
+          width={1280}
+          height={800}
+          sizes={sizes}
+          className="aspect-[16/10] w-full rounded-xl object-cover object-top"
+        />
+        {caption && <figcaption className="mt-3 text-muted-foreground">{caption}</figcaption>}
+      </figure>
+    ),
+    Compare: ({ label, before, after, beforelabel = service.before, afterlabel = service.after }: CompareProps) => (
+      <div className={className}>
+        <ImageCompare
+          label={label}
+          before={{ src: before, alt: beforelabel, label: beforelabel }}
+          after={{ src: after, alt: afterlabel, label: afterlabel }}
+          sizes={sizes}
+        />
+      </div>
+    ),
+    /** options : « Nom|/image.webp; Nom|/image.webp ». */
+    Picker: ({ legend, options, alt }: { readonly legend: string; readonly options: string; readonly alt: string }) => (
+      <div className={className}>
+        <ImagePicker
+          legend={legend}
+          options={options.split(";").map((option) => {
+            const [label, src] = option.trim().split("|")
+            return { label, src, alt: `${alt} ${locale === "de" ? label : label.toLocaleLowerCase(locale)}` }
+          })}
+          sizes={sizes}
+        />
+      </div>
+    ),
+    Steps: ({ label, alt, src, count, names, start = "0" }: StepsProps) => {
+      const labels = names?.split(";").map((name) => name.trim())
+      const steps = Array.from({ length: labels?.length ?? Number(count) }, (_, index) => ({
+        src: src.replace("{n}", String(index)),
+        label: labels?.[index],
+      }))
+      return (
+        <div className={className}>
+          <ImageSteps steps={steps} label={label} alt={alt} start={Number(start)} />
+        </div>
+      )
+    },
+    Film: (props: FilmTagProps) => (
+      <div className={className}>
+        <Film {...props} locale={locale} />
       </div>
     ),
   }

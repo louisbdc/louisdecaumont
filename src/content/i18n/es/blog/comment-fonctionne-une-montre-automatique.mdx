@@ -1,0 +1,59 @@
+---
+slug: "como-funciona-un-reloj-automatico"
+title: "¿Cómo funciona un reloj automático? El mecanismo por dentro"
+seoTitle: "Reloj automático: cómo funciona el mecanismo"
+description: "Rotor, barrilete, tren de rodaje, escape y volante: el mecanismo de un reloj automático desmontado en 3D, para entender cómo se da cuerda solo."
+keywords: ["cómo funciona un reloj automático", "mecanismo reloj automático", "partes de un reloj mecánico", "vista explosionada reloj", "movimiento mecánico reloj"]
+coverAlt: "Mecanismo de un reloj automático en 3D: rotor dorado, volante, espiral azul, rubíes y tornillos azulados"
+faq:
+  - question: "¿Un reloj automático lleva pila?"
+    answer: "No. Una masa gira cuando mueves la muñeca y da cuerda a un muelle. Ese muelle es el que hace avanzar las agujas."
+  - question: "¿Cuánto tiempo funciona un reloj automático sin llevarlo puesto?"
+    answer: "Depende del muelle. Muchos aguantan entre un día y medio y tres días. El Sellita SW200-1, un calibre muy extendido, anuncia 41 horas."
+  - question: "¿Qué significa 28.800 alternancias por hora?"
+    answer: "El volante cambia de sentido 8 veces por segundo, es decir, 4 idas y vueltas. Por eso el segundero parece deslizarse en lugar de saltar cada segundo."
+  - question: "¿Para qué sirven los rubíes de un reloj?"
+    answer: "Sirven de cojinetes para los ejes que giran. El rubí sintético es duro y liso: limita el rozamiento y el desgaste. No es un adorno."
+  - question: "¿Qué diferencia hay entre un reloj automático y uno mecánico?"
+    answer: "Un reloj automático es un reloj mecánico que se da cuerda con los movimientos de la muñeca. En un reloj mecánico de cuerda manual hay que girar la corona."
+---
+
+Un reloj automático no lleva pila. El movimiento de la muñeca hace girar una masa, la masa da cuerda a un muelle y el muelle empuja un tren de engranajes. Una pequeña rueda oscilante impide que ese muelle se descargue de golpe: ella es la que marca la hora con exactitud.
+
+Modelé un reloj entero en Blender para seguir este recorrido.
+
+<Picker legend="Elige una vista" options="Montado|/3d/montre.webp; Abierto|/3d/montre-eclatee.webp; Mecanismo|/3d/montre-mouvement.webp" alt="Reloj automático modelado en 3D, vista" />
+
+Es un reloj inventado, sin marca. Algunas piezas están simplificadas para que se entiendan bien.
+
+## De la muñeca a la aguja, en cinco pasos
+
+1. **El rotor** es una media luna pesada y descentrada. Gira con cada gesto.
+2. **El barrilete** es un tambor que contiene el muelle. El rotor le da cuerda a través de varios engranajes.
+3. **El tren de rodaje** transmite la fuerza y multiplica la velocidad, rueda tras rueda.
+4. **El escape** deja pasar la energía diente a diente. Es el que hace tic tac.
+5. **El volante** oscila gracias a un muelle muy fino, la espiral. Marca el ritmo.
+
+## Por qué no se rompe el muelle
+
+El reloj se lleva todo el día y el rotor gira con cada gesto. Cuando el muelle está lleno, su extremo [resbala contra la pared del barrilete](https://en.wikipedia.org/wiki/Automatic_watch) en lugar de tensarse más.
+
+## Ocho latidos por segundo
+
+El volante de nuestro modelo está pensado para 28.800 alternancias por hora, es decir, ocho por segundo. Otros calibres laten a [18.000, 21.600 o 36.000](https://en.wikipedia.org/wiki/Mechanical_watch). Un ritmo más rápido resiste mejor los pequeños golpes, pero pide más energía.
+
+Como referencia, el [Sellita SW200-1](https://www.sellita.ch/images/documents/Catalogue2024_ENG.pdf), fabricado en Suiza, late a 28.800, tiene 26 rubíes y anuncia 41 horas de reserva de marcha.
+
+## ¿Y la precisión?
+
+Un reloj mecánico adelanta o atrasa unos segundos al día. Para llevar el título de cronómetro, un calibre mecánico debe quedarse de media [entre -4 y +6 segundos al día](https://en.wikipedia.org/wiki/COSC) en las pruebas del COSC, el organismo suizo de control. Un reloj de cuarzo barato suele hacerlo mejor. Nadie elige un mecanismo mecánico por la precisión.
+
+## Los acabados que se ven
+
+Las rayas regulares de los puentes se llaman franjas de Ginebra. Los tornillos azules deben su color al calentamiento del acero. En el modelo 3D, estos detalles vienen del material: un relieve muy ligero basta para atrapar la luz.
+
+## Lo que este ejemplo enseña para un producto
+
+Un objeto tan pequeño se fotografía mal: hay que desmontarlo, limpiarlo e iluminarlo muy de cerca. En 3D se abre el reloj sin estropearlo, se cambia el color de la esfera y se mantiene la misma iluminación. Mira el [modelado 3D de productos](/services/modelisation-3d-produit) o el [vídeo de producto en 3D](/blog/video-produit-3d) para ponerlo en movimiento.
+
+Para profundizar en la mecánica, [la explicación interactiva de Bartosz Ciechanowski](https://ciechanow.ski/mechanical-watch/) es extraordinaria.

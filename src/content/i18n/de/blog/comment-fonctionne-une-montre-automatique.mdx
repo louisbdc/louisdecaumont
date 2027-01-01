@@ -1,0 +1,59 @@
+---
+slug: "wie-funktioniert-eine-automatikuhr"
+title: "Wie funktioniert eine Automatikuhr? Das Uhrwerk in der Explosionsdarstellung"
+seoTitle: "Wie funktioniert eine Automatikuhr? Das Uhrwerk in 3D"
+description: "Rotor, Federhaus, Räderwerk, Hemmung, Unruh: das Uhrwerk einer Automatikuhr in 3D zerlegt, um zu verstehen, wie sie sich von selbst aufzieht."
+keywords: ["wie funktioniert eine automatikuhr", "automatikuhr funktionsweise", "automatik uhrwerk", "uhrwerk aufbau", "mechanisches uhrwerk explosionszeichnung"]
+coverAlt: "Uhrwerk einer Automatikuhr in 3D: goldene Schwungmasse, Unruh, blaue Spiralfeder, Rubine und gebläute Schrauben"
+faq:
+  - question: "Hat eine Automatikuhr eine Batterie?"
+    answer: "Nein. Eine Schwungmasse dreht sich, wenn Sie das Handgelenk bewegen, und spannt eine Feder. Diese Feder treibt die Zeiger an."
+  - question: "Wie lange läuft eine Automatikuhr, wenn man sie nicht trägt?"
+    answer: "Das hängt von der Feder ab. Viele halten zwischen anderthalb und drei Tagen. Das Sellita SW200-1, ein sehr verbreitetes Werk, gibt 41 Stunden an."
+  - question: "Was bedeuten 28.800 Halbschwingungen pro Stunde?"
+    answer: "Die Unruh wechselt 8-mal pro Sekunde die Richtung, also 4 Mal hin und her. Deshalb scheint der Sekundenzeiger zu gleiten, statt jede Sekunde zu springen."
+  - question: "Wozu dienen die Rubine in einer Uhr?"
+    answer: "Sie dienen als Lager für die drehenden Achsen. Synthetischer Rubin ist hart und glatt: Er verringert Reibung und Verschleiß. Er ist keine Verzierung."
+  - question: "Was ist der Unterschied zwischen einer Automatikuhr und einer mechanischen Uhr?"
+    answer: "Eine Automatikuhr ist eine mechanische Uhr, die sich durch die Bewegungen des Handgelenks aufzieht. Bei einer mechanischen Uhr mit Handaufzug muss man an der Krone drehen."
+---
+
+Eine Automatikuhr hat keine Batterie. Die Bewegung des Handgelenks dreht eine Schwungmasse, die Masse spannt eine Feder, und die Feder treibt eine Reihe von Zahnrädern an. Ein kleines schwingendes Rad verhindert, dass sich die Feder auf einmal entspannt: Es sorgt dafür, dass die Zeit stimmt.
+
+Ich habe eine ganze Uhr in Blender modelliert, um diesen Weg zu verfolgen.
+
+<Picker legend="Wählen Sie eine Ansicht" options="Zusammengebaut|/3d/montre.webp; Geöffnet|/3d/montre-eclatee.webp; Uhrwerk|/3d/montre-mouvement.webp" alt="In 3D modellierte Automatikuhr, Ansicht" />
+
+Es ist eine erfundene Uhr ohne Marke. Einige Teile sind vereinfacht, damit sie lesbar bleiben.
+
+## Vom Handgelenk zum Zeiger in fünf Schritten
+
+1. **Die Schwungmasse** ist ein schwerer, außermittig gelagerter Halbmond. Sie dreht sich bei jeder Bewegung.
+2. **Das Federhaus** ist eine Trommel mit der Feder darin. Die Masse zieht sie über einige Zahnräder auf.
+3. **Das Räderwerk** überträgt die Kraft und erhöht das Tempo, Rad für Rad.
+4. **Die Hemmung** lässt die Energie Zahn für Zahn durch. Von ihr kommt das Ticken.
+5. **Die Unruh** schwingt mit Hilfe einer sehr feinen Feder, der Spiralfeder. Sie gibt den Takt an.
+
+## Warum die Feder nicht reißt
+
+Man trägt die Uhr den ganzen Tag, und die Masse dreht sich bei jeder Bewegung. Ist die Feder voll gespannt, [rutscht ihr Ende an der Wand des Federhauses entlang](https://en.wikipedia.org/wiki/Automatic_watch), statt sich noch weiter zu spannen.
+
+## Acht Schläge pro Sekunde
+
+Die Unruh unseres Modells ist für 28.800 Halbschwingungen pro Stunde ausgelegt, also acht pro Sekunde. Andere Werke schlagen mit [18.000, 21.600 oder 36.000](https://en.wikipedia.org/wiki/Mechanical_watch). Ein schnellerer Takt verträgt kleine Stöße besser, braucht aber mehr Energie.
+
+Zum Vergleich: Das in der Schweiz gefertigte [Sellita SW200-1](https://www.sellita.ch/images/documents/Catalogue2024_ENG.pdf) schlägt mit 28.800, hat 26 Rubine und gibt 41 Stunden Gangreserve an.
+
+## Und die Genauigkeit?
+
+Eine mechanische Uhr geht pro Tag einige Sekunden vor oder nach. Um sich Chronometer nennen zu dürfen, muss ein mechanisches Werk in den Tests der COSC, der Schweizer Prüfstelle, im Mittel [zwischen -4 und +6 Sekunden pro Tag](https://en.wikipedia.org/wiki/COSC) bleiben. Eine günstige Quarzuhr ist oft genauer. Ein mechanisches Werk wählt man nicht wegen der Genauigkeit.
+
+## Die sichtbaren Verzierungen
+
+Die regelmäßigen Streifen auf den Brücken heißen Genfer Streifen. Die blauen Schrauben verdanken ihre Farbe dem Erhitzen des Stahls. Beim 3D-Modell kommen diese Details aus dem Material: Ein ganz leichtes Relief reicht, um das Licht einzufangen.
+
+## Was dieses Beispiel für ein Produkt zeigt
+
+Ein so kleines Objekt lässt sich schlecht fotografieren: Man muss es zerlegen, reinigen und aus nächster Nähe ausleuchten. In 3D öffnet man die Uhr, ohne sie zu beschädigen, ändert die Farbe des Zifferblatts und behält dieselbe Beleuchtung. Sehen Sie sich die [3D-Produktvisualisierung](/services/modelisation-3d-produit) an, oder das [3D-Produktvideo](/blog/video-produit-3d), um die Uhr in Bewegung zu bringen.
+
+Wer tiefer in die Mechanik einsteigen will: [Die interaktive Erklärung von Bartosz Ciechanowski](https://ciechanow.ski/mechanical-watch/) ist hervorragend.

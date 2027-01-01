@@ -53,3 +53,6 @@ squirrel.toml
 
 # sauvegardes automatiques de Blender
 *.blend1
+
+# caches Python des scripts Blender
+__pycache__/

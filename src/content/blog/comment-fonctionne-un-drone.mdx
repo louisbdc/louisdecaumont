@@ -1,0 +1,85 @@
+---
+title: "Comment fonctionne un drone ? La vue éclatée, pièce par pièce"
+seoTitle: "Comment fonctionne un drone : vue éclatée et composants"
+description: "Moteurs, hélices, contrôleur de vol, nacelle, batterie : un drone pliable démonté en 3D, pièce par pièce, et ce qui change sur un drone FPV."
+date: "2027-01-01"
+keywords: ["comment fonctionne un drone", "composants d'un drone", "drone fpv composants", "vue éclatée drone", "drone fpv", "schéma drone"]
+cover: "/3d/drone.webp"
+coverAlt: "Drone pliable modélisé en 3D, hélices déployées et caméra sur sa nacelle"
+faq:
+  - question: "Pourquoi un drone a-t-il quatre hélices ?"
+    answer: "Deux tournent dans un sens et deux dans l'autre : leurs effets de rotation s'annulent et l'appareil ne tourne pas sur lui-même. En variant la vitesse de chaque moteur, le drone monte, s'incline ou pivote, sans aucune autre pièce mobile."
+  - question: "Quels sont les composants d'un drone FPV ?"
+    answer: "Un châssis rigide, quatre moteurs et leurs hélices, des variateurs de vitesse, un contrôleur de vol, une batterie LiPo, un récepteur radio, une caméra et un émetteur vidéo qui envoie l'image aux lunettes du pilote."
+  - question: "Quelle différence entre un drone FPV et un drone à caméra ?"
+    answer: "Le drone à caméra se stabilise seul et tient sa position, sa caméra est montée sur une nacelle. Le drone FPV se pilote en immersion avec des lunettes, souvent sans stabilisation automatique."
+  - question: "Faut-il déclarer un drone en France ?"
+    answer: "L'exploitant doit s'enregistrer si le drone pèse plus de 250 g, ou s'il porte une caméra ou un micro et n'est pas un jouet. Au-dessus de 800 g, l'appareil doit aussi émettre un signalement électronique."
+  - question: "Ce modèle 3D est-il celui d'un vrai drone ?"
+    answer: "Non. Il s'inspire des drones pliables vendus par des marques comme DJI, mais la forme et l'intérieur sont dessinés par moi. Il n'est lié à aucune marque."
+related: ["vue-eclatee-3d", "comment-fonctionne-une-montre-automatique", "video-produit-3d"]
+---
+
+Un drone tient en l'air parce que quatre moteurs poussent l'air vers le bas, et parce qu'un petit ordinateur corrige leur vitesse en permanence. Pour le montrer, j'en ai modélisé un dans Blender, puis je l'ai ouvert.
+
+<Picker legend="Choisissez une vue" options="Ouvert|/3d/drone-eclate.webp; Monté|/3d/drone.webp" alt="Drone pliable modélisé en 3D," />
+
+Il s'inspire des drones pliables du commerce, comme ceux de DJI. Ce n'est pas la copie d'un modèle précis et il n'est lié à aucune marque.
+
+## Les composants, de haut en bas
+
+| Pièce | Son rôle |
+|---|---|
+| Coque | Protège l'électronique et porte les capteurs qui repèrent les obstacles |
+| Antenne GPS | Donne la position, pour rester sur place et revenir au départ |
+| Dissipateur et ventilateur | Évacuent la chaleur des puces |
+| Carte principale | Porte le contrôleur de vol, le traitement vidéo et la commande des moteurs |
+| Batterie | Alimente le tout, souvent en lithium-polymère |
+| Bras | Éloignent les hélices du corps et se replient pour le transport |
+| Moteurs et hélices | Créent la poussée |
+| Nacelle | Garde la caméra droite quand le drone s'incline |
+
+## Les hélices tournent deux par deux
+
+Une hélice qui tourne dans un sens fait tourner l'appareil dans l'autre. Sur un [quadricoptère](https://en.wikipedia.org/wiki/Quadcopter), deux hélices tournent donc dans le sens des aiguilles d'une montre et deux dans le sens inverse. Les effets s'annulent.
+
+Pour pivoter, le drone accélère une paire et ralentit l'autre. Pour avancer, il pousse plus fort à l'arrière et s'incline. Tout passe par la vitesse des moteurs.
+
+Ces moteurs n'ont pas de balais. Les bobines de cuivre restent fixes, et la cloche qui porte les aimants tourne autour.
+
+## Le contrôleur de vol
+
+C'est lui qui fait le travail difficile. Il lit un gyroscope et un accéléromètre, calcule l'inclinaison et envoie un ordre à chaque variateur, le circuit qui règle la vitesse d'un moteur. La [documentation de PX4](https://docs.px4.io/main/en/getting_started/px4_basic_concepts), un pilote automatique libre, décrit bien cette chaîne.
+
+## La nacelle garde l'image droite
+
+<Picture src="/3d/drone-nacelle.webp" alt="Gros plan en 3D sur la nacelle et la caméra d'un drone, sous la coque" caption="La caméra est tenue par trois petits moteurs, un par axe." />
+
+Quand le drone penche, la nacelle penche d'autant dans l'autre sens. Des plots souples absorbent les vibrations. Sur un appareil du commerce, tout cela tient dans très peu de place : le [DJI Mini 4 Pro](https://www.dji.com/mini-4-pro/specs) pèse moins de 249 g, avec une nacelle à trois axes.
+
+## Et sur un drone FPV ?
+
+FPV veut dire « vue à la première personne » : le pilote porte des lunettes et voit ce que voit le drone.
+
+| | Drone à caméra | Drone FPV |
+|---|---|---|
+| Pilotage | Stabilisé, tient sa position | Souvent entièrement manuel |
+| Image pour le pilote | Sur un écran | Dans des lunettes, avec très peu de retard |
+| Caméra | Sur une nacelle | Fixée au châssis |
+| Structure | Coque fermée | Châssis ouvert, facile à réparer |
+| Usage | Photo, vidéo, inspection | Course, figures, plans rapides |
+
+## Les règles à connaître en France
+
+Le [ministère chargé des transports](https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte) résume la catégorie « ouverte », celle des loisirs et de beaucoup d'usages simples :
+
+- 120 m de hauteur au maximum ;
+- pas de vol de nuit, ni dans l'espace public en agglomération ;
+- 14 ans au minimum ;
+- jamais au-dessus d'un rassemblement de personnes.
+
+En immersion, une seconde personne doit garder le drone à l'œil, comme le rappelle [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34630). Ces règles changent : vérifiez-les avant de voler.
+
+## Comment ce drone a été modélisé
+
+Chaque pièce est un objet séparé, placé sur un axe. Il suffit ensuite d'écarter les pièces pour obtenir la vue éclatée, ou d'animer cet écart pour en faire une vidéo. C'est la méthode que j'utilise pour une [modélisation 3D de produit](/services/modelisation-3d-produit). Le principe est expliqué dans l'article sur la [vue éclatée en 3D](/blog/vue-eclatee-3d).

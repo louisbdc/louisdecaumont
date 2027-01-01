@@ -415,3 +415,29 @@ body {
     }
   }
 }
+
+/* Curseur des suites d'images : une piste fine, une poignée facile à attraper au doigt. */
+.curseur {
+  appearance: none;
+  background: linear-gradient(var(--color-muted-foreground), var(--color-muted-foreground)) center / 100% 4px no-repeat;
+}
+.curseur::-webkit-slider-thumb {
+  appearance: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--color-foreground);
+  cursor: grab;
+}
+.curseur::-moz-range-thumb {
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-foreground);
+  cursor: grab;
+}
+@media (forced-colors: active) {
+  .curseur,
+  .curseur::-webkit-slider-thumb { appearance: auto; }
+}

@@ -1,0 +1,70 @@
+---
+slug: "3d-exploded-view"
+title: "3D exploded view: definition, examples and method"
+seoTitle: "3D exploded view: definition, examples and method"
+description: "What an exploded view is for, how to make one and with which software. Four 3D examples to open up: a portable speaker, a drone, a watch and a driver."
+keywords: ["exploded view", "3d exploded view", "how to make an exploded view", "exploded view software", "exploded view drawing", "exploded diagram"]
+coverAlt: "3D exploded view of a portable speaker, all the parts lined up diagonally"
+faq:
+  - question: "What is an exploded view?"
+    answer: "A drawing or image that moves the parts of an object apart along their assembly axes. You see each part and understand the order in which they fit together."
+  - question: "Which software can make an exploded view?"
+    answer: "SolidWorks and Fusion have a tool designed for it, working from a design assembly. Blender is free and gives a very realistic render, but the parts are placed by hand or by script."
+  - question: "Can you make an exploded view from photos?"
+    answer: "Yes, by modelling the parts from photos and dimensions. You need to be able to take the object apart, or to have its drawings."
+  - question: "What is the difference between an exploded view and a cross-section?"
+    answer: "An exploded view moves the parts apart without cutting them. A cross-section slices the object and leaves each part in place. The first shows assembly, the second how it works."
+  - question: "Can an exploded view be animated?"
+    answer: "Yes. Once the parts are separated, the same model gives an image, a video or an animation that the visitor controls by scrolling the page."
+---
+
+An exploded view moves the parts of an object apart to show how it is made. You find them in assembly instructions, spare parts catalogues, patents and, more and more, on product pages.
+
+The best thing is to try one.
+
+<Steps label="Take the speaker apart" alt="Portable speaker opening piece by piece in 3D" src="/3d/demontage-{n}.webp" count="32" start="14" />
+
+This speaker does not exist. I designed it and modelled it in Blender.
+
+## What an exploded view is for
+
+- **Assembling or repairing.** The order of the parts can be read without text.
+- **Ordering a part.** Each item has a number that points to a list.
+- **Selling.** A well-made inside justifies a price better than a list of features.
+- **Protecting.** US patents accept exploded views, provided the [parts are grouped by a bracket](https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.html).
+
+## An idea from the Renaissance
+
+The first ones go back to the notebooks of [Mariano Taccola](https://en.wikipedia.org/wiki/Exploded-view_drawing), an engineer from Siena in the early 15th century. Leonardo da Vinci then took the technique very far. A [lifting machine from 1478](https://www.lindahall.org/leonardo-da-vinci/), in the Codex Atlanticus, shows the assembled mechanism on the left and its separated parts on the right. We would do the same today.
+
+## Four examples
+
+<Picker legend="Choose an object" options="Portable speaker|/3d/enceinte-eclatee.webp; Drone|/3d/drone-eclate.webp; Watch|/3d/montre-eclatee.webp; Driver|/3d/haut-parleur-eclate.webp" alt="3D exploded view:" />
+
+The portable speaker, the watch and the driver open along a single axis. The [drone](/blog/comment-fonctionne-un-drone) needs several: the shell lifts, the camera moves forward, the arms spread out. With too many directions, you lose the reader.
+
+## How to make one
+
+1. **Separate the parts.** One object per part, with its real name. In Blender, a single-block model can be split with [Separate By Loose Parts](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html).
+2. **Choose the assembly axis.** The one along which the parts really go in.
+3. **Space according to size.** A thick part needs more room than a screw.
+4. **Tilt the whole thing.** From the front, parts hide each other. At three quarters, you see their thickness.
+5. **Light each material.** Metal needs large bright surfaces to reflect, black plastic needs a bright outline.
+
+The most common mistake is the same gap everywhere. Small parts then float far from everything, and large ones touch.
+
+## Which software to choose
+
+| Software | Who it is for | Exploded view |
+|---|---|---|
+| SolidWorks | Engineering offices | In steps, from the assembly |
+| Fusion | Designers, prototypes | [Automatic or manual](https://help.autodesk.com/cloudhelp/ENU/Fusion-Animate/files/ANI-EXPLODE-ALL-LEVELS.htm), in the Animation workspace |
+| Blender | Realistic images and videos | By hand or by script, free |
+
+If you already have a design file, start from it. A STEP export keeps the parts separate and saves a lot of time.
+
+## Image, video or animation?
+
+An image is enough for a manual. A [video](/blog/video-produit-3d) suits social media and a product page. An [animation in the page](/services/site-web-3d) follows the visitor's finger. One model can give all three: it is the modelling that takes time.
+
+Do you have an object to open up? Describe it on the [3D product modelling](/services/modelisation-3d-produit) page.

@@ -1,0 +1,83 @@
+---
+slug: "como-funciona-un-dron"
+title: "¿Cómo funciona un dron? Vista explosionada pieza a pieza"
+seoTitle: "Cómo funciona un dron: piezas y vista explosionada"
+description: "Motores, hélices, controladora de vuelo, estabilizador y batería: un dron plegable desmontado en 3D, pieza a pieza, y qué cambia en un dron FPV."
+keywords: ["cómo funciona un dron", "partes de un dron", "componentes de un dron fpv", "vista explosionada dron", "dron fpv", "esquema de un dron"]
+coverAlt: "Dron plegable modelado en 3D, con las hélices desplegadas y la cámara en su estabilizador"
+faq:
+  - question: "¿Por qué un dron tiene cuatro hélices?"
+    answer: "Dos giran en un sentido y dos en el otro: sus efectos de giro se anulan y el aparato no da vueltas sobre sí mismo. Variando la velocidad de cada motor, el dron sube, se inclina o pivota, sin ninguna otra pieza móvil."
+  - question: "¿Cuáles son los componentes de un dron FPV?"
+    answer: "Un chasis rígido, cuatro motores con sus hélices, variadores de velocidad, una controladora de vuelo, una batería LiPo, un receptor de radio, una cámara y un transmisor de vídeo que envía la imagen a las gafas del piloto."
+  - question: "¿Qué diferencia hay entre un dron FPV y un dron con cámara?"
+    answer: "El dron con cámara se estabiliza solo y mantiene su posición, y su cámara va montada en un estabilizador. El dron FPV se pilota en inmersión con gafas, a menudo sin estabilización automática."
+  - question: "¿Hay que registrar un dron en Francia?"
+    answer: "En Francia, el operador debe registrarse si el dron pesa más de 250 g, o si lleva cámara o micrófono y no es un juguete. Por encima de 800 g, el aparato también debe emitir una señal de identificación electrónica. En otro país, comprueba sus normas."
+  - question: "¿Este modelo 3D es el de un dron real?"
+    answer: "No. Se inspira en los drones plegables que venden marcas como DJI, pero la forma y el interior los he dibujado yo. No está vinculado a ninguna marca."
+---
+
+Un dron se mantiene en el aire porque cuatro motores empujan el aire hacia abajo y porque un pequeño ordenador corrige su velocidad sin parar. Para enseñarlo, modelé uno en Blender y después lo abrí.
+
+<Picker legend="Elige una vista" options="Abierto|/3d/drone-eclate.webp; Montado|/3d/drone.webp" alt="Dron plegable modelado en 3D," />
+
+Se inspira en los drones plegables que se venden en las tiendas, como los de DJI. No es la copia de un modelo concreto y no está vinculado a ninguna marca.
+
+## Los componentes, de arriba abajo
+
+| Pieza | Su función |
+|---|---|
+| Carcasa | Protege la electrónica y lleva los sensores que detectan los obstáculos |
+| Antena GPS | Da la posición, para quedarse en el sitio y volver al punto de partida |
+| Disipador y ventilador | Evacúan el calor de los chips |
+| Placa principal | Lleva la controladora de vuelo, el procesado de vídeo y el control de los motores |
+| Batería | Alimenta todo, a menudo de polímero de litio |
+| Brazos | Alejan las hélices del cuerpo y se pliegan para el transporte |
+| Motores y hélices | Generan el empuje |
+| Estabilizador (gimbal) | Mantiene la cámara recta cuando el dron se inclina |
+
+## Las hélices giran de dos en dos
+
+Una hélice que gira en un sentido hace girar el aparato en el otro. Por eso, en un [cuadricóptero](https://en.wikipedia.org/wiki/Quadcopter), dos hélices giran en el sentido de las agujas del reloj y dos en sentido contrario. Los efectos se anulan.
+
+Para pivotar, el dron acelera un par y frena el otro. Para avanzar, empuja más fuerte por detrás y se inclina. Todo pasa por la velocidad de los motores.
+
+Estos motores no tienen escobillas. Las bobinas de cobre se quedan fijas y la campana que lleva los imanes gira alrededor.
+
+## La controladora de vuelo
+
+Ella hace el trabajo difícil. Lee un giroscopio y un acelerómetro, calcula la inclinación y envía una orden a cada variador, el circuito que regula la velocidad de un motor. La [documentación de PX4](https://docs.px4.io/main/en/getting_started/px4_basic_concepts), un piloto automático libre, describe bien esta cadena.
+
+## El estabilizador mantiene la imagen recta
+
+<Picture src="/3d/drone-nacelle.webp" alt="Primer plano en 3D del estabilizador y la cámara de un dron, bajo la carcasa" caption="La cámara va sujeta por tres motores pequeños, uno por eje." />
+
+Cuando el dron se inclina, el estabilizador se inclina lo mismo en sentido contrario. Unos tacos blandos absorben las vibraciones. En un aparato comercial, todo esto cabe en muy poco espacio: el [DJI Mini 4 Pro](https://www.dji.com/mini-4-pro/specs) pesa menos de 249 g, con un estabilizador de tres ejes.
+
+## ¿Y en un dron FPV?
+
+FPV quiere decir «vista en primera persona»: el piloto lleva gafas y ve lo que ve el dron.
+
+| | Dron con cámara | Dron FPV |
+|---|---|---|
+| Pilotaje | Estabilizado, mantiene su posición | A menudo totalmente manual |
+| Imagen para el piloto | En una pantalla | En unas gafas, con muy poco retardo |
+| Cámara | En un estabilizador | Fija al chasis |
+| Estructura | Carcasa cerrada | Chasis abierto, fácil de reparar |
+| Uso | Foto, vídeo, inspección | Carreras, acrobacias, planos rápidos |
+
+## Las normas que hay que conocer en Francia
+
+Estas son las reglas en Francia. Si vuelas en otro país, comprueba las suyas. El [ministerio francés de Transportes](https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte) resume así la categoría «abierta», la del ocio y la de muchos usos sencillos:
+
+- 120 m de altura como máximo;
+- nada de vuelos nocturnos ni en el espacio público dentro de núcleos urbanos;
+- 14 años como mínimo;
+- nunca por encima de una concentración de personas.
+
+En inmersión, una segunda persona debe vigilar el dron con la vista, como recuerda [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34630), el portal oficial francés. Estas normas cambian: compruébalas antes de volar.
+
+## Cómo se modeló este dron
+
+Cada pieza es un objeto separado, colocado sobre un eje. Después basta con separar las piezas para obtener la vista explosionada, o con animar esa separación para hacer un vídeo. Es el método que uso para el [modelado 3D de un producto](/services/modelisation-3d-produit). El principio está explicado en el artículo sobre la [vista explosionada en 3D](/blog/vue-eclatee-3d).

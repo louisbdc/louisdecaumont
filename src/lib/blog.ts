@@ -71,7 +71,8 @@ function readPost(key: string, locale: Locale): BlogPost | null {
   return {
     slug: own.slug ?? key,
     path: pathFor(locale, `blog/${key}`) ?? "",
-    title: own.title ?? "",
+    // Espace insécable : « ? » et « : » ne passent jamais seuls à la ligne.
+    title: (own.title ?? "").replace(/ ([?!:;])/g, "\u00a0$1"),
     seoTitle: own.seoTitle,
     description: own.description ?? "",
     date: data.date ?? "",

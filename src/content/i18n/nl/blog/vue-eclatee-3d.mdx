@@ -1,0 +1,70 @@
+---
+slug: "exploded-view-3d"
+title: "Exploded view in 3D: betekenis, voorbeelden en werkwijze"
+seoTitle: "Exploded view 3D: betekenis, voorbeelden en aanpak"
+description: "Waar een exploded view voor dient, hoe je er een maakt en met welke software. Vier voorbeelden in 3D om te openen: speaker, drone, horloge en luidspreker."
+keywords: ["exploded view", "exploded view 3d", "exploded view maken", "exploded view software", "exploded view tekening", "exploded view betekenis"]
+coverAlt: "3D exploded view van een draagbare speaker, alle onderdelen schuin op een rij"
+faq:
+  - question: "Wat is een exploded view?"
+    answer: "Een tekening of beeld dat de onderdelen van een object uit elkaar schuift langs de montageassen. Je ziet elk onderdeel en begrijpt in welke volgorde ze in elkaar passen."
+  - question: "Welke software gebruik je voor een exploded view?"
+    answer: "SolidWorks en Fusion hebben er een functie voor, op basis van een ontwerpassembly. Blender is gratis en geeft heel realistische beelden, maar je plaatst de onderdelen met de hand of met een script."
+  - question: "Kun je een exploded view maken op basis van foto's?"
+    answer: "Ja, door de onderdelen te modelleren aan de hand van foto's en maten. Je moet het object kunnen demonteren, of de tekeningen hebben."
+  - question: "Wat is het verschil tussen een exploded view en een doorsnede?"
+    answer: "Een exploded view schuift de onderdelen uit elkaar zonder ze door te snijden. Een doorsnede snijdt het object open en laat elk onderdeel op zijn plek. De eerste toont de montage, de tweede de werking."
+  - question: "Kan een exploded view geanimeerd worden?"
+    answer: "Ja. Zijn de onderdelen eenmaal los, dan geeft hetzelfde model een beeld, een video of een animatie die de bezoeker stuurt door te scrollen."
+---
+
+Een exploded view schuift de onderdelen van een object uit elkaar om te tonen hoe het is gemaakt. Je vindt ze in montagehandleidingen, onderdelencatalogi, octrooien en steeds vaker op productpagina's.
+
+Probeer het gewoon.
+
+<Steps label="Haal de speaker uit elkaar" alt="Draagbare speaker die in 3D onderdeel voor onderdeel opengaat" src="/3d/demontage-{n}.webp" count="32" start="14" />
+
+Deze speaker bestaat niet. Ik heb hem ontworpen en in Blender gemodelleerd.
+
+## Waar een exploded view voor dient
+
+- **Monteren of repareren.** De volgorde van de onderdelen lees je zonder tekst.
+- **Een onderdeel bestellen.** Elk element heeft een nummer dat naar een lijst verwijst.
+- **Verkopen.** Een verzorgde binnenkant verklaart een prijs beter dan een lijst specificaties.
+- **Beschermen.** Amerikaanse octrooien accepteren exploded views, als je de [onderdelen met een accolade groepeert](https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.html).
+
+## Een idee uit de renaissance
+
+De eerste staan in de schetsboeken van [Mariano Taccola](https://en.wikipedia.org/wiki/Exploded-view_drawing), een ingenieur uit Siena van begin 15e eeuw. Leonardo da Vinci heeft de techniek daarna heel ver doorgevoerd. Een [hijswerktuig uit 1478](https://www.lindahall.org/leonardo-da-vinci/), in de Codex Atlanticus, toont links het gemonteerde mechanisme en rechts de losse onderdelen. Vandaag zou je het net zo doen.
+
+## Vier voorbeelden
+
+<Picker legend="Kies een object" options="Speaker|/3d/enceinte-eclatee.webp; Drone|/3d/drone-eclate.webp; Horloge|/3d/montre-eclatee.webp; Luidspreker|/3d/haut-parleur-eclate.webp" alt="3D exploded view:" />
+
+De speaker, het horloge en de luidspreker gaan open langs één as. De [drone](/blog/comment-fonctionne-un-drone) heeft er meerdere nodig: de behuizing gaat omhoog, de camera naar voren, de armen naar buiten. Bij te veel richtingen haakt de lezer af.
+
+## Zo maak je er een
+
+1. **Onderdelen scheiden.** Eén object per onderdeel, met de echte naam. In Blender splits je een model uit één stuk met [Separate By Loose Parts](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html).
+2. **De montageas kiezen.** De as waarlangs de onderdelen echt in elkaar gaan.
+3. **Uit elkaar schuiven volgens de omvang.** Een dik onderdeel heeft meer lucht nodig dan een schroef.
+4. **Het geheel kantelen.** Recht van voren verbergen de onderdelen elkaar. Schuin zie je hun dikte.
+5. **Elk materiaal belichten.** Metaal heeft grote lichte vlakken nodig om te weerspiegelen, zwart plastic een lichte rand.
+
+De meest gemaakte fout is overal dezelfde tussenruimte. Dan zweven de kleine onderdelen ver van alles en raken de grote elkaar.
+
+## Welke software kiezen
+
+| Software | Voor wie | Exploded view |
+|---|---|---|
+| SolidWorks | Engineeringbureaus | In stappen, vanuit de assembly |
+| Fusion | Ontwerpers, prototypes | [Automatisch of handmatig](https://help.autodesk.com/cloudhelp/ENU/Fusion-Animate/files/ANI-EXPLODE-ALL-LEVELS.htm), in de Animation-werkruimte |
+| Blender | Realistische beelden en video's | Met de hand of met een script, gratis |
+
+Heb je al een ontwerpbestand, begin daarmee. Een STEP-export houdt de onderdelen gescheiden en scheelt veel tijd.
+
+## Beeld, video of animatie?
+
+Voor een handleiding is een beeld genoeg. Een [video](/blog/video-produit-3d) past bij sociale media en een productpagina. Een [animatie in de pagina](/services/site-web-3d) volgt de vinger van de bezoeker. Eén model kan alle drie opleveren: het modelleren kost de tijd.
+
+Heb je een object om te openen? Beschrijf het op de pagina [3D-productvisualisatie](/services/modelisation-3d-produit).

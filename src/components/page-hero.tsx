@@ -10,15 +10,15 @@ export type HeroImage =
   | "blog"
   | "configurateur"
   | "contact"
-  | "enceinte"
+  | "enceinte-ouverte"
   | "freelance"
   | "immobilier"
-  | "jardin"
+  | "villa-jardin"
   | "maison-3d"
   | "objets-3d"
   | "projets"
-  | "villa"
-  | "villa-terrain"
+  | "villa-jour"
+  | "villa-hauteur"
 
 /** Tête de page : un rendu pleine largeur (blender/images.py ou maquette de maison), le titre posé dessus. */
 export function PageHero({

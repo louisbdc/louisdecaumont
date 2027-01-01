@@ -1,0 +1,83 @@
+---
+slug: "wie-funktioniert-eine-drohne"
+title: "Wie funktioniert eine Drohne? Die Explosionsdarstellung, Teil für Teil"
+seoTitle: "Wie funktioniert eine Drohne? Aufbau und Bauteile in 3D"
+description: "Motoren, Propeller, Flugcontroller, Gimbal, Akku: eine faltbare Drohne in 3D Teil für Teil zerlegt, und was bei einer FPV-Drohne anders ist."
+keywords: ["wie funktioniert eine drohne", "drohne aufbau", "drohne bauteile", "fpv drohne bauteile", "drohne explosionszeichnung", "fpv drohne"]
+coverAlt: "In 3D modellierte Faltdrohne mit ausgeklappten Propellern und Kamera am Gimbal"
+faq:
+  - question: "Warum hat eine Drohne vier Propeller?"
+    answer: "Zwei drehen in die eine Richtung und zwei in die andere: Ihre Drehwirkungen heben sich auf, und das Gerät dreht sich nicht um sich selbst. Durch die Drehzahl jedes Motors steigt, neigt oder dreht sich die Drohne, ganz ohne weitere bewegliche Teile."
+  - question: "Aus welchen Bauteilen besteht eine FPV-Drohne?"
+    answer: "Ein steifer Rahmen, vier Motoren mit Propellern, Drehzahlregler, ein Flugcontroller, ein LiPo-Akku, ein Funkempfänger, eine Kamera und ein Videosender, der das Bild an die Brille des Piloten schickt."
+  - question: "Was unterscheidet eine FPV-Drohne von einer Kameradrohne?"
+    answer: "Die Kameradrohne stabilisiert sich selbst und hält ihre Position, ihre Kamera sitzt auf einem Gimbal. Die FPV-Drohne wird mit Videobrille geflogen, oft ohne automatische Stabilisierung."
+  - question: "Muss man eine Drohne in Frankreich registrieren?"
+    answer: "In Frankreich muss sich der Betreiber registrieren, wenn die Drohne mehr als 250 g wiegt oder wenn sie eine Kamera oder ein Mikrofon trägt und kein Spielzeug ist. Über 800 g muss das Gerät außerdem ein elektronisches Signal aussenden. Prüfen Sie die Regeln Ihres eigenen Landes."
+  - question: "Ist dieses 3D-Modell eine echte Drohne?"
+    answer: "Nein. Es ist von faltbaren Drohnen inspiriert, wie sie Marken wie DJI verkaufen, aber Form und Innenleben habe ich selbst gezeichnet. Es gehört zu keiner Marke."
+---
+
+Eine Drohne bleibt in der Luft, weil vier Motoren die Luft nach unten drücken und weil ein kleiner Computer ihre Drehzahl ständig korrigiert. Um das zu zeigen, habe ich eine in Blender modelliert und dann geöffnet.
+
+<Picker legend="Wählen Sie eine Ansicht" options="Offen|/3d/drone-eclate.webp; Zusammengebaut|/3d/drone.webp" alt="In 3D modellierte Faltdrohne," />
+
+Sie ist von handelsüblichen Faltdrohnen inspiriert, etwa denen von DJI. Sie kopiert kein bestimmtes Modell und gehört zu keiner Marke.
+
+## Die Bauteile, von oben nach unten
+
+| Teil | Aufgabe |
+|---|---|
+| Gehäuseschale | Schützt die Elektronik und trägt die Sensoren, die Hindernisse erkennen |
+| GPS-Antenne | Liefert die Position, um auf der Stelle zu bleiben und zum Start zurückzukehren |
+| Kühlkörper und Lüfter | Führen die Wärme der Chips ab |
+| Hauptplatine | Trägt Flugcontroller, Videoverarbeitung und Motorsteuerung |
+| Akku | Versorgt alles, oft ein Lithium-Polymer-Akku |
+| Arme | Halten die Propeller vom Rumpf fern und klappen für den Transport ein |
+| Motoren und Propeller | Erzeugen den Schub |
+| Gimbal | Hält die Kamera gerade, wenn sich die Drohne neigt |
+
+## Die Propeller drehen paarweise
+
+Ein Propeller, der in eine Richtung dreht, dreht das Gerät in die andere. Bei einem [Quadrocopter](https://en.wikipedia.org/wiki/Quadcopter) drehen deshalb zwei Propeller im Uhrzeigersinn und zwei dagegen. Die Wirkungen heben sich auf.
+
+Zum Drehen beschleunigt die Drohne ein Paar und bremst das andere. Um vorwärts zu fliegen, schiebt sie hinten stärker und neigt sich. Alles läuft über die Drehzahl der Motoren.
+
+Diese Motoren haben keine Bürsten. Die Kupferspulen stehen fest, und die Glocke mit den Magneten dreht sich darum.
+
+## Der Flugcontroller
+
+Er erledigt die schwierige Arbeit. Er liest ein Gyroskop und einen Beschleunigungssensor aus, berechnet die Neigung und schickt einen Befehl an jeden Regler, also an die Schaltung, die die Drehzahl eines Motors steuert. Die [Dokumentation von PX4](https://docs.px4.io/main/en/getting_started/px4_basic_concepts), einem freien Autopiloten, beschreibt diese Kette gut.
+
+## Der Gimbal hält das Bild gerade
+
+<Picture src="/3d/drone-nacelle.webp" alt="3D-Nahaufnahme von Gimbal und Kamera einer Drohne unter der Gehäuseschale" caption="Drei kleine Motoren halten die Kamera, einer je Achse." />
+
+Wenn sich die Drohne neigt, neigt sich der Gimbal um denselben Winkel in die andere Richtung. Weiche Puffer schlucken die Vibrationen. Bei einem Gerät aus dem Handel passt all das in sehr wenig Platz: Die [DJI Mini 4 Pro](https://www.dji.com/mini-4-pro/specs) wiegt weniger als 249 g und hat einen 3-Achsen-Gimbal.
+
+## Und bei einer FPV-Drohne?
+
+FPV heißt „First Person View“, also Sicht aus der Ich-Perspektive: Der Pilot trägt eine Videobrille und sieht, was die Drohne sieht.
+
+| | Kameradrohne | FPV-Drohne |
+|---|---|---|
+| Steuerung | Stabilisiert, hält ihre Position | Oft vollständig manuell |
+| Bild für den Piloten | Auf einem Bildschirm | In einer Brille, mit sehr wenig Verzögerung |
+| Kamera | Auf einem Gimbal | Fest am Rahmen |
+| Aufbau | Geschlossenes Gehäuse | Offener Rahmen, leicht zu reparieren |
+| Einsatz | Foto, Video, Inspektion | Rennen, Kunstflug, schnelle Kamerafahrten |
+
+## Die Regeln in Frankreich
+
+Das Folgende gilt in Frankreich. Das [französische Verkehrsministerium](https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte) fasst die „offene“ Kategorie zusammen, die für die Freizeit und viele einfache Einsätze gilt:
+
+- höchstens 120 m Höhe;
+- keine Nachtflüge und keine Flüge im öffentlichen Raum innerhalb von Ortschaften;
+- Mindestalter 14 Jahre;
+- niemals über Menschenansammlungen.
+
+Wer mit Videobrille fliegt, braucht eine zweite Person, die die Drohne im Auge behält. Daran erinnert [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34630), das französische Behördenportal. Diese Regeln ändern sich: Prüfen Sie sie vor dem Flug, und prüfen Sie auch die Regeln Ihres eigenen Landes.
+
+## So wurde diese Drohne modelliert
+
+Jedes Teil ist ein eigenes Objekt auf einer Achse. Dann genügt es, die Teile auseinanderzuziehen, um die Explosionsdarstellung zu erhalten, oder diesen Abstand zu animieren, um daraus ein Video zu machen. Diese Methode nutze ich für die [3D-Produktvisualisierung](/services/modelisation-3d-produit). Das Prinzip erkläre ich im Artikel über die [Explosionsdarstellung in 3D](/blog/vue-eclatee-3d).

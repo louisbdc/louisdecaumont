@@ -1,0 +1,70 @@
+---
+slug: "3d-explosionsdarstellung"
+title: "Explosionsdarstellung in 3D: Definition, Beispiele und Vorgehen"
+seoTitle: "3D-Explosionsdarstellung: Definition, Beispiele, Software"
+description: "Wozu eine Explosionsdarstellung dient, wie man sie erstellt und mit welcher Software. Vier Beispiele in 3D: Box, Drohne, Uhr und Lautsprecher."
+keywords: ["explosionsdarstellung", "explosionszeichnung", "3d explosionsdarstellung", "explosionszeichnung erstellen", "explosionszeichnung software", "sprengzeichnung"]
+coverAlt: "3D-Explosionsdarstellung eines tragbaren Lautsprechers, alle Teile diagonal aufgereiht"
+faq:
+  - question: "Was ist eine Explosionsdarstellung?"
+    answer: "Eine Zeichnung oder ein Bild, das die Teile eines Objekts entlang ihrer Montageachsen auseinanderzieht. Man sieht jedes Teil und versteht, in welcher Reihenfolge sie zusammengesetzt werden."
+  - question: "Welche Software eignet sich für eine Explosionszeichnung?"
+    answer: "SolidWorks und Fusion haben dafür ein eigenes Werkzeug, ausgehend von einer Konstruktionsbaugruppe. Blender ist kostenlos und liefert sehr realistische Bilder, aber die Teile werden von Hand oder per Skript platziert."
+  - question: "Kann man eine Explosionsdarstellung aus Fotos erstellen?"
+    answer: "Ja, indem man die Teile nach Fotos und Maßen modelliert. Man muss das Objekt zerlegen können oder seine Pläne haben."
+  - question: "Was ist der Unterschied zwischen Explosionsdarstellung und Schnittansicht?"
+    answer: "Die Explosionsdarstellung zieht die Teile auseinander, ohne sie zu zerschneiden. Der Schnitt trennt das Objekt auf und lässt jedes Teil an seinem Platz. Die erste zeigt die Montage, die zweite die Funktion."
+  - question: "Kann eine Explosionsdarstellung animiert werden?"
+    answer: "Ja. Sind die Teile einmal getrennt, liefert dasselbe Modell ein Bild, ein Video oder eine Animation, die der Besucher durch Scrollen steuert."
+---
+
+Eine Explosionsdarstellung zieht die Teile eines Objekts auseinander, um zu zeigen, wie es aufgebaut ist. Man findet sie in Montageanleitungen, Ersatzteilkatalogen, Patenten und immer öfter auf Produktseiten.
+
+Am besten probieren Sie es selbst.
+
+<Steps label="Zerlegen Sie die Box" alt="Tragbarer Lautsprecher, der sich in 3D Teil für Teil öffnet" src="/3d/demontage-{n}.webp" count="32" start="14" />
+
+Diese Box gibt es nicht. Ich habe sie entworfen und in Blender modelliert.
+
+## Wozu eine Explosionsdarstellung dient
+
+- **Montieren oder reparieren.** Die Reihenfolge der Teile liest sich ohne Text.
+- **Ein Teil bestellen.** Jedes Element trägt eine Nummer, die auf eine Liste verweist.
+- **Verkaufen.** Ein sorgfältig gebautes Innenleben rechtfertigt einen Preis besser als eine Liste technischer Daten.
+- **Schützen.** US-Patente lassen Explosionsdarstellungen zu, sofern [die Teile durch eine Klammer zusammengefasst sind](https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.html).
+
+## Eine Idee der Renaissance
+
+Die ersten stammen aus den Notizbüchern von [Mariano Taccola](https://en.wikipedia.org/wiki/Exploded-view_drawing), einem Ingenieur aus Siena vom Anfang des 15. Jahrhunderts. Leonardo da Vinci hat das Verfahren dann sehr weit getrieben. Eine [Hebemaschine von 1478](https://www.lindahall.org/leonardo-da-vinci/) im Codex Atlanticus zeigt links den zusammengebauten Mechanismus und rechts die auseinandergezogenen Teile. Heute würde man es genauso machen.
+
+## Vier Beispiele
+
+<Picker legend="Wählen Sie ein Objekt" options="Box|/3d/enceinte-eclatee.webp; Drohne|/3d/drone-eclate.webp; Uhr|/3d/montre-eclatee.webp; Lautsprecher|/3d/haut-parleur-eclate.webp" alt="3D-Explosionsdarstellung:" />
+
+Box, Uhr und Lautsprecher öffnen sich entlang einer einzigen Achse. Die [Drohne](/blog/comment-fonctionne-un-drone) braucht mehrere: Die Schale geht nach oben, die Kamera nach vorn, die Arme spreizen sich. Bei zu vielen Richtungen verliert der Betrachter den Überblick.
+
+## So erstellt man sie
+
+1. **Die Teile trennen.** Ein Objekt pro Teil, mit seinem richtigen Namen. In Blender lässt sich ein Modell aus einem Stück mit [Separate By Loose Parts](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html) aufteilen.
+2. **Die Montageachse wählen.** Die Achse, entlang der die Teile wirklich eingesetzt werden.
+3. **Abstände nach Platzbedarf.** Ein dickes Teil braucht mehr Luft als eine Schraube.
+4. **Das Ganze neigen.** Von vorn verdecken sich die Teile. In der Dreiviertelansicht sieht man ihre Dicke.
+5. **Jedes Material ausleuchten.** Metall braucht große helle Flächen zum Spiegeln, schwarzer Kunststoff eine leuchtende Kontur.
+
+Der häufigste Fehler ist überall derselbe Abstand. Dann schweben die kleinen Teile weit weg von allem, und die großen berühren sich.
+
+## Welche Software wählen
+
+| Software | Für wen | Explosionsdarstellung |
+|---|---|---|
+| SolidWorks | Konstruktionsbüros | Schrittweise, ausgehend von der Baugruppe |
+| Fusion | Produktentwickler, Prototypen | [Automatisch oder manuell](https://help.autodesk.com/cloudhelp/ENU/Fusion-Animate/files/ANI-EXPLODE-ALL-LEVELS.htm), im Arbeitsbereich Animation |
+| Blender | Realistische Bilder und Videos | Von Hand oder per Skript, kostenlos |
+
+Wenn Sie schon eine Konstruktionsdatei haben, gehen Sie davon aus. Ein STEP-Export hält die Teile getrennt und spart viel Zeit.
+
+## Bild, Video oder Animation?
+
+Für eine Anleitung reicht das Bild. Das [Video](/blog/video-produit-3d) passt zu sozialen Netzwerken und zur Produktseite. Die [Animation auf der Seite](/services/site-web-3d) folgt dem Finger des Besuchers. Ein einziges Modell kann alle drei liefern: Zeit kostet das Modellieren.
+
+Sie haben ein Objekt, das geöffnet werden soll? Beschreiben Sie es auf der Seite [3D-Produktvisualisierung](/services/modelisation-3d-produit).

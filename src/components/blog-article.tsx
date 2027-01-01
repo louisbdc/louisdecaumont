@@ -7,7 +7,7 @@ import { BlogArticleCTA } from "@/components/blog-article-cta"
 import { BlogAuthorBio } from "@/components/blog-author-bio"
 import { BlogFAQ } from "@/components/blog-faq"
 import { Breadcrumb } from "@/components/breadcrumb"
-import { articleComponents } from "@/components/mdx-components"
+import { articleComponents, mediaComponents } from "@/components/mdx-components"
 import type { Locale } from "@/i18n/config"
 import { requirePath } from "@/i18n/paths"
 import { getUi } from "@/i18n/ui"
@@ -69,7 +69,11 @@ export function BlogArticle({ post, locale = "fr" }: Readonly<{ post: BlogPost; 
       <div className="prose-custom">
         <MDXRemote
           source={post.content}
-          components={articleComponents(locale)}
+          components={{
+            ...articleComponents(locale),
+            // Les images débordent un peu de la colonne de texte sur grand écran.
+            ...mediaComponents(locale, { className: "my-10 lg:-mx-28", sizes: "(max-width: 1024px) 100vw, 944px" }),
+          }}
           options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
         />
       </div>

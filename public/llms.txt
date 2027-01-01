@@ -57,6 +57,13 @@ Prix pratiqués : site vitrine 3 000 à 8 000 €, refonte 4 000 à 12 000 €, 
 - [Prix d'un site internet](https://louisdecaumont.fr/blog/combien-coute-un-site-internet)
 - [Prix d'une application mobile](https://louisdecaumont.fr/blog/prix-application-mobile)
 - [Flutter ou natif](https://louisdecaumont.fr/blog/flutter-ou-natif)
+- [Vidéo produit en 3D](https://louisdecaumont.fr/blog/video-produit-3d): un film de démonstration réalisé dans Blender, plan par plan, et les formats à demander
+- [Vue éclatée en 3D](https://louisdecaumont.fr/blog/vue-eclatee-3d): définition, histoire, méthode et logiciels, avec quatre objets à ouvrir
+- [Comment fonctionne un drone](https://louisdecaumont.fr/blog/comment-fonctionne-un-drone): composants en vue éclatée, drone à caméra et drone FPV, règles françaises
+- [Comment fonctionne une montre automatique](https://louisdecaumont.fr/blog/comment-fonctionne-une-montre-automatique): le mouvement en 3D, du rotor au balancier
+- [Comment fonctionne un haut-parleur](https://louisdecaumont.fr/blog/comment-fonctionne-un-haut-parleur): schéma en coupe et démontage
+- [Composition d'un mur à ossature bois](https://louisdecaumont.fr/blog/composition-mur-ossature-bois): chaque couche et son rôle, d'après le guide du DTU 31.2
+- [Planning 4D et BIM 4D](https://louisdecaumont.fr/blog/planning-4d-bim-4d): définition et chantier de maison en huit étapes
 - [Choisir un développeur web freelance](https://louisdecaumont.fr/blog/choisir-developpeur-freelance-web)
 - [SEO local à Lyon](https://louisdecaumont.fr/blog/seo-local-lyon)
 

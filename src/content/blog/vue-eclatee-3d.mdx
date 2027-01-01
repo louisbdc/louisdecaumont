@@ -1,0 +1,72 @@
+---
+title: "Vue éclatée en 3D : définition, exemples et méthode"
+seoTitle: "Vue éclatée 3D : définition, exemples et méthode"
+description: "À quoi sert une vue éclatée, comment la réaliser et avec quel logiciel. Quatre exemples en 3D à ouvrir : enceinte, drone, montre et haut-parleur."
+date: "2027-01-01"
+keywords: ["vue éclatée", "vue éclatée 3d", "faire une vue éclatée", "logiciel vue éclatée", "dessin vue éclatée", "éclaté 3d"]
+cover: "/3d/enceinte-eclatee.webp"
+coverAlt: "Vue éclatée en 3D d'une enceinte portable, toutes les pièces alignées en diagonale"
+faq:
+  - question: "Qu'est-ce qu'une vue éclatée ?"
+    answer: "Un dessin ou une image qui écarte les pièces d'un objet le long de ses axes de montage. On voit chaque pièce, et on comprend dans quel ordre elles s'assemblent."
+  - question: "Quel logiciel pour faire une vue éclatée ?"
+    answer: "SolidWorks et Fusion ont un outil prévu pour cela, à partir d'un assemblage de conception. Blender est gratuit et donne un rendu très réaliste, mais les pièces se placent à la main ou par script."
+  - question: "Peut-on faire une vue éclatée à partir de photos ?"
+    answer: "Oui, en modélisant les pièces d'après des photos et des cotes. Il faut pouvoir démonter l'objet, ou disposer de ses plans."
+  - question: "Quelle différence entre une vue éclatée et une vue en coupe ?"
+    answer: "La vue éclatée écarte les pièces sans les couper. La coupe tranche l'objet et laisse chaque pièce à sa place. La première montre le montage, la seconde le fonctionnement."
+  - question: "Une vue éclatée peut-elle être animée ?"
+    answer: "Oui. Une fois les pièces séparées, le même modèle donne une image, une vidéo ou une animation que le visiteur commande en faisant défiler la page."
+related: ["comment-fonctionne-un-drone", "comment-fonctionne-une-montre-automatique", "comment-fonctionne-un-haut-parleur", "video-produit-3d"]
+---
+
+Une vue éclatée écarte les pièces d'un objet pour montrer comment il est fait. On la trouve dans les notices de montage, les catalogues de pièces détachées, les brevets et, de plus en plus, sur les fiches produit.
+
+Le mieux est d'essayer.
+
+<Steps label="Démontez l'enceinte" alt="Enceinte portable qui s'ouvre pièce par pièce en 3D" src="/3d/demontage-{n}.webp" count="32" start="14" />
+
+Cette enceinte n'existe pas. Je l'ai dessinée et modélisée dans Blender.
+
+## À quoi sert une vue éclatée
+
+- **Monter ou réparer.** L'ordre des pièces se lit sans texte.
+- **Commander une pièce.** Chaque élément porte un numéro qui renvoie à une liste.
+- **Vendre.** Un intérieur soigné justifie un prix mieux qu'une liste de caractéristiques.
+- **Protéger.** Les brevets américains acceptent les vues éclatées, à condition de [regrouper les pièces par une accolade](https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.html).
+
+## Une idée de la Renaissance
+
+Les premières remontent aux carnets de [Mariano Taccola](https://en.wikipedia.org/wiki/Exploded-view_drawing), un ingénieur siennois du début du XVe siècle. Léonard de Vinci a ensuite poussé le procédé très loin. Un [engin de levage de 1478](https://www.lindahall.org/leonardo-da-vinci/), dans le Codex Atlanticus, montre le mécanisme monté à gauche et ses pièces écartées à droite. On ferait pareil aujourd'hui.
+
+## Quatre exemples
+
+<Picker legend="Choisissez un objet" options="Enceinte|/3d/enceinte-eclatee.webp; Drone|/3d/drone-eclate.webp; Montre|/3d/montre-eclatee.webp; Haut-parleur|/3d/haut-parleur-eclate.webp" alt="Vue éclatée en 3D :" />
+
+L'enceinte, la montre et le haut-parleur s'ouvrent sur un seul axe. Le [drone](/blog/comment-fonctionne-un-drone) en demande plusieurs : la coque monte, la caméra avance, les bras s'écartent. Avec trop de directions, on perd le lecteur.
+
+## Comment la réaliser
+
+1. **Séparer les pièces.** Un objet par pièce, avec son vrai nom. Dans Blender, un modèle d'un seul bloc se découpe avec [Separate By Loose Parts](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html).
+2. **Choisir l'axe de montage.** Celui par lequel les pièces entrent réellement.
+3. **Écarter selon l'encombrement.** Une pièce épaisse a besoin de plus d'air qu'une vis.
+4. **Incliner l'ensemble.** De face, les pièces se cachent. De trois quarts, on voit leur épaisseur.
+5. **Éclairer chaque matière.** Le métal a besoin de grandes surfaces claires à refléter, le plastique noir d'un contour lumineux.
+
+L'erreur la plus courante est un écart identique partout. Les petites pièces flottent alors loin de tout, et les grandes se touchent.
+
+## Quel logiciel choisir
+
+| Logiciel | Pour qui | Vue éclatée |
+|---|---|---|
+| SolidWorks | Bureaux d'études | Par étapes, à partir de l'assemblage |
+| Fusion | Concepteurs, prototypes | [Automatique ou manuelle](https://help.autodesk.com/cloudhelp/ENU/Fusion-Animate/files/ANI-EXPLODE-ALL-LEVELS.htm), dans l'espace Animation |
+| Blender | Images réalistes et vidéos | À la main ou par script, gratuit |
+
+Si vous avez déjà un fichier de conception, partez de lui. Un export STEP garde les pièces séparées et fait gagner beaucoup de temps.
+
+## Image, vidéo ou animation ?
+
+L'image suffit pour une notice. La [vidéo](/blog/video-produit-3d) convient aux réseaux et à une fiche produit. L'[animation dans la page](/services/site-web-3d) suit le doigt du visiteur. Un seul modèle peut donner les trois : c'est la modélisation qui prend du temps.
+
+Vous avez un objet à ouvrir ? Décrivez-le sur la page [modélisation 3D de produit](/services/modelisation-3d-produit).

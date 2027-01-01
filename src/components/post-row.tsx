@@ -34,7 +34,7 @@ export function PostRow({
           width={1080}
           height={720}
           sizes="(max-width: 768px) 100vw, 300px"
-          className="order-first aspect-[3/2] w-full rounded-xl object-cover grayscale transition-[filter] duration-500 group-hover:grayscale-0 md:order-none"
+          className="order-first aspect-[3/2] w-full rounded-xl object-cover md:order-none"
         />
       )}
     </Link>

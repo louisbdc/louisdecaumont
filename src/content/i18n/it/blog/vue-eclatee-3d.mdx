@@ -1,0 +1,70 @@
+---
+slug: "vista-esplosa-3d"
+title: "Vista esplosa in 3D: definizione, esempi e metodo"
+seoTitle: "Vista esplosa 3D: definizione, esempi e metodo"
+description: "A che cosa serve una vista esplosa, come realizzarla e con quale programma. Quattro esempi in 3D da aprire: cassa, drone, orologio e altoparlante."
+keywords: ["vista esplosa", "vista esplosa 3d", "come fare una vista esplosa", "software vista esplosa", "disegno esploso", "esploso 3d"]
+coverAlt: "Vista esplosa in 3D di una cassa portatile, con tutti i pezzi allineati in diagonale"
+faq:
+  - question: "Che cos’è una vista esplosa?"
+    answer: "Un disegno o un’immagine che allontana i pezzi di un oggetto lungo i loro assi di montaggio. Si vede ogni pezzo e si capisce in quale ordine si assemblano."
+  - question: "Quale programma usare per fare una vista esplosa?"
+    answer: "SolidWorks e Fusion hanno uno strumento apposito, a partire da un assieme di progettazione. Blender è gratuito e dà un rendering molto realistico, ma i pezzi si posizionano a mano o con uno script."
+  - question: "Si può fare una vista esplosa partendo da foto?"
+    answer: "Sì, modellando i pezzi a partire da foto e misure. Bisogna poter smontare l’oggetto, oppure avere i suoi disegni."
+  - question: "Che differenza c’è tra una vista esplosa e una sezione?"
+    answer: "La vista esplosa allontana i pezzi senza tagliarli. La sezione taglia l’oggetto e lascia ogni pezzo al suo posto. La prima mostra il montaggio, la seconda il funzionamento."
+  - question: "Una vista esplosa si può animare?"
+    answer: "Sì. Una volta separati i pezzi, lo stesso modello dà un’immagine, un video o un’animazione che il visitatore comanda scorrendo la pagina."
+---
+
+Una vista esplosa allontana i pezzi di un oggetto per mostrare com’è fatto. Si trova nelle istruzioni di montaggio, nei cataloghi dei ricambi, nei brevetti e, sempre più spesso, nelle schede prodotto.
+
+La cosa migliore è provare.
+
+<Steps label="Smonti la cassa" alt="Cassa portatile che si apre pezzo per pezzo in 3D" src="/3d/demontage-{n}.webp" count="32" start="14" />
+
+Questa cassa non esiste. L’ho disegnata e modellata in Blender.
+
+## A che cosa serve una vista esplosa
+
+- **Montare o riparare.** L’ordine dei pezzi si legge senza testo.
+- **Ordinare un ricambio.** Ogni elemento porta un numero che rimanda a un elenco.
+- **Vendere.** Un interno curato giustifica un prezzo meglio di un elenco di caratteristiche.
+- **Proteggere.** I brevetti statunitensi accettano le viste esplose, a condizione di [raggruppare i pezzi con una graffa](https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.html).
+
+## Un’idea del Rinascimento
+
+Le prime risalgono ai taccuini di [Mariano Taccola](https://en.wikipedia.org/wiki/Exploded-view_drawing), un ingegnere senese dell’inizio del Quattrocento. Leonardo da Vinci ha poi spinto il procedimento molto lontano. Una [macchina di sollevamento del 1478](https://www.lindahall.org/leonardo-da-vinci/), nel Codice Atlantico, mostra il meccanismo montato a sinistra e i suoi pezzi separati a destra. Oggi faremmo lo stesso.
+
+## Quattro esempi
+
+<Picker legend="Scelga un oggetto" options="Cassa|/3d/enceinte-eclatee.webp; Drone|/3d/drone-eclate.webp; Orologio|/3d/montre-eclatee.webp; Altoparlante|/3d/haut-parleur-eclate.webp" alt="Vista esplosa in 3D:" />
+
+La cassa, l’orologio e l’altoparlante si aprono su un solo asse. Il [drone](/blog/comment-fonctionne-un-drone) ne richiede diversi: la scocca sale, la fotocamera avanza, i bracci si allargano. Con troppe direzioni il lettore si perde.
+
+## Come realizzarla
+
+1. **Separare i pezzi.** Un oggetto per pezzo, con il suo vero nome. In Blender, un modello in un unico blocco si divide con [Separate By Loose Parts](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html).
+2. **Scegliere l’asse di montaggio.** Quello lungo il quale i pezzi entrano davvero.
+3. **Distanziare secondo l’ingombro.** Un pezzo spesso ha bisogno di più aria di una vite.
+4. **Inclinare l’insieme.** Di fronte i pezzi si coprono. Di tre quarti se ne vede lo spessore.
+5. **Illuminare ogni materiale.** Il metallo ha bisogno di grandi superfici chiare da riflettere, la plastica nera di un contorno luminoso.
+
+L’errore più comune è una distanza uguale dappertutto. I pezzi piccoli allora galleggiano lontani da tutto, e quelli grandi si toccano.
+
+## Quale programma scegliere
+
+| Programma | Per chi | Vista esplosa |
+|---|---|---|
+| SolidWorks | Uffici tecnici | A passi, a partire dall’assieme |
+| Fusion | Progettisti, prototipi | [Automatica o manuale](https://help.autodesk.com/cloudhelp/ENU/Fusion-Animate/files/ANI-EXPLODE-ALL-LEVELS.htm), nell’ambiente Animation |
+| Blender | Immagini realistiche e video | A mano o con uno script, gratuito |
+
+Se ha già un file di progettazione, parta da quello. Un’esportazione STEP tiene i pezzi separati e fa risparmiare molto tempo.
+
+## Immagine, video o animazione?
+
+Per un manuale basta l’immagine. Il [video](/blog/video-produit-3d) è adatto ai social e a una scheda prodotto. L’[animazione nella pagina](/services/site-web-3d) segue il dito del visitatore. Un solo modello può dare tutte e tre le cose: è la modellazione che richiede tempo.
+
+Ha un oggetto da aprire? Lo descriva nella pagina [rendering 3D di prodotto](/services/modelisation-3d-produit).

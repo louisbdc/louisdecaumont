@@ -1,12 +1,10 @@
 import type { ReactNode } from "react"
-import Image from "next/image"
 import Link from "next/link"
 import { MDXRemote } from "next-mdx-remote/rsc"
 import remarkGfm from "remark-gfm"
 import { BriefBuilder } from "@/components/brief-builder"
-import { ImageCompare } from "@/components/image-compare"
 import { ImagePicker } from "@/components/image-picker"
-import { articleComponents } from "@/components/mdx-components"
+import { articleComponents, mediaComponents } from "@/components/mdx-components"
 import { ProjectCard } from "@/components/project-card"
 import { linkClass, ServicePage, type PriceRange } from "@/components/service-page"
 import { ReleaseVignette, Vignette } from "@/components/vignette"
@@ -56,14 +54,6 @@ function getOffers(locale: Locale, kind: ServiceContent["prices"]): readonly Off
   })
 }
 
-interface CompareProps {
-  readonly label: string
-  readonly before: string
-  readonly after: string
-  readonly beforelabel?: string
-  readonly afterlabel?: string
-}
-
 function PriceList({ locale, offers }: { readonly locale: Locale; readonly offers: readonly Offer[] }) {
   const { service } = getUi(locale)
   const amount = (value: number) => value.toLocaleString(locale, { useGrouping: "always" })
@@ -89,9 +79,10 @@ function PriceList({ locale, offers }: { readonly locale: Locale; readonly offer
 
 /** Balises utilisables dans les fichiers MDX des pages de service. */
 function contentComponents(locale: Locale, offers: readonly Offer[]) {
-  const { brief, floors, objects, service } = getUi(locale)
+  const { brief, floors, objects } = getUi(locale)
   return {
     ...articleComponents(locale),
+    ...mediaComponents(locale, { className: "my-10 first:mt-0", sizes: "(max-width: 1280px) 100vw, 1232px" }),
     h2: (props: React.HTMLAttributes<HTMLHeadingElement>) => (
       <h2 className="titre-section mt-28 mb-10 max-w-4xl first:mt-0 sm:mt-40" {...props} />
     ),
@@ -129,16 +120,6 @@ function contentComponents(locale: Locale, offers: readonly Offer[]) {
         </ul>
       )
     },
-    Picture: ({ src, alt }: { readonly src: string; readonly alt: string }) => (
-      <Image
-        src={src}
-        alt={alt}
-        width={1280}
-        height={800}
-        sizes="(max-width: 1280px) 100vw, 1232px"
-        className="my-10 aspect-[16/10] w-full rounded-xl object-cover object-top"
-      />
-    ),
     Floors: () => (
       <div className="mb-10">
         <ImagePicker
@@ -166,27 +147,6 @@ function contentComponents(locale: Locale, offers: readonly Offer[]) {
           <h3 className="mt-4 text-2xl font-semibold tracking-tight">{objects.critic}</h3>
         </li>
       </ul>
-    ),
-    Compare: ({ label, before, after, beforelabel = service.before, afterlabel = service.after }: CompareProps) => (
-      <div className="mb-10">
-        <ImageCompare
-          label={label}
-          before={{ src: before, alt: beforelabel, label: beforelabel }}
-          after={{ src: after, alt: afterlabel, label: afterlabel }}
-        />
-      </div>
-    ),
-    /** options : « Nom|/image.webp; Nom|/image.webp » (MDX ne transmet ici que du texte). */
-    Picker: ({ legend, options, alt }: { readonly legend: string; readonly options: string; readonly alt: string }) => (
-      <div className="mb-10">
-        <ImagePicker
-          legend={legend}
-          options={options.split(";").map((option) => {
-            const [label, src] = option.trim().split("|")
-            return { label, src, alt: `${alt} ${label.toLocaleLowerCase(locale)}` }
-          })}
-        />
-      </div>
     ),
   }
 }

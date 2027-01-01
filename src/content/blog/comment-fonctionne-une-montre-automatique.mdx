@@ -1,0 +1,61 @@
+---
+title: "Comment fonctionne une montre automatique ? Le mouvement en vue éclatée"
+seoTitle: "Montre automatique : le mouvement en vue éclatée"
+description: "Rotor, barillet, rouage, échappement, balancier : le mouvement d'une montre automatique démonté en 3D, pour comprendre comment elle se remonte seule."
+date: "2027-01-01"
+keywords: ["comment fonctionne une montre automatique", "mouvement montre automatique", "montre vue éclatée", "vue éclatée montre mécanique", "mouvement mécanique montre"]
+cover: "/3d/montre-mouvement.webp"
+coverAlt: "Mouvement de montre automatique en 3D : masse oscillante dorée, balancier, spiral bleu, rubis et vis bleuies"
+faq:
+  - question: "Une montre automatique a-t-elle une pile ?"
+    answer: "Non. Une masse tourne quand vous bougez le poignet et remonte un ressort. C'est ce ressort qui fait avancer les aiguilles."
+  - question: "Combien de temps une montre automatique tourne-t-elle sans être portée ?"
+    answer: "Cela dépend du ressort. Beaucoup tiennent entre un jour et demi et trois jours. Le Sellita SW200-1, un mouvement très répandu, annonce 41 heures."
+  - question: "Que veut dire 28 800 alternances par heure ?"
+    answer: "Le balancier change de sens 8 fois par seconde, soit 4 allers-retours. C'est pour cela que la trotteuse semble glisser au lieu de sauter chaque seconde."
+  - question: "À quoi servent les rubis dans une montre ?"
+    answer: "Ils servent de paliers aux axes qui tournent. Le rubis synthétique est dur et lisse : il limite le frottement et l'usure. Ce n'est pas une décoration."
+  - question: "Quelle différence entre montre automatique et montre mécanique ?"
+    answer: "Une montre automatique est une montre mécanique qui se remonte avec les mouvements du poignet. Sur une montre mécanique à remontage manuel, il faut tourner la couronne."
+related: ["vue-eclatee-3d", "comment-fonctionne-un-drone", "comment-fonctionne-un-haut-parleur"]
+---
+
+Une montre automatique n'a pas de pile. Le mouvement du poignet fait tourner une masse, la masse remonte un ressort, et le ressort pousse un train d'engrenages. Une petite roue oscillante empêche ce ressort de se vider d'un coup : c'est elle qui donne l'heure juste.
+
+J'ai modélisé une montre entière dans Blender pour suivre ce trajet.
+
+<Picker legend="Choisissez une vue" options="Montée|/3d/montre.webp; Ouverte|/3d/montre-eclatee.webp; Mouvement|/3d/montre-mouvement.webp" alt="Montre automatique modélisée en 3D, vue" />
+
+C'est une montre imaginée, sans marque. Quelques pièces ont été simplifiées pour rester lisibles.
+
+## Du poignet à l'aiguille, en cinq étapes
+
+1. **La masse oscillante** est une demi-lune lourde, décentrée. Elle tourne à chaque geste.
+2. **Le barillet** est un tambour qui contient le ressort. La masse le remonte à travers quelques engrenages.
+3. **Le rouage** transmet la force et multiplie la vitesse, roue après roue.
+4. **L'échappement** laisse passer l'énergie dent par dent. C'est lui qui fait tic-tac.
+5. **Le balancier** oscille grâce à un ressort très fin, le spiral. Il donne le rythme.
+
+## Pourquoi le ressort ne casse pas
+
+On porte la montre toute la journée et la masse tourne à chaque geste. Quand le ressort est plein, son extrémité [glisse contre la paroi du barillet](https://fr.wikipedia.org/wiki/Montre_automatique) au lieu de se tendre davantage.
+
+## Huit battements par seconde
+
+Le balancier de notre modèle est prévu pour 28 800 alternances par heure, soit huit par seconde. D'autres mouvements battent à [18 000, 21 600 ou 36 000](https://en.wikipedia.org/wiki/Mechanical_watch). Un rythme plus rapide résiste mieux aux petits chocs, mais demande plus d'énergie.
+
+À titre de repère, le [Sellita SW200-1](https://www.sellita.ch/images/documents/Catalogue2024_ENG.pdf), fabriqué en Suisse, bat à 28 800, compte 26 rubis et annonce 41 heures de réserve.
+
+## Et la précision ?
+
+Une montre mécanique avance ou retarde de quelques secondes par jour. Pour porter le titre de chronomètre, un mouvement mécanique doit rester en moyenne [entre -4 et +6 secondes par jour](https://en.wikipedia.org/wiki/COSC) lors des tests du COSC, l'organisme suisse de contrôle. Une montre à quartz bon marché fait souvent mieux. Ce n'est pas pour la précision qu'on choisit un mouvement mécanique.
+
+## Les finitions que l'on voit
+
+Les rayures régulières sur les ponts s'appellent des côtes de Genève. Les vis bleues doivent leur couleur à une chauffe de l'acier. Sur le modèle 3D, ces détails viennent de la matière : un relief très léger suffit à accrocher la lumière.
+
+## Ce que cet exemple montre pour un produit
+
+Un objet aussi petit se photographie mal : il faut le démonter, le nettoyer et l'éclairer de très près. En 3D, on ouvre la montre sans l'abîmer, on change la couleur du cadran et on garde le même éclairage. Voyez la [modélisation 3D de produit](/services/modelisation-3d-produit), ou la [vidéo produit en 3D](/blog/video-produit-3d) pour la mettre en mouvement.
+
+Pour aller plus loin sur la mécanique, [l'explication interactive de Bartosz Ciechanowski](https://ciechanow.ski/mechanical-watch/) est remarquable.

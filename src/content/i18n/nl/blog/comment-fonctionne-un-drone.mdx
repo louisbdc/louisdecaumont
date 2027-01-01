@@ -1,0 +1,83 @@
+---
+slug: "hoe-werkt-een-drone"
+title: "Hoe werkt een drone? De exploded view, onderdeel voor onderdeel"
+seoTitle: "Hoe werkt een drone: exploded view en onderdelen"
+description: "Motoren, propellers, flight controller, gimbal, accu: een opvouwbare drone in 3D uit elkaar gehaald, onderdeel voor onderdeel, en wat anders is bij FPV."
+keywords: ["hoe werkt een drone", "onderdelen van een drone", "fpv drone onderdelen", "drone exploded view", "fpv drone", "drone schema"]
+coverAlt: "Opvouwbare drone in 3D gemodelleerd, met uitgeklapte propellers en camera op de gimbal"
+faq:
+  - question: "Waarom heeft een drone vier propellers?"
+    answer: "Twee draaien de ene kant op en twee de andere: hun draaiende werking heft elkaar op en het toestel draait niet om zijn as. Door de snelheid van elke motor te variëren stijgt de drone, helt hij over of draait hij, zonder andere bewegende delen."
+  - question: "Uit welke onderdelen bestaat een FPV-drone?"
+    answer: "Een stijf frame, vier motoren met propellers, snelheidsregelaars, een flight controller, een LiPo-accu, een radio-ontvanger, een camera en een videozender die het beeld naar de bril van de piloot stuurt."
+  - question: "Wat is het verschil tussen een FPV-drone en een cameradrone?"
+    answer: "Een cameradrone stabiliseert zichzelf en blijft op zijn plek, de camera hangt aan een gimbal. Een FPV-drone bestuur je met een videobril, vaak zonder automatische stabilisatie."
+  - question: "Moet je een drone registreren in Frankrijk?"
+    answer: "In Frankrijk moet de exploitant zich registreren als de drone meer dan 250 g weegt, of als hij een camera of microfoon heeft en geen speelgoed is. Boven 800 g moet het toestel ook een elektronisch signaal uitzenden. Controleer de regels van je eigen land."
+  - question: "Is dit 3D-model een echte drone?"
+    answer: "Nee. Het is geïnspireerd op opvouwbare drones van merken als DJI, maar de vorm en de binnenkant heb ik zelf ontworpen. Het is niet aan een merk verbonden."
+---
+
+Een drone blijft in de lucht omdat vier motoren lucht naar beneden duwen, en omdat een kleine computer hun snelheid voortdurend bijstuurt. Om dat te laten zien heb ik er een gemodelleerd in Blender en daarna opengemaakt.
+
+<Picker legend="Kies een weergave" options="Open|/3d/drone-eclate.webp; Gemonteerd|/3d/drone.webp" alt="In 3D gemodelleerde opvouwbare drone," />
+
+Hij is geïnspireerd op de opvouwbare drones uit de winkel, zoals die van DJI. Het is geen kopie van een bepaald model en hij is niet aan een merk verbonden.
+
+## De onderdelen, van boven naar beneden
+
+| Onderdeel | Wat het doet |
+|---|---|
+| Behuizing | Beschermt de elektronica en draagt de sensoren die obstakels zien |
+| Gps-antenne | Geeft de positie, om op zijn plek te blijven en terug te keren naar de start |
+| Koelblok en ventilator | Voeren de warmte van de chips af |
+| Hoofdprintplaat | Draagt de flight controller, de videoverwerking en de motorsturing |
+| Accu | Voedt alles, vaak lithium-polymeer |
+| Armen | Houden de propellers weg van het lichaam en klappen in voor transport |
+| Motoren en propellers | Leveren de stuwkracht |
+| Gimbal | Houdt de camera recht als de drone overhelt |
+
+## De propellers draaien twee aan twee
+
+Een propeller die de ene kant op draait, laat het toestel de andere kant op draaien. Bij een [quadcopter](https://en.wikipedia.org/wiki/Quadcopter) draaien daarom twee propellers met de klok mee en twee ertegenin. De effecten heffen elkaar op.
+
+Om te draaien laat de drone het ene paar sneller gaan en het andere trager. Om vooruit te gaan duwt hij achteraan harder en helt hij over. Alles gaat via de snelheid van de motoren.
+
+Deze motoren hebben geen koolborstels. De koperen spoelen staan stil en de klok met de magneten draait eromheen.
+
+## De flight controller
+
+Die doet het moeilijke werk. Hij leest een gyroscoop en een versnellingsmeter uit, berekent de helling en stuurt een opdracht naar elke regelaar, de schakeling die de snelheid van een motor regelt. De [documentatie van PX4](https://docs.px4.io/main/en/getting_started/px4_basic_concepts), een open source autopilot, beschrijft deze keten goed.
+
+## De gimbal houdt het beeld recht
+
+<Picture src="/3d/drone-nacelle.webp" alt="3D-close-up van de gimbal en camera van een drone, onder de behuizing" caption="De camera wordt vastgehouden door drie kleine motoren, één per as." />
+
+Helt de drone over, dan kantelt de gimbal evenveel de andere kant op. Zachte dempers vangen de trillingen op. Bij een toestel uit de winkel past dat allemaal in heel weinig ruimte: de [DJI Mini 4 Pro](https://www.dji.com/mini-4-pro/specs) weegt minder dan 249 g, met een drie-assige gimbal.
+
+## En bij een FPV-drone?
+
+FPV betekent ‘first person view’: de piloot draagt een videobril en ziet wat de drone ziet.
+
+| | Cameradrone | FPV-drone |
+|---|---|---|
+| Besturing | Gestabiliseerd, blijft op zijn plek | Vaak volledig handmatig |
+| Beeld voor de piloot | Op een scherm | In een bril, met heel weinig vertraging |
+| Camera | Aan een gimbal | Vast op het frame |
+| Opbouw | Gesloten behuizing | Open frame, makkelijk te repareren |
+| Gebruik | Foto, video, inspectie | Racen, stunts, snelle shots |
+
+## De regels in Frankrijk
+
+Dit zijn de regels in Frankrijk. Controleer altijd die van je eigen land. Het [Franse ministerie van transport](https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte) vat de ‘open’ categorie samen, die van hobbyvluchten en veel eenvoudig gebruik:
+
+- maximaal 120 m hoog;
+- niet 's nachts vliegen en niet in de openbare ruimte binnen de bebouwde kom;
+- minimaal 14 jaar;
+- nooit boven een mensenmenigte.
+
+Vlieg je met een videobril, dan moet een tweede persoon de drone in het oog houden, zoals [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34630) aangeeft. Deze regels veranderen: controleer ze voor je vliegt.
+
+## Hoe deze drone is gemodelleerd
+
+Elk onderdeel is een apart object, op een as geplaatst. Dan hoef je de onderdelen alleen uit elkaar te schuiven voor de exploded view, of die beweging te animeren voor een video. Zo werk ik ook voor een [3D-productvisualisatie](/services/modelisation-3d-produit). Het principe staat uitgelegd in het artikel over de [exploded view in 3D](/blog/vue-eclatee-3d).

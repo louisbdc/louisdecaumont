@@ -1,0 +1,83 @@
+---
+slug: "come-funziona-un-drone"
+title: "Come funziona un drone? La vista esplosa, pezzo per pezzo"
+seoTitle: "Come funziona un drone: vista esplosa e componenti"
+description: "Motori, eliche, controllore di volo, gimbal, batteria: un drone pieghevole smontato in 3D, pezzo per pezzo, e che cosa cambia su un drone FPV."
+keywords: ["come funziona un drone", "componenti di un drone", "drone fpv componenti", "vista esplosa drone", "drone fpv", "schema drone"]
+coverAlt: "Drone pieghevole modellato in 3D, con le eliche aperte e la fotocamera sul gimbal"
+faq:
+  - question: "Perché un drone ha quattro eliche?"
+    answer: "Due girano in un senso e due nell’altro: le loro spinte di rotazione si annullano e l’apparecchio non gira su se stesso. Variando la velocità di ogni motore, il drone sale, si inclina o ruota, senza nessun altro pezzo mobile."
+  - question: "Quali sono i componenti di un drone FPV?"
+    answer: "Un telaio rigido, quattro motori con le loro eliche, i regolatori di velocità, un controllore di volo, una batteria LiPo, un ricevitore radio, una videocamera e un trasmettitore video che manda l’immagine agli occhiali del pilota."
+  - question: "Che differenza c’è tra un drone FPV e un drone con fotocamera?"
+    answer: "Il drone con fotocamera si stabilizza da solo e mantiene la posizione, con la fotocamera montata su un gimbal. Il drone FPV si pilota in immersione con gli occhiali, spesso senza stabilizzazione automatica."
+  - question: "Bisogna registrare un drone in Francia?"
+    answer: "In Francia l’operatore deve registrarsi se il drone pesa più di 250 g, oppure se ha una fotocamera o un microfono e non è un giocattolo. Sopra gli 800 g l’apparecchio deve anche emettere un segnale di identificazione elettronica. Nel suo paese verifichi le regole locali."
+  - question: "Questo modello 3D è quello di un drone vero?"
+    answer: "No. Si ispira ai droni pieghevoli venduti da marche come DJI, ma la forma e l’interno li ho disegnati io. Non è legato a nessuna marca."
+---
+
+Un drone resta in aria perché quattro motori spingono l’aria verso il basso, e perché un piccolo computer corregge di continuo la loro velocità. Per mostrarlo ne ho modellato uno in Blender, poi l’ho aperto.
+
+<Picker legend="Scelga una vista" options="Aperto|/3d/drone-eclate.webp; Montato|/3d/drone.webp" alt="Drone pieghevole modellato in 3D," />
+
+Si ispira ai droni pieghevoli in commercio, come quelli di DJI. Non è la copia di un modello preciso e non è legato a nessuna marca.
+
+## I componenti, dall’alto in basso
+
+| Pezzo | A che cosa serve |
+|---|---|
+| Scocca | Protegge l’elettronica e porta i sensori che rilevano gli ostacoli |
+| Antenna GPS | Dà la posizione, per restare fermo sul posto e tornare al punto di partenza |
+| Dissipatore e ventola | Smaltiscono il calore dei chip |
+| Scheda principale | Ospita il controllore di volo, l’elaborazione video e il comando dei motori |
+| Batteria | Alimenta tutto, spesso ai polimeri di litio |
+| Bracci | Tengono le eliche lontane dal corpo e si ripiegano per il trasporto |
+| Motori ed eliche | Creano la spinta |
+| Gimbal | Tiene dritta la fotocamera quando il drone si inclina |
+
+## Le eliche girano due a due
+
+Un’elica che gira in un senso fa ruotare l’apparecchio nell’altro. Su un [quadricottero](https://en.wikipedia.org/wiki/Quadcopter), quindi, due eliche girano in senso orario e due in senso antiorario. Gli effetti si annullano.
+
+Per ruotare, il drone accelera una coppia e rallenta l’altra. Per avanzare, spinge di più dietro e si inclina. Tutto passa dalla velocità dei motori.
+
+Questi motori sono senza spazzole. Le bobine di rame restano ferme, e la campana che porta i magneti gira intorno.
+
+## Il controllore di volo
+
+È lui che fa il lavoro difficile. Legge un giroscopio e un accelerometro, calcola l’inclinazione e manda un comando a ogni regolatore, il circuito che decide la velocità di un motore. La [documentazione di PX4](https://docs.px4.io/main/en/getting_started/px4_basic_concepts), un autopilota libero, descrive bene questa catena.
+
+## Il gimbal mantiene l’immagine dritta
+
+<Picture src="/3d/drone-nacelle.webp" alt="Primo piano in 3D del gimbal e della fotocamera di un drone, sotto la scocca" caption="La fotocamera è retta da tre piccoli motori, uno per asse." />
+
+Quando il drone si inclina, il gimbal si inclina altrettanto nel senso opposto. Dei tamponi morbidi assorbono le vibrazioni. Su un apparecchio in commercio tutto questo sta in pochissimo spazio: il [DJI Mini 4 Pro](https://www.dji.com/mini-4-pro/specs) pesa meno di 249 g, con un gimbal a tre assi.
+
+## E su un drone FPV?
+
+FPV significa «visuale in prima persona»: il pilota indossa degli occhiali e vede ciò che vede il drone.
+
+| | Drone con fotocamera | Drone FPV |
+|---|---|---|
+| Pilotaggio | Stabilizzato, mantiene la posizione | Spesso del tutto manuale |
+| Immagine per il pilota | Su uno schermo | Negli occhiali, con pochissimo ritardo |
+| Videocamera | Su un gimbal | Fissata al telaio |
+| Struttura | Scocca chiusa | Telaio aperto, facile da riparare |
+| Uso | Foto, video, ispezioni | Gare, acrobazie, riprese veloci |
+
+## Le regole da conoscere in Francia
+
+Queste sono le regole francesi. Se vola altrove, controlli quelle del suo paese. Il [ministero francese dei trasporti](https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte) riassume la categoria «aperta», quella del tempo libero e di molti usi semplici:
+
+- al massimo 120 m di altezza;
+- niente voli di notte, né nello spazio pubblico nei centri abitati;
+- almeno 14 anni;
+- mai sopra un assembramento di persone.
+
+Nel volo in immersione, una seconda persona deve tenere d’occhio il drone, come ricorda [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34630), il portale dell’amministrazione francese. Queste regole cambiano: le verifichi prima di volare.
+
+## Come è stato modellato questo drone
+
+Ogni pezzo è un oggetto separato, posto su un asse. Poi basta allontanare i pezzi per ottenere la vista esplosa, o animare questa distanza per farne un video. È il metodo che uso per il [rendering 3D di un prodotto](/services/modelisation-3d-produit). Il principio è spiegato nell’articolo sulla [vista esplosa in 3D](/blog/vue-eclatee-3d).

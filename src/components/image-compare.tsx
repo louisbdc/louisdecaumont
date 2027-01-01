@@ -12,17 +12,27 @@ interface View {
 const labelClass = "absolute bottom-4 rounded-md bg-black/70 px-3 py-1.5 text-white"
 
 /** Deux vues superposées ; le curseur couvre toute l'image, au doigt, à la souris ou au clavier. */
-export function ImageCompare({ before, after, label }: { readonly before: View; readonly after: View; readonly label: string }) {
+export function ImageCompare({
+  before,
+  after,
+  label,
+  sizes = "(max-width: 1280px) 100vw, 1232px",
+}: {
+  readonly before: View
+  readonly after: View
+  readonly label: string
+  readonly sizes?: string
+}) {
   const [position, setPosition] = useState(50)
 
   return (
     <div className="relative aspect-[16/10] touch-pan-y overflow-hidden rounded-xl bg-card has-focus-visible:outline-2 has-focus-visible:outline-offset-4 has-focus-visible:outline-ring">
-      <Image src={after.src} alt={after.alt} fill sizes="(max-width: 1280px) 100vw, 1232px" className="object-cover" />
+      <Image src={after.src} alt={after.alt} fill sizes={sizes} className="object-cover" />
       <Image
         src={before.src}
         alt={before.alt}
         fill
-        sizes="(max-width: 1280px) 100vw, 1232px"
+        sizes={sizes}
         className="object-cover"
         style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}
       />

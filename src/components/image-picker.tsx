@@ -10,7 +10,7 @@ interface Option {
 }
 
 /** Un petit configurateur : chaque choix montre la même vue avec une autre matière. */
-export function ImagePicker({ legend, options }: { readonly legend: string; readonly options: readonly Option[] }) {
+export function ImagePicker({ legend, options, sizes = "(max-width: 1280px) 100vw, 1232px" }: { readonly legend: string; readonly options: readonly Option[]; readonly sizes?: string }) {
   const [selected, setSelected] = useState(0)
 
   return (
@@ -23,7 +23,7 @@ export function ImagePicker({ legend, options }: { readonly legend: string; read
             alt={option.alt}
             aria-hidden={index !== selected}
             fill
-            sizes="(max-width: 1280px) 100vw, 1232px"
+            sizes={sizes}
             className={`object-cover transition-opacity duration-300 motion-reduce:transition-none ${index === selected ? "" : "opacity-0"}`}
           />
         ))}

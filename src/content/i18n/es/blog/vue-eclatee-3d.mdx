@@ -1,0 +1,70 @@
+---
+slug: "vista-explosionada-3d"
+title: "Vista explosionada en 3D: qué es, ejemplos y cómo hacerla"
+seoTitle: "Vista explosionada 3D: definición, ejemplos y método"
+description: "Para qué sirve una vista explosionada, cómo hacerla y con qué programa. Cuatro ejemplos en 3D para abrir: altavoz portátil, dron, reloj y altavoz."
+keywords: ["vista explosionada", "vista explosionada 3d", "cómo hacer una vista explosionada", "programa vista explosionada", "plano de despiece", "despiece 3d"]
+coverAlt: "Vista explosionada en 3D de un altavoz portátil, con todas las piezas alineadas en diagonal"
+faq:
+  - question: "¿Qué es una vista explosionada?"
+    answer: "Un dibujo o una imagen que separa las piezas de un objeto a lo largo de sus ejes de montaje. Se ve cada pieza y se entiende en qué orden se ensamblan."
+  - question: "¿Qué programa sirve para hacer una vista explosionada?"
+    answer: "SolidWorks y Fusion tienen una herramienta para ello, a partir de un ensamblaje de diseño. Blender es gratuito y da un resultado muy realista, pero las piezas se colocan a mano o con un script."
+  - question: "¿Se puede hacer una vista explosionada a partir de fotos?"
+    answer: "Sí, modelando las piezas a partir de fotos y medidas. Hay que poder desmontar el objeto o tener sus planos."
+  - question: "¿Qué diferencia hay entre una vista explosionada y una vista en corte?"
+    answer: "La vista explosionada separa las piezas sin cortarlas. El corte secciona el objeto y deja cada pieza en su sitio. La primera enseña el montaje y el segundo el funcionamiento."
+  - question: "¿Se puede animar una vista explosionada?"
+    answer: "Sí. Una vez separadas las piezas, el mismo modelo da una imagen, un vídeo o una animación que el visitante controla al desplazarse por la página."
+---
+
+Una vista explosionada separa las piezas de un objeto para enseñar cómo está hecho. Aparece en los manuales de montaje, en los catálogos de recambios, en las patentes y, cada vez más, en las fichas de producto.
+
+Lo mejor es probarla.
+
+<Steps label="Desmonta el altavoz" alt="Altavoz portátil que se abre pieza a pieza en 3D" src="/3d/demontage-{n}.webp" count="32" start="14" />
+
+Este altavoz no existe. Lo dibujé y lo modelé en Blender.
+
+## Para qué sirve una vista explosionada
+
+- **Montar o reparar.** El orden de las piezas se lee sin texto.
+- **Pedir un recambio.** Cada elemento lleva un número que remite a una lista.
+- **Vender.** Un interior cuidado justifica un precio mejor que una lista de características.
+- **Proteger.** Las patentes estadounidenses aceptan las vistas explosionadas, con la condición de [agrupar las piezas con una llave](https://www.uspto.gov/web/offices/pac/mpep/mpep-9020-appx-r.html).
+
+## Una idea del Renacimiento
+
+Las primeras se remontan a los cuadernos de [Mariano Taccola](https://en.wikipedia.org/wiki/Exploded-view_drawing), un ingeniero de Siena de principios del siglo XV. Después, Leonardo da Vinci llevó el procedimiento muy lejos. Una [máquina elevadora de 1478](https://www.lindahall.org/leonardo-da-vinci/), en el Códice Atlántico, muestra el mecanismo montado a la izquierda y sus piezas separadas a la derecha. Hoy haríamos lo mismo.
+
+## Cuatro ejemplos
+
+<Picker legend="Elige un objeto" options="Altavoz portátil|/3d/enceinte-eclatee.webp; Dron|/3d/drone-eclate.webp; Reloj|/3d/montre-eclatee.webp; Altavoz|/3d/haut-parleur-eclate.webp" alt="Vista explosionada en 3D:" />
+
+El altavoz portátil, el reloj y el altavoz se abren sobre un solo eje. El [dron](/blog/comment-fonctionne-un-drone) necesita varios: la carcasa sube, la cámara avanza y los brazos se separan. Con demasiadas direcciones, el lector se pierde.
+
+## Cómo hacerla
+
+1. **Separar las piezas.** Un objeto por pieza, con su nombre real. En Blender, un modelo de un solo bloque se divide con [Separate By Loose Parts](https://docs.blender.org/manual/en/latest/modeling/meshes/editing/mesh/separate.html).
+2. **Elegir el eje de montaje.** Aquel por el que las piezas entran de verdad.
+3. **Separar según el tamaño.** Una pieza gruesa necesita más aire que un tornillo.
+4. **Inclinar el conjunto.** De frente, las piezas se tapan. De tres cuartos se ve su grosor.
+5. **Iluminar cada material.** El metal necesita grandes superficies claras que reflejar y el plástico negro un contorno luminoso.
+
+El error más habitual es dejar la misma separación en todas partes. Entonces las piezas pequeñas flotan lejos de todo y las grandes se tocan.
+
+## Qué programa elegir
+
+| Programa | Para quién | Vista explosionada |
+|---|---|---|
+| SolidWorks | Oficinas técnicas | Por pasos, a partir del ensamblaje |
+| Fusion | Diseñadores, prototipos | [Automática o manual](https://help.autodesk.com/cloudhelp/ENU/Fusion-Animate/files/ANI-EXPLODE-ALL-LEVELS.htm), en el espacio Animation |
+| Blender | Imágenes realistas y vídeos | A mano o con un script, gratuito |
+
+Si ya tienes un archivo de diseño, parte de él. Una exportación STEP conserva las piezas separadas y ahorra mucho tiempo.
+
+## ¿Imagen, vídeo o animación?
+
+La imagen basta para un manual. El [vídeo](/blog/video-produit-3d) va bien para las redes y para una ficha de producto. La [animación dentro de la página](/services/site-web-3d) sigue el dedo del visitante. Un solo modelo puede dar las tres cosas: lo que lleva tiempo es el modelado.
+
+¿Tienes un objeto que abrir? Descríbelo en la página de [modelado 3D de productos](/services/modelisation-3d-produit).

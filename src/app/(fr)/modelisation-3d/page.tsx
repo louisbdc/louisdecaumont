@@ -29,16 +29,19 @@ const examples = [
   { href: "/modelisation-3d-maison", title: "Maison et terrain", image: "/screenshots/3d-maquette-devant.webp" },
   { href: "/visite-virtuelle-immobilier", title: "Visite virtuelle immobilière", image: "/screenshots/3d-cour.webp" },
   { href: "/configurateur-3d", title: "Configurateur 3D", image: "/screenshots/3d-terrasse-gravillons.webp" },
-  { href: "/services/perspective-3d-architecture", title: "Perspective 3D d'architecture", image: "/screenshots/villa-soir.webp" },
-  { href: "/services/modelisation-3d-produit", title: "Produit, packshot et vue éclatée", image: "/screenshots/enceinte-eclatee.webp" },
-  { href: "/services/plan-3d-jardin", title: "Jardin, terrasse et piscine", image: "/screenshots/villa-jardin.webp" },
-  { href: "/services/insertion-paysagere", title: "Insertion paysagère pour un permis", image: "/screenshots/villa-terrain.webp" },
+  { href: "/services/perspective-3d-architecture", title: "Perspective 3D d'architecture", image: "/3d/villa-soir.webp" },
+  { href: "/services/modelisation-3d-produit", title: "Produit, packshot et vue éclatée", image: "/3d/enceinte-eclatee.webp" },
+  { href: "/services/plan-3d-jardin", title: "Jardin, terrasse et piscine", image: "/3d/villa-jardin.webp" },
+  { href: "/services/insertion-paysagere", title: "Insertion paysagère pour un permis", image: "/3d/villa-terrain.webp" },
   { href: "/projets/vauvel", title: "Produit dans une boutique en ligne", image: "/screenshots/vauvel.webp" },
 ] as const
 
 const readings = [
   { href: "/projets/modelisation-3d", label: "Lire le projet Modélisation 3D" },
   { href: "/services/animation-3d", label: "Animation 3D pour un produit, un mécanisme ou un logo" },
+  { href: "/blog/video-produit-3d", label: "Une vidéo produit en 3D, plan par plan" },
+  { href: "/blog/vue-eclatee-3d", label: "La vue éclatée : enceinte, drone, montre et haut-parleur" },
+  { href: "/blog/planning-4d-bim-4d", label: "Un chantier de maison en 4D, étape par étape" },
   { href: "/blog/prix-modelisation-3d", label: "Les prix d'une modélisation 3D" },
   { href: "/blog/modelisation-3d-a-partir-de-photos", label: "Faire un modèle 3D à partir de photos" },
 ] as const

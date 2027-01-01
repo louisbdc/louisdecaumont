@@ -1,0 +1,83 @@
+---
+slug: "how-does-a-drone-work"
+title: "How does a drone work? An exploded view, part by part"
+seoTitle: "How does a drone work? Parts and exploded view"
+description: "Motors, propellers, flight controller, gimbal, battery: a folding drone taken apart in 3D, piece by piece, and what is different on an FPV drone."
+keywords: ["how does a drone work", "drone parts", "fpv drone parts", "drone exploded view", "fpv drone", "drone diagram"]
+coverAlt: "Folding drone modelled in 3D, propellers unfolded and camera on its gimbal"
+faq:
+  - question: "Why does a drone have four propellers?"
+    answer: "Two spin one way and two the other: their turning effects cancel out and the craft does not spin on itself. By varying the speed of each motor, the drone climbs, tilts or turns, with no other moving part."
+  - question: "What are the parts of an FPV drone?"
+    answer: "A rigid frame, four motors and their propellers, speed controllers, a flight controller, a LiPo battery, a radio receiver, a camera and a video transmitter that sends the picture to the pilot's goggles."
+  - question: "What is the difference between an FPV drone and a camera drone?"
+    answer: "A camera drone stabilises itself and holds its position, and its camera sits on a gimbal. An FPV drone is flown from the drone's point of view with goggles, often without automatic stabilisation."
+  - question: "Do you have to register a drone in France?"
+    answer: "In France, the operator must register if the drone weighs more than 250 g, or if it carries a camera or a microphone and is not a toy. Above 800 g, the drone must also send out an electronic identification signal. Check the rules in your own country."
+  - question: "Is this 3D model of a real drone?"
+    answer: "No. It is inspired by the folding drones sold by brands such as DJI, but I designed the shape and the inside myself. It is not linked to any brand."
+---
+
+A drone stays in the air because four motors push air downwards, and because a small computer corrects their speed all the time. To show this, I modelled one in Blender, then opened it up.
+
+<Picker legend="Choose a view" options="Open|/3d/drone-eclate.webp; Assembled|/3d/drone.webp" alt="Folding drone modelled in 3D," />
+
+It is inspired by the folding drones you can buy, such as DJI's. It is not a copy of a specific model and it is not linked to any brand.
+
+## The parts, from top to bottom
+
+| Part | What it does |
+|---|---|
+| Shell | Protects the electronics and carries the sensors that spot obstacles |
+| GPS antenna | Gives the position, to hover in place and return to the start |
+| Heatsink and fan | Carry heat away from the chips |
+| Main board | Holds the flight controller, video processing and motor control |
+| Battery | Powers everything, often lithium polymer |
+| Arms | Keep the propellers away from the body and fold for transport |
+| Motors and propellers | Create the thrust |
+| Gimbal | Keeps the camera level when the drone tilts |
+
+## The propellers spin in pairs
+
+A propeller spinning one way makes the craft turn the other way. So on a [quadcopter](https://en.wikipedia.org/wiki/Quadcopter), two propellers spin clockwise and two anticlockwise. The effects cancel out.
+
+To turn, the drone speeds up one pair and slows down the other. To move forward, it pushes harder at the back and tilts. Everything happens through motor speed.
+
+These motors are brushless. The copper coils stay still, and the bell that carries the magnets spins around them.
+
+## The flight controller
+
+This is what does the hard work. It reads a gyroscope and an accelerometer, works out the tilt and sends a command to each speed controller, the circuit that sets the speed of one motor. The [PX4 documentation](https://docs.px4.io/main/en/getting_started/px4_basic_concepts), for an open-source autopilot, describes this chain well.
+
+## The gimbal keeps the picture level
+
+<Picture src="/3d/drone-nacelle.webp" alt="3D close-up of a drone's gimbal and camera, under the shell" caption="The camera is held by three small motors, one per axis." />
+
+When the drone leans, the gimbal leans the other way by the same amount. Soft dampers absorb vibration. On a drone you can buy, all this fits into very little space: the [DJI Mini 4 Pro](https://www.dji.com/mini-4-pro/specs) weighs less than 249 g, with a three-axis gimbal.
+
+## What about an FPV drone?
+
+FPV means "first-person view": the pilot wears goggles and sees what the drone sees.
+
+| | Camera drone | FPV drone |
+|---|---|---|
+| Flying | Stabilised, holds its position | Often fully manual |
+| Pilot's picture | On a screen | In goggles, with very little delay |
+| Camera | On a gimbal | Fixed to the frame |
+| Structure | Closed shell | Open frame, easy to repair |
+| Use | Photo, video, inspection | Racing, tricks, fast shots |
+
+## The rules to know in France
+
+These are the rules in France. Check those of your own country. The [French ministry of transport](https://www.ecologie.gouv.fr/politiques-publiques/exploitation-drones-categorie-ouverte) sums up the "open" category, which covers leisure and many simple uses:
+
+- a maximum height of 120 m;
+- no night flying, and no flying over public space in built-up areas;
+- a minimum age of 14;
+- never over a crowd of people.
+
+When flying with goggles, a second person must keep the drone in sight, as [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F34630), the official French public service website, points out. These rules change: check them before you fly.
+
+## How this drone was modelled
+
+Each part is a separate object, placed on an axis. You then just move the parts apart to get the exploded view, or animate that movement to make a video. This is the method I use for [3D product modelling](/services/modelisation-3d-produit). The principle is explained in the article on the [3D exploded view](/blog/vue-eclatee-3d).

@@ -160,10 +160,10 @@
     "jump": "Aller à une année"
   },
   "blogPage": {
-    "metaTitle": "Blog : développement web, Next.js et SEO | Louis de Caumont",
-    "metaDescription": "Articles sur le développement web, Next.js, React, SEO et la création de sites performants. Guides pratiques pour entrepreneurs et décideurs.",
-    "title": "Blog : développement web, Next.js et SEO",
-    "text": "Guides pratiques sur le développement web, le SEO et la performance. Pour entrepreneurs et décideurs qui veulent faire les bons choix techniques."
+    "metaTitle": "Blog : sites web, 3D et SEO | Louis de Caumont",
+    "metaDescription": "Guides pratiques : prix d'un site, refonte, Next.js, SEO, modélisation 3D, vues éclatées et vidéo produit, avec des exemples à manipuler.",
+    "title": "Blog : sites web, 3D et SEO",
+    "text": "Guides pratiques sur la création de site, la modélisation 3D et le référencement. Pour entrepreneurs et décideurs qui veulent faire les bons choix techniques."
   },
   "post": {
     "back": "Retour au blog",
