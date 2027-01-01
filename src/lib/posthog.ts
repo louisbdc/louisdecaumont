@@ -1,11 +1,15 @@
 import type { PostHog } from "posthog-js"
 
+/** Chemin du site qui relaie vers PostHog (voir next.config.ts) : les bloqueurs coupent son domaine. */
+const RELAY_PATH = "/relais"
+
 let client: Promise<PostHog> | undefined
 
 async function load(token: string, host: string) {
   const { default: posthog } = await import("posthog-js")
   posthog.init(token, {
-    api_host: host,
+    api_host: RELAY_PATH,
+    ui_host: host.replace(".i.", "."),
     defaults: "2026-08-30",
     // La page de confidentialité promet de ne pas filmer les visites.
     disable_session_recording: true,

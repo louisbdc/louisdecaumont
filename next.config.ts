@@ -13,10 +13,22 @@ const translatedPaths = Object.fromEntries(
   ]),
 );
 
+const posthogHost = process.env.NEXT_PUBLIC_POSTHOG_HOST;
+
 const nextConfig: NextConfig = {
   // Deux dispositions racines (français, autres langues) : la page 404 a la sienne.
   experimental: { globalNotFound: true },
   env: { TRANSLATED_PATHS: JSON.stringify(translatedPaths) },
+  // Relais vers PostHog. L'ordre compte : les scripts viennent d'un autre serveur que les évènements.
+  async rewrites() {
+    if (!posthogHost) return [];
+    const assets = posthogHost.replace(".i.", "-assets.i.");
+    return [
+      { source: "/relais/static/:path*", destination: `${assets}/static/:path*` },
+      { source: "/relais/array/:path*", destination: `${assets}/array/:path*` },
+      { source: "/relais/:path*", destination: `${posthogHost}/:path*` },
+    ];
+  },
   async redirects() {
     return [
       {

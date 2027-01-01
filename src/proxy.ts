@@ -17,6 +17,13 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 301)
   }
 
+  // Le relais vers PostHog n'a pas à transmettre les autres cookies du site.
+  if (request.nextUrl.pathname.startsWith("/relais/")) {
+    const headers = new Headers(request.headers)
+    headers.delete("cookie")
+    return NextResponse.next({ request: { headers } })
+  }
+
   // Seules les adresses françaises, sans langue écrite, suivent le navigateur : un lien vers /de reste en allemand.
   const versions = TRANSLATIONS[request.nextUrl.pathname]
   const locale = versions && arrivalLocale(request.headers, request.cookies.get(LOCALE_COOKIE)?.value)
