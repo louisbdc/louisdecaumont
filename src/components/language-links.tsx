@@ -2,6 +2,9 @@
 
 import { useEffect, useState } from "react"
 import { usePathname } from "next/navigation"
+import { LOCALE_COOKIE } from "@/i18n/visitor-locale"
+
+const ONE_YEAR = 31_536_000
 
 interface Language {
   readonly code: string
@@ -34,6 +37,9 @@ export function LanguageLinks({
           <li key={code}>
             <a
               href={versions[code] ?? home}
+              onClick={() => {
+                document.cookie = `${LOCALE_COOKIE}=${code}; path=/; max-age=${ONE_YEAR}; samesite=lax; secure`
+              }}
               hrefLang={code}
               lang={code}
               aria-current={code === current ? "true" : undefined}

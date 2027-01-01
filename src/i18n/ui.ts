@@ -1,10 +1,10 @@
-import de from "@/content/i18n/de/ui.json"
-import en from "@/content/i18n/en/ui.json"
-import es from "@/content/i18n/es/ui.json"
-import fr from "@/content/i18n/fr/ui.json"
-import it from "@/content/i18n/it/ui.json"
-import nl from "@/content/i18n/nl/ui.json"
-import type { Locale } from "@/i18n/config"
+import de from "../content/i18n/de/ui.json"
+import en from "../content/i18n/en/ui.json"
+import es from "../content/i18n/es/ui.json"
+import fr from "../content/i18n/fr/ui.json"
+import it from "../content/i18n/it/ui.json"
+import nl from "../content/i18n/nl/ui.json"
+import type { Locale } from "./config"
 
 export type Ui = typeof fr
 

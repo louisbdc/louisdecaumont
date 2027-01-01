@@ -22,6 +22,10 @@ const sections = [
     text: "Le site utilise Google Analytics 4 pour compter les visites. Les cookies _ga ne sont déposés que si vous acceptez. Si vous refusez, Google peut recevoir un signal technique sans cookie. Aucun cookie publicitaire n'est utilisé.",
   },
   {
+    title: "La langue du site",
+    text: "À votre arrivée, le site lit la langue de votre navigateur pour afficher la bonne version. Si vous changez de langue en bas de page, un cookie nommé « langue » retient ce choix pendant un an. Il ne sert à rien d'autre.",
+  },
+  {
     title: "L'hébergement",
     text: "Le site est hébergé par Vercel, aux États-Unis. Comme tout hébergeur, Vercel traite des données techniques, dont l'adresse IP, pour afficher les pages et les protéger.",
   },

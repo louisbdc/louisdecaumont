@@ -2,8 +2,9 @@ import fs from "fs"
 import path from "path"
 import matter from "gray-matter"
 import type { Metadata } from "next"
-import { LOCALES, SITE_URL, type Locale } from "@/i18n/config"
-import { getUi } from "@/i18n/ui"
+// Chemins relatifs : next.config.ts charge aussi ce fichier, et n'y comprend pas « @/ ».
+import { LOCALES, SITE_URL, type Locale } from "./config"
+import { getUi } from "./ui"
 
 const CONTENT = path.join(process.cwd(), "src/content")
 

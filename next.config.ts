@@ -1,8 +1,22 @@
 import type { NextConfig } from "next";
+import { FOREIGN_LOCALES } from "./src/i18n/config";
+import { getPaths, pathFor } from "./src/i18n/paths";
+
+// Le proxy ne lit pas les fichiers du site : il reçoit ici la liste des pages traduites.
+const translatedPaths = Object.fromEntries(
+  [...getPaths("fr")].map(([key, french]) => [
+    french,
+    Object.fromEntries(FOREIGN_LOCALES.flatMap((locale) => {
+      const path = pathFor(locale, key);
+      return path ? [[locale, path]] : [];
+    })),
+  ]),
+);
 
 const nextConfig: NextConfig = {
   // Deux dispositions racines (français, autres langues) : la page 404 a la sienne.
   experimental: { globalNotFound: true },
+  env: { TRANSLATED_PATHS: JSON.stringify(translatedPaths) },
   async redirects() {
     return [
       {
