@@ -54,7 +54,7 @@ export async function createAgentScene(canvas: HTMLCanvasElement) {
 
   const agents: readonly Agent[] = [
     createAgent("single", vec(-3.05, 0, -0.55), 2.15, materials),
-    createAgent("slit", vec(0, 0, -1.1), 2.75, materials),
+    createAgent("slit", vec(0, 0, -1.1), 3.3, materials), // assez long pour passer au-dessus de la plaque, pas à travers
     createAgent("pair", vec(3.05, 0, -0.55), 2.15, materials),
   ]
   for (const agent of agents) scene.add(agent.root)
