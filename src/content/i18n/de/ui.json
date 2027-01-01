@@ -40,7 +40,9 @@
     "services/refonte-site-internet": "Website-Relaunch"
   },
   "cookies": {
-    "text": "Diese Website nutzt Google Analytics und PostHog zur Reichweitenmessung. Werbe-Cookies werden nicht gesetzt.",
+    "text": "Stimmen Sie Google Analytics zu? PostHog zählt die Besuche bereits, ohne Werbung.",
+    "stop": "Auch PostHog ausschalten",
+    "resume": "PostHog wieder einschalten",
     "more": "Zur Datenschutzerklärung",
     "refuse": "Ablehnen",
     "accept": "Akzeptieren"

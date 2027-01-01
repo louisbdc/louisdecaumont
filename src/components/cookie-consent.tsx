@@ -3,12 +3,14 @@
 import { useEffect, useState, useCallback } from "react"
 import Link from "next/link"
 import type { Ui } from "@/i18n/ui"
-import { startPostHog, stopPostHog } from "@/lib/posthog"
+import { isPostHogRefused, setPostHogRefused, startPostHog } from "@/lib/posthog"
 
 const STORAGE_KEY = "cookie-consent"
-// L'ancienne valeur « granted » ne couvrait que Google Analytics : ces visiteurs sont interrogés à nouveau.
-const GRANTED = "granted-posthog"
-const DENIED = "denied"
+const GRANTED = "granted"
+const DENIED = "denied-google"
+// Valeurs du 1er janvier 2027 au plus tard, quand le choix couvrait toute la mesure d'audience.
+const OLD_GRANTED = "granted-posthog"
+const OLD_DENIED = "denied"
 
 declare global {
   interface Window {
@@ -23,29 +25,39 @@ function updateConsent(granted: boolean) {
     ad_personalization: "denied",
     analytics_storage: granted ? "granted" : "denied",
   })
-  if (granted) void startPostHog()
-  else stopPostHog()
 }
 
 export function CookieConsent({ text, privacyHref }: { readonly text: Ui["cookies"]; readonly privacyHref: string }) {
   const [visible, setVisible] = useState(false)
+  // Le réglage de PostHog n'apparaît que lorsque la personne rouvre le choix.
+  const [settings, setSettings] = useState<{ readonly refused: boolean } | null>(null)
 
   const handleChoice = useCallback((granted: boolean) => {
     localStorage.setItem(STORAGE_KEY, granted ? GRANTED : DENIED)
     updateConsent(granted)
     setVisible(false)
+    setSettings(null)
   }, [])
 
   useEffect(() => {
     const stored = localStorage.getItem(STORAGE_KEY)
 
-    if (stored === GRANTED) {
+    if (stored === OLD_DENIED) {
+      // Cette personne a refusé toute mesure : son refus vaut aussi pour PostHog.
+      setPostHogRefused(true)
+      localStorage.setItem(STORAGE_KEY, DENIED)
+    } else {
+      void startPostHog()
+    }
+
+    if (stored === GRANTED || stored === OLD_GRANTED) {
       updateConsent(true)
-    } else if (stored !== DENIED) {
+    } else if (!stored) {
       setVisible(true)
     }
 
     function onOpenSettings() {
+      setSettings({ refused: isPostHogRefused() })
       setVisible(true)
     }
 
@@ -68,6 +80,17 @@ export function CookieConsent({ text, privacyHref }: { readonly text: Ui["cookie
               >
                 {text.more}
               </Link>
+              {settings && (
+                <button
+                  onClick={() => {
+                    setPostHogRefused(!settings.refused)
+                    setSettings({ refused: !settings.refused })
+                  }}
+                  className="block min-h-11 underline transition-colors hover:text-foreground"
+                >
+                  {settings.refused ? text.resume : text.stop}
+                </button>
+              )}
             </p>
             <div className="flex shrink-0 gap-3">
               <button

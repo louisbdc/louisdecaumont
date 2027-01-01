@@ -19,7 +19,7 @@ const sections = [
   },
   {
     title: "La mesure d'audience",
-    text: "Le site utilise Google Analytics 4 et PostHog pour compter les visites et comprendre quelles pages sont utiles : pages vues, clics, lenteurs et erreurs. Les cookies _ga et ph_ ne sont déposés que si vous acceptez. Si vous refusez, PostHog n'est pas chargé, et Google peut recevoir un signal technique sans cookie. PostHog conserve ces données dans l'Union européenne, sans votre adresse IP. Votre visite n'est pas filmée et ce que vous écrivez dans le formulaire ne lui est pas envoyé. Aucun cookie publicitaire n'est utilisé.",
+    text: "Deux outils comptent les visites. PostHog fonctionne dès votre arrivée, avec un cookie ph_ : pages vues, clics, lenteurs et erreurs. Il ne sert qu'à améliorer ce site, ne vous suit pas sur d'autres sites et garde les données dans l'Union européenne, sans votre adresse IP. Votre visite n'est pas filmée et ce que vous écrivez dans le formulaire ne lui est pas envoyé. Pour le couper, ouvrez « Gérer les cookies » en bas de page, puis « Couper aussi PostHog ». Google Analytics 4, lui, ne dépose ses cookies _ga que si vous acceptez. Si vous refusez, Google peut recevoir un signal technique sans cookie. Aucun cookie publicitaire n'est utilisé.",
   },
   {
     title: "La langue du site",
@@ -46,6 +46,7 @@ const sections = [
 export default function Confidentialite() {
   return (
     <TextPage
+      updated="1er janvier 2027"
       title="Politique de confidentialité"
       intro="Je collecte le moins de données possible, et je n'en vends aucune."
       sections={sections}

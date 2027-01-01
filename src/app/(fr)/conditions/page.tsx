@@ -42,6 +42,7 @@ const sections = [
 export default function Conditions() {
   return (
     <TextPage
+      updated="31 décembre 2026"
       title="Conditions"
       intro="Les règles sont les mêmes pour tous les projets. Le devis signé précise celles de votre projet et fait foi."
       sections={sections}

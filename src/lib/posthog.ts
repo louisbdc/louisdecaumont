@@ -2,6 +2,7 @@ import type { PostHog } from "posthog-js"
 
 /** Chemin du site qui relaie vers PostHog (voir next.config.ts) : les bloqueurs coupent son domaine. */
 const RELAY_PATH = "/relais"
+const REFUSED_KEY = "posthog-refuse"
 
 let client: Promise<PostHog> | undefined
 
@@ -13,13 +14,17 @@ async function load(token: string, host: string) {
     defaults: "2026-08-30",
     // La page de confidentialité promet de ne pas filmer les visites.
     disable_session_recording: true,
+    disable_surveys: true,
     opt_out_persistence_by_default: true,
   })
   return posthog
 }
 
-/** Charge PostHog. À n'appeler qu'après l'accord du visiteur : rien n'est téléchargé avant. */
+export const isPostHogRefused = () => localStorage.getItem(REFUSED_KEY) !== null
+
+/** Charge PostHog dès l'arrivée, sauf si le visiteur l'a coupé. */
 export async function startPostHog() {
+  if (isPostHogRefused()) return
   const token = process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
   const host = process.env.NEXT_PUBLIC_POSTHOG_HOST
   if (!token || !host) {
@@ -36,12 +41,18 @@ export async function startPostHog() {
   }
 }
 
-/** Arrête la mesure quand le visiteur retire son accord. */
-export function stopPostHog() {
-  client?.then((posthog) => posthog.opt_out_capturing()).catch(() => undefined)
+/** Coupe la mesure et efface ses cookies, ou la rétablit. */
+export function setPostHogRefused(refused: boolean) {
+  if (refused) {
+    localStorage.setItem(REFUSED_KEY, "1")
+    client?.then((posthog) => posthog.opt_out_capturing()).catch(() => undefined)
+    return
+  }
+  localStorage.removeItem(REFUSED_KEY)
+  void startPostHog()
 }
 
-/** Envoie un évènement, seulement si le visiteur a accepté la mesure. Jamais de donnée personnelle ici. */
+/** Envoie un évènement, sauf si le visiteur a coupé la mesure. Jamais de donnée personnelle ici. */
 export function track(event: string) {
   client?.then((posthog) => posthog.capture(event)).catch(() => undefined)
 }

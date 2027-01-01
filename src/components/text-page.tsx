@@ -4,11 +4,12 @@ import { Breadcrumb } from "@/components/breadcrumb"
 interface TextPageProps {
   readonly title: string
   readonly intro: string
+  readonly updated: string
   readonly sections: readonly { readonly title: string; readonly text: string }[]
 }
 
 /** Page d'information : un titre, une phrase, puis des règles courtes. */
-export function TextPage({ title, intro, sections }: TextPageProps) {
+export function TextPage({ title, intro, updated, sections }: TextPageProps) {
   return (
     <div className="mx-auto max-w-3xl px-6 pt-32 pb-24">
       <Breadcrumb items={[{ label: title }]} />
@@ -27,7 +28,7 @@ export function TextPage({ title, intro, sections }: TextPageProps) {
         <Link href="/contact" className="font-medium text-foreground underline underline-offset-4">
           Écrivez-moi
         </Link>
-        . Dernière mise à jour : 31 décembre 2026.
+        . Dernière mise à jour : {updated}.
       </p>
     </div>
   )

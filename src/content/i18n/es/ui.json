@@ -40,7 +40,9 @@
     "services/refonte-site-internet": "Rediseño web"
   },
   "cookies": {
-    "text": "Este sitio usa Google Analytics y PostHog para medir su audiencia. No se instala ninguna cookie publicitaria.",
+    "text": "¿Aceptas Google Analytics? PostHog ya cuenta las visitas, sin publicidad.",
+    "stop": "Desactivar también PostHog",
+    "resume": "Volver a activar PostHog",
     "more": "Política de privacidad",
     "refuse": "Rechazar",
     "accept": "Aceptar"

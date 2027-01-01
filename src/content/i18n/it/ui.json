@@ -40,7 +40,9 @@
     "services/refonte-site-internet": "Restyling sito web"
   },
   "cookies": {
-    "text": "Questo sito usa Google Analytics e PostHog per misurare le visite. Non installa cookie pubblicitari.",
+    "text": "Accetta Google Analytics? PostHog conta già le visite, senza pubblicità.",
+    "stop": "Disattiva anche PostHog",
+    "resume": "Riattiva PostHog",
     "more": "Informativa sulla privacy",
     "refuse": "Rifiuta",
     "accept": "Accetta"

@@ -40,7 +40,9 @@
     "services/refonte-site-internet": "Website redesign"
   },
   "cookies": {
-    "text": "This site uses Google Analytics and PostHog to measure its audience. No advertising cookies are set.",
+    "text": "Do you accept Google Analytics? PostHog already counts visits, with no advertising.",
+    "stop": "Turn off PostHog too",
+    "resume": "Turn PostHog back on",
     "more": "Privacy policy",
     "refuse": "Decline",
     "accept": "Accept"

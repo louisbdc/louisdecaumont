@@ -40,7 +40,9 @@
     "services/refonte-site-internet": "Website vernieuwen"
   },
   "cookies": {
-    "text": "Deze site gebruikt Google Analytics en PostHog om bezoeken te meten. Er worden geen advertentiecookies geplaatst.",
+    "text": "Ga je akkoord met Google Analytics? PostHog telt de bezoeken al, zonder reclame.",
+    "stop": "Zet ook PostHog uit",
+    "resume": "Zet PostHog weer aan",
     "more": "Privacyverklaring",
     "refuse": "Weigeren",
     "accept": "Accepteren"
